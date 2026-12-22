@@ -8,6 +8,7 @@ await rm(root, { recursive: true, force: true })
 await mkdir(root, { recursive: true })
 for (const path of [
     'app',
+    'server',
     'data',
     'public',
     'i18n',

@@ -10,6 +10,7 @@ const routes = ['', '/en'].flatMap((prefix) => [
 export default defineNuxtConfig({
     compatibilityDate: '2026-12-22',
     devtools: { enabled: false },
+    experimental: { defaults: { nuxtLink: { prefetch: false } } },
     modules: ['@pinia/nuxt', '@nuxt/eslint'],
     app: {
         baseURL: '/triplog/',
