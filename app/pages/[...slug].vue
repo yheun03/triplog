@@ -288,9 +288,23 @@ const schema = computed(() => {
     const base = 'https://yheun03.github.io/triplog/'
     const author = { '@type': 'Person', '@id': base + '#author', name: 'Younghwan Eun', alternateName: '은영환' }
     const title = trip.value?.title || story.value?.title || sectionTitle.value
+    const picture = photos.find(
+        (p) => p.id === (trip.value?.cover || story.value?.cover) || p.src === (trip.value?.cover || story.value?.cover)
+    )
+    const image = picture
+        ? {
+              '@type': 'ImageObject',
+              '@id': base + picture.src,
+              contentUrl: base + picture.src,
+              caption: picture.alt,
+              width: picture.width,
+              height: picture.height
+          }
+        : undefined
     const page = {
         '@type': trip.value ? 'BlogPosting' : story.value ? 'Article' : flight.value ? 'WebPage' : 'CollectionPage',
         '@id': canonical.value,
+        image: image ? { '@id': image['@id'] } : undefined,
         name: title,
         headline: title,
         url: canonical.value,
@@ -318,6 +332,7 @@ const schema = computed(() => {
         '@graph': [
             author,
             ...(section.value === 'home' ? [{ '@type': 'WebSite', name: 'Triplog.', url: base }] : []),
+            ...(image ? [image] : []),
             page,
             crumbs
         ]
