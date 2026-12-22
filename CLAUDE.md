@@ -4,8 +4,8 @@
 
 ## 1. 기술과 적용 범위
 
-- 모든 신규 개인 프로젝트는 **Nuxt 4, Vue 3, TypeScript, Node.js 26 이상, SCSS**를 기준으로 만듭니다. Nuxt 4의 호환되는 4.x 버전을 사용하고 별도 요청 없이 메이저 버전을 바꾸지 않습니다. Vite는 Nuxt 내부 빌더로 사용합니다.
-- `.nvmrc`와 개발 환경, CI 및 Node 런타임 컨테이너의 Node 버전을 맞춥니다. `package.json`의 `engines.node`는 `>=26.0.0`, `.npmrc`는 `engine-strict=true`로 설정하고 실제 검증한 26 이상 패치 버전을 `.nvmrc`에 고정합니다. 버전값은 설치 시 확인하고 기존 문서의 예시 버전을 추측해 사용하지 않습니다.
+- 모든 신규 개인 프로젝트는 **Nuxt 4, Vue 3, TypeScript, Node.js 24.19.0, SCSS**를 기준으로 만듭니다. Nuxt 4의 호환되는 4.x 버전을 사용하고 별도 요청 없이 메이저 버전을 바꾸지 않습니다. Vite는 Nuxt 내부 빌더로 사용합니다.
+- `.nvmrc`와 개발 환경, CI 및 Node 런타임 컨테이너의 Node 버전을 맞춥니다. `package.json`의 `engines.node`는 `>=24.19.0 <25.0.0`, `.npmrc`는 `engine-strict=true`로 설정하고 `.nvmrc`는 `24.19.0`으로 고정합니다. 새 프로젝트에서 임의로 Node.js 26 이상을 요구하지 않습니다.
 - Vue 파일은 `<script setup lang="ts">`, 앱 로직과 설정, 서버 코드는 `.ts`를 사용합니다. 신규 앱의 TypeScript strict 검사를 유지하고 근거 없는 `any`, `@ts-ignore`나 타입 검사 생략으로 오류를 숨기지 않습니다.
 - 아래 `client/`를 Nuxt 앱 루트로 사용합니다. 이미 앱 루트에서 작업 중이면 `client/client/`를 중복 생성하지 않습니다. 기존 프로젝트의 구조 전환은 요청된 범위에서만 수행합니다. 현재 포트폴리오처럼 Nuxt 소스 위치를 따로 설정한 앱은 확인 없이 옮기지 않습니다.
 - 여러 화면의 공유 상태는 Pinia와 `@pinia/nuxt`, 외부 서버 통신은 아래 API 계층과 Axios를 사용합니다. 화면 전용 상태까지 store로 옮기지 않습니다. 라우팅과 앱 시작은 Nuxt에 맡깁니다.
@@ -18,7 +18,7 @@ Nuxt 4 기본 `app/` 구조에 기존 계층의 역할을 배치합니다. `{영
 ```text
 client/
 ├─ CLAUDE.md                         단일 생성 및 개발 지침
-├─ .nvmrc                            검증한 Node.js 26 이상 패치 버전
+├─ .nvmrc                            Node.js 24.19.0 고정 버전
 ├─ .npmrc                            Node 엔진 검사
 ├─ nuxt.config.ts                    모듈, 빌드, 경로와 runtimeConfig
 ├─ tsconfig.json                     Nuxt 생성 타입 설정의 프로젝트 참조
@@ -84,7 +84,7 @@ client/
 - 기본 렌더링은 SSR입니다. GitHub Pages처럼 정적 호스팅을 요청받으면 `nuxt generate`와 `.output/public/`을 사용하고 필요한 상세 경로를 prerender합니다. Node 서버 배포는 `nuxt build`와 `node .output/server/index.mjs`를 사용합니다. nginx 정적 제공과 Nuxt 서버 실행을 혼동하지 않습니다.
 - 기본 주소와 공개 설정은 `runtimeConfig.public`, 비밀값은 서버 전용 runtimeConfig에 둡니다. 비밀값을 public이나 앱 번들에 넣지 않습니다. 브라우저의 저장소와 window, document는 서버에서 직접 접근하지 않도록 client 시점과 SSR 경계를 구분합니다.
 - 의존성 설치, 개발 서버의 초기 화면과 라우트 진입, 타입 검사와 운영 빌드가 실제로 가능해야 합니다. unit은 실제 데이터 처리 대상에, e2e는 초기 화면과 주요 탐색에 작성합니다. 빈 파일이나 항상 성공하는 검사 스크립트로 완료 처리하지 않습니다.
-- 신규 생성은 npm을 기본으로 하고 기존 앱은 현재 잠금 파일과 패키지 매니저를 유지합니다. Nuxt 4와 Node 26 이상에서 호환되는 버전으로 설치하고 잠금 파일을 포함합니다. Compose는 필요한 환경 하나부터 구성하고 서버 주소나 프록시 대상을 추측하지 않습니다.
+- 신규 생성은 npm을 기본으로 하고 기존 앱은 현재 잠금 파일과 패키지 매니저를 유지합니다. Nuxt 4와 Node.js 24.19.0에서 호환되는 버전으로 설치하고 잠금 파일을 포함합니다. Compose는 필요한 환경 하나부터 구성하고 서버 주소나 프록시 대상을 추측하지 않습니다.
 - 서버 API, 로그인과 권한, SSE는 기능 요구가 있을 때만 구현합니다. 단지 폴더가 있다는 이유로 가짜 기능이나 여러 언어를 추가하지 않습니다. Nuxt의 `server/api/`는 실제 Nitro 서버 처리이며 `app/api/`의 외부 API 모듈과 다른 역할입니다.
 
 

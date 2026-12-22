@@ -35,7 +35,7 @@ GitHub 프로젝트는 `/Users/eun/Desktop/GITHUB/`에서 관리하며 이 프�
 
 ## 실행과 검사
 
-Node.js 26.15.1에서 검증하며 .nvmrc와 engines를 사용합니다. 기존 프로젝트의 전역 환경을 변경하지 마세요.
+Node.js 24.19.0을 기준으로 하며 .nvmrc와 engines를 사용합니다. 기존 프로젝트의 전역 환경을 변경하지 마세요.
 
 ```sh
 cd /Users/eun/Desktop/GITHUB/triplog
