@@ -36,7 +36,7 @@
     </div>
 </template>
 <script setup lang="ts">
-import { statistics, ranking, duration, days } from '~/utils/statistics'
+import { statistics, ranking, duration, days, flightKm } from '~/utils/statistics'
 const { flights, trips, airports, photos } = useArchive()
 const { t, english } = useLanguage()
 const props = defineProps<{ selectedYear?: string }>()
@@ -110,6 +110,15 @@ const slides = computed(() => [
         value: String(result.value.flights),
         note: english.value ? 'Verified completed flights' : '확인된 탑승 완료 기록'
     },
+    ...(result.value.timedFlights
+        ? [
+              {
+                  label: t('duration'),
+                  value: `${Math.floor(result.value.minutes / 60)}h ${result.value.minutes % 60}m`,
+                  note: `${result.value.timedFlights} / ${result.value.flights} ${english.value ? 'verified timestamp pairs' : '실제 시각 확인 구간'}`
+              }
+          ]
+        : []),
     {
         label: t('distance'),
         value: `${Math.round(result.value.km).toLocaleString()} km`,
@@ -164,6 +173,26 @@ const slides = computed(() => [
                       label: english.value ? 'Longest journey' : '가장 오래 머문 여행',
                       value: list[0].title,
                       note: `${days(list[0].startDate, list[0].endDate)} days`
+                  }
+              ]
+            : []
+    })(),
+    ...(() => {
+        const list = annualTrips.value
+            .map((trip) => ({
+                trip,
+                km: flights
+                    .filter((f) => trip.flights.includes(f.id))
+                    .reduce((sum, f) => sum + (flightKm(f, airports) || 0), 0)
+            }))
+            .filter((item) => item.km > 0)
+            .sort((a, b) => b.km - a.km)
+        return list[0]
+            ? [
+                  {
+                      label: english.value ? 'Journey with the most flight distance' : '비행거리가 가장 긴 여행',
+                      value: list[0].trip.title,
+                      note: `${Math.round(list[0].km).toLocaleString()} km / ${t('distance')}`
                   }
               ]
             : []
