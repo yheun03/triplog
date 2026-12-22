@@ -10,6 +10,10 @@
 
 Nuxt 4, Vue 3, TypeScript, SCSS, MapLibre로 정적 HTML을 생성합니다. 이 저장소 루트가 앱 루트이며 client 폴더를 중복 생성하지 않습니다. 서버, 데이터베이스, 로그인과 콘텐츠 저장 API는 없습니다. 공통 지침은 CLAUDE.md 한 곳에서 관리합니다. 정적 콘텐츠에는 API 계층을 만들지 않습니다.
 
+## 프로젝트 위치
+
+GitHub 프로젝트는 `/Users/eun/Desktop/GITHUB/` 아래에서 관리합니다. Triplog의 경로는 `/Users/eun/Desktop/GITHUB/triplog`입니다.
+
 ## 실행
 
 Node.js 26.15.1에서 검증합니다. 전역 Node 설정을 바꾸지 말고 버전 관리자를 사용하세요.
