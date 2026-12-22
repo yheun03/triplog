@@ -9,7 +9,8 @@ const root = process.env.TRIPLOG_CONTENT_ROOT
 function createMarkdown() {
     const md = new MarkdownIt({ html: false, linkify: false })
     md.core.ruler.push('section-headings', (state) => {
-        for (const token of state.tokens) if (token.tag === 'h1') token.tag = 'h2'
+        for (const token of state.tokens)
+            if (/^h[1-6]$/.test(token.tag)) token.tag = `h${Math.min(6, Number(token.tag.slice(1)) + 1)}`
     })
     return md
 }

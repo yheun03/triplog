@@ -23,7 +23,7 @@ export default defineNuxtConfig({
             ],
             script: [
                 {
-                    innerHTML: `(function(){try{var t=localStorage.getItem('ui:theme')||'system';document.documentElement.dataset.theme=t==='system'?(matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light'):t}catch(e){document.documentElement.dataset.theme='light'}})()`
+                    innerHTML: `(function(){var t='system';try{var s=localStorage.getItem('ui:theme');if(['light','dark','system'].indexOf(s)>=0)t=s}catch(e){}document.documentElement.dataset.theme=t==='system'?(matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light'):t})()`
                 }
             ]
         }

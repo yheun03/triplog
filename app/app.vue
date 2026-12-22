@@ -59,7 +59,8 @@ function applyTheme() {
 onMounted(() => {
     media = matchMedia('(prefers-color-scheme: dark)')
     try {
-        theme.value = localStorage.getItem('ui:theme') || 'system'
+        const saved = localStorage.getItem('ui:theme')
+        theme.value = themes.includes(saved as (typeof themes)[number]) ? saved! : 'system'
     } catch {
         /* 시스템 설정 유지 */
     }
