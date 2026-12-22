@@ -67,3 +67,12 @@ test('저장소 차단과 알 수 없는 정적 경로', async ({ page }) => {
     expect(response?.status()).toBe(404)
     await expect(page.locator('h1')).toContainText('404')
 })
+
+test('WebGL 미지원에서도 대체 지도와 항공 기록을 제공한다', async ({ page }) => {
+    await page.addInitScript(() =>
+        Object.defineProperty(HTMLCanvasElement.prototype, 'getContext', { value: () => null })
+    )
+    await page.goto('http://127.0.0.1:4173/triplog/atlas/')
+    await expect(page.locator('.atlas__static')).toBeVisible()
+    await expect(page.locator('.flight-row')).toHaveCount(28)
+})

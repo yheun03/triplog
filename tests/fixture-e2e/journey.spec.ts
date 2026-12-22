@@ -38,3 +38,11 @@ test('스토리 정적 본문과 비공개 경로 제외', async ({ page }) => {
     const response = await page.goto('journeys/private-draft/')
     expect(response?.status()).toBe(404)
 })
+
+test('JavaScript 없이도 여행 본문을 정적 HTML로 제공한다', async ({ browser }) => {
+    const context = await browser.newContext({ javaScriptEnabled: false })
+    const page = await context.newPage()
+    await page.goto('http://127.0.0.1:4174/triplog/journeys/fixture-000/')
+    await expect(page.locator('.prose').first()).toContainText('Fixture journal body')
+    await context.close()
+})

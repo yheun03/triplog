@@ -17,11 +17,13 @@
             }}
         </p>
         <div class="atlas__controls">
-            <button :disabled="failed" :aria-label="english ? 'Zoom in' : '확대'" @click="map?.zoomIn()">+</button
-            ><button :disabled="failed" :aria-label="english ? 'Zoom out' : '축소'" @click="map?.zoomOut()">−</button
-            ><button :disabled="failed" @click="reset">{{ t('reset') }}</button
-            ><button :disabled="failed" @click="fit">{{ english ? 'Fit' : '영역 맞춤' }}</button
-            ><button :disabled="failed" @click="toggleGlobe">{{ globe ? '2D' : 'Globe' }}</button
+            <button :disabled="failed || !loaded" :aria-label="english ? 'Zoom in' : '확대'" @click="map?.zoomIn()">
+                +</button
+            ><button :disabled="failed || !loaded" :aria-label="english ? 'Zoom out' : '축소'" @click="map?.zoomOut()">
+                −</button
+            ><button :disabled="failed || !loaded" @click="reset">{{ t('reset') }}</button
+            ><button :disabled="failed || !loaded" @click="fit">{{ english ? 'Fit' : '영역 맞춤' }}</button
+            ><button :disabled="failed || !loaded" @click="toggleGlobe">{{ globe ? '2D' : 'Globe' }}</button
             ><button @click="fullscreen">{{ english ? 'Full screen' : '전체 화면' }}</button>
         </div>
         <p class="atlas__legend">
@@ -71,7 +73,8 @@ const { airports } = useArchive(),
 const shell = ref<HTMLElement>(),
     container = ref<HTMLElement>(),
     failed = ref(false),
-    globe = ref(false)
+    globe = ref(false),
+    loaded = ref(false)
 let map: LibreMap | undefined,
     disposed = false,
     observer: ResizeObserver | undefined
@@ -117,7 +120,7 @@ function source(id: string, data: FeatureCollection) {
     if (s?.type === 'geojson') (s as GeoJSONSource).setData(data)
 }
 function update() {
-    if (!map?.isStyleLoaded()) return
+    if (!map?.getSource('routes')) return
     source('routes', routes())
     source('places', points())
     source('place-route', {
@@ -193,7 +196,7 @@ function focusPlace() {
         })
 }
 function moving() {
-    if (!map?.isStyleLoaded()) return
+    if (!map?.getSource('moving')) return
     const coordinates = props.movingPoint
     source('moving', {
         type: 'FeatureCollection',
@@ -339,6 +342,7 @@ onMounted(async () => {
                 if (code && code !== '-99') emit('country', String(code))
                 map?.easeTo({ center: e.lngLat as LngLatLike, zoom: 3, duration: reduced() ? 0 : 700 })
             })
+            loaded.value = true
             update()
             if (props.flights.length === 1) fit()
             focusPlace()
