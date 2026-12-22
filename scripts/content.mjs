@@ -200,7 +200,73 @@ if (command === 'add') {
         }
     }
     for (const t of trips) for (const id of t.flights) if (!seen.has(id)) throw new Error(`항공편 연결 오류: ${id}`)
-    await writeFile(join(root, 'data/archive.json'), JSON.stringify({ trips, photos, stories, flights }, null, 4))
+    const allowedPhotos = new Set(
+        photos
+            .flatMap((photo) => [photo.src, photo.fullSrc, ...(photo.variants || []).map((v) => v.src)])
+            .filter(Boolean)
+    )
+    async function filesIn(dir) {
+        const entries = await readdir(dir, { withFileTypes: true }).catch((e) => {
+            if (e.code === 'ENOENT') return []
+            throw e
+        })
+        return (
+            await Promise.all(entries.map((e) => (e.isDirectory() ? filesIn(join(dir, e.name)) : [join(dir, e.name)])))
+        ).flat()
+    }
+    for (const file of await filesIn(join(root, 'public/images/trips'))) {
+        const relative = file.slice(join(root, 'public').length + 1)
+        if (!allowedPhotos.has(relative)) throw new Error(`공개 승인 콘텐츠에서 참조하지 않는 이미지: ${relative}`)
+    }
+    for (const trip of trips) {
+        if (trip.cover && !photos.some((p) => p.id === trip.cover || p.src === trip.cover))
+            throw new Error(`대표 사진 참조 오류: ${trip.id}`)
+        for (const day of trip.days)
+            for (const block of day.blocks || []) {
+                if (block.url && !/^https:\/\//.test(block.url)) throw new Error(`외부 링크 오류: ${trip.id}/${day.id}`)
+                for (const id of block.photos || [])
+                    if (!photos.some((p) => p.id === id)) throw new Error(`블록 사진 참조 오류: ${id}`)
+                if (block.placeId && !trip.places.some((p) => p.id === block.placeId))
+                    throw new Error(`블록 장소 참조 오류: ${block.placeId}`)
+                if (block.flightId && !seen.has(block.flightId))
+                    throw new Error(`블록 항공편 참조 오류: ${block.flightId}`)
+            }
+    }
+    const tripFields = [
+        'id',
+        'title',
+        'status',
+        'visibility',
+        'startDate',
+        'endDate',
+        'countries',
+        'cities',
+        'description',
+        'flights',
+        'cover',
+        'days',
+        'blog',
+        'places',
+        'type',
+        'companion',
+        'season',
+        'continent',
+        'tags',
+        'currency',
+        'timeZone',
+        'nativeName',
+        'englishName',
+        'featured',
+        'memorable',
+        'epilogue'
+    ]
+    const safeTrips = trips.map((trip) =>
+        Object.fromEntries(tripFields.filter((key) => trip[key] !== undefined).map((key) => [key, trip[key]]))
+    )
+    await writeFile(
+        join(root, 'data/archive.json'),
+        JSON.stringify({ trips: safeTrips, photos, stories, flights }, null, 4)
+    )
     const routes = [
         '',
         'atlas/',
