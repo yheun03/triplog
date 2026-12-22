@@ -19,3 +19,5 @@
 로고와 개인 콘텐츠에 다른 데이터의 라이선스를 확대 적용하지 않습니다. 항공사 로고와 기체 사진은 권리 확인 전에는 가져오지 않았습니다.
 
 디자인 방향 검토에는 Apple iPhone 제품 페이지의 제목과 섹션 위계, Flighty의 항공 정보 우선순위, National Geographic Travel의 사진과 기사 계층, Airbnb의 목적별 탐색을 참고했습니다. Google Earth는 현재 문서 접근 환경에서 지원되지 않는다는 화면을 반환했고 Awwwards 여행 페이지는 접근에 실패했으므로 실제 화면을 검토했다고 기록하지 않습니다. Apple Photos Memories의 앱 화면도 검증하지 않았습니다. 서비스 자산은 복사하지 않았습니다.
+
+Pretendard는 공식 orioncactus/pretendard의 커밋 7aeb0698819be2b4097dae8ec8fe6a795e5cf3ae에서 가져왔습니다. public/fonts/OFL.txt를 함께 제공하며 Unicode 서브셋 바이너리는 변경하지 않았습니다. CSS의 font-display만 optional로 조정했습니다. 워드마크는 해당 글꼴의 700 굵기 윤곽에서 제작했습니다.

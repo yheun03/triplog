@@ -1,11 +1,70 @@
-# 콘텐츠 관리
+# 여행과 스토리 콘텐츠 관리
 
-`npm run trip:add`를 실행하고 질문에 답합니다. 영문 slug는 직접 확인합니다. 생성 상태는 항상 draft입니다. content/trips/연도/slug/index.json과 day-01.md, photos.json, places.json이 생성됩니다.
+## 여행 생성과 공개
 
-일자별 Markdown을 day-02.md 형식으로 추가하면 이름순으로 읽습니다. 일반 제목, 본문, 인용문, 목록, 이미지와 링크를 지원합니다. HTML 직접 삽입은 비활성화되어 있습니다. 영어 번역이 없는 여행기는 한국어 원문입니다.
+```sh
+npm run trip:add
+```
 
-index.json의 status를 published, visibility를 public으로 바꾸면 공개 대상이 됩니다. 공개 전 날짜, 국가, 도시, 본문과 사진의 개인정보를 검토하세요. 사진은 approved=true인 항목만 공개 목록에 반영됩니다.
+질문에 답하면 content/trips/연도/slug 아래에 index.json, 전체 일차 Markdown, photos.json과 places.json이 생성됩니다. 항상 draft 상태로 시작하며 새 폴더의 .gitignore로 원본 초안의 Git 추적도 차단합니다. 비영문 제목은 안전한 영문 기본 slug를 제안하므로 알아보기 좋은 이름으로 변경하세요.
 
-`npm run content:check`로 검증하고 `npm run generate`로 반영합니다. 새 폴더는 자동 검색하므로 import 문을 추가할 필요가 없습니다. 본문 수정은 해당 Markdown을 수정합니다. 비공개 데이터는 Git에 추가하지 말고 private에 원본을 보관하세요.
+날짜와 도시, 국가, 연결 항공편을 확인하고 일자별 Markdown을 편집합니다. Markdown의 직접 HTML과 위험한 링크는 허용하지 않습니다. 본문의 # 제목은 페이지 안에서 h2로 표시됩니다. 사진 속 얼굴, 예약번호와 개인 장소의 공개 범위도 직접 검토하세요.
 
-대표 여행과 스토리 편집 기능은 현재 미구현입니다. 기존 항공편만으로 여행 기간이나 방문을 생성하지 않습니다.
+```sh
+npm run trip:import -- --trip 2026-example --markdown /path/to/day.md --day day-01 --replace
+```
+
+--replace가 없으면 기존 Markdown을 덮어쓰지 않습니다. --dry-run으로 쓰기 없이 확인할 수 있습니다.
+
+준비가 끝나면 index.json의 status를 published, visibility를 public으로 설정하고 공개 전환 명령을 실행합니다.
+
+```sh
+npm run trip:publish -- --trip 2026-example
+npm run content:check
+npm run generate
+```
+
+전체 공개 검증을 통과해야 초안의 Git 제외를 해제합니다. git diff로 실제 공개 내용을 확인한 다음 커밋합니다. 승인되지 않은 사진이나 비공개 기록을 public에 옮기지 마세요.
+
+## index.json 예시
+
+아래는 형식 설명용이며 개인의 실제 여행 기록이 아닙니다.
+
+```json
+{
+    "id": "2026-example",
+    "title": "여행 제목",
+    "status": "draft",
+    "visibility": "private",
+    "startDate": "2026-01-01",
+    "endDate": "2026-01-02",
+    "countries": ["JP"],
+    "cities": ["도시명"],
+    "description": "작성한 여행 소개",
+    "flights": [],
+    "timeZone": "Asia/Tokyo",
+    "currency": "JPY",
+    "season": "winter",
+    "companion": "solo",
+    "type": "international",
+    "continent": "AS",
+    "cover": "공개 사진 ID",
+    "featured": false,
+    "memorable": false,
+    "days": [{ "id": "day-01", "date": "2026-01-01", "blocks": [] }]
+}
+```
+
+대표 여행은 featured, 주관적인 올해의 여행은 memorable, 대표 사진은 cover에 사진 ID를 지정합니다. 영어 도시명은 englishName, 원어 표기는 nativeName, 마무리 글은 epilogue, 원문 링크는 blog를 사용합니다. 등록된 값이 없는 필터는 화면에서 생략합니다.
+
+## 장소와 블록
+
+places.json의 장소는 id, name, city, country, lat, lng, day, order, public을 사용합니다. 공개가 허용된 관광지나 도시 중심 좌표만 입력하고 public을 true로 명시해야 지도에 포함됩니다. 숙소나 개인 장소의 정확한 위치는 등록하지 마세요.
+
+days의 blocks는 text, quote, photo, panorama, pair, asymmetric, slideshow, place, flight, tip, cost, stay, food, link, divider를 지원합니다. 사진은 photos 배열에 사진 ID, 장소는 placeId, 항공편은 flightId를 연결합니다. text와 title은 일반 문자열이며 링크는 HTTPS만 사용합니다. 비용은 amount와 currency로 표시합니다.
+
+## 스토리
+
+content/stories/slug/index.json에 id, title, description, date, status, visibility를 설정하고 body.md를 작성합니다. 공개 조건은 여행과 동일합니다. airline, trips, cover, externalUrl을 지정하면 해당 항공 기록과 여행, 외부 아카이브를 연결합니다.
+
+Goodbye Asiana 초안은 원문을 작성하기 전까지 공개하지 마세요. 영어 번역이 없는 본문은 원문으로 안내합니다. 새 콘텐츠 폴더는 자동 검색하며 Vue 코드나 수동 import를 추가하지 않습니다.
