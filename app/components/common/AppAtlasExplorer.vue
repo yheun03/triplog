@@ -18,10 +18,23 @@
         :places="points"
         :visited-countries="visited"
         :moving-point="frame?.point"
+        :moving-bearing="frame?.bearing"
+        @airport="selectedAirport = $event"
         @select="openFlight"
         @place="selectedPlace = $event"
         @country="selectedCountry = $event"
     />
+    <aside v-if="selectedAirport" class="atlas-panel">
+        <button @click="selectedAirport = ''">{{ t('close') }}</button>
+        <h2>{{ selectedAirport }}</h2>
+        <AppFlightList
+            :flights="
+                filteredFlights.filter(
+                    (f) => f.departure.airport === selectedAirport || f.arrival.airport === selectedAirport
+                )
+            "
+        />
+    </aside>
     <div class="atlas-summary" aria-live="polite">
         <span>{{ matchedTrips.length }} {{ t('tripsCount') }}</span
         ><span>{{ filteredFlights.length }} {{ t('flightsCount') }}</span>
@@ -131,6 +144,7 @@ const matchedTrips = computed(() =>
     )
 )
 const visited = computed(() => [...new Set(matchedTrips.value.flatMap((t) => t.countries))])
+const selectedAirport = ref('')
 const allPhotos = ref<Photo[]>(photos)
 watch(
     mode,
@@ -155,7 +169,7 @@ const selectedTrips = computed(() =>
         .sort((a, b) => a.startDate.localeCompare(b.startDate))
 )
 const selectedPhoto = computed(() => photos.find((p) => selectedTrips.value.some((t) => t.id === p.tripId)))
-const frame = ref<{ tripId: string; flightId?: string; point?: [number, number] }>()
+const frame = ref<{ tripId: string; flightId?: string; point?: [number, number]; bearing?: number }>()
 function countryName(code: string) {
     return code ? new Intl.DisplayNames([english.value ? 'en' : 'ko'], { type: 'region' }).of(code) : ''
 }

@@ -43,3 +43,16 @@ export function splitDateline(points: [number, number][]) {
     }
     return segments.filter((s) => s.length > 1)
 }
+export function bearing(a: [number, number], b: [number, number]) {
+    const r = Math.PI / 180,
+        delta = (b[0] - a[0]) * r
+    return (
+        (Math.atan2(
+            Math.sin(delta) * Math.cos(b[1] * r),
+            Math.cos(a[1] * r) * Math.sin(b[1] * r) - Math.sin(a[1] * r) * Math.cos(b[1] * r) * Math.cos(delta)
+        ) /
+            r +
+            360) %
+        360
+    )
+}

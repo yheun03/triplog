@@ -45,9 +45,11 @@
 </template>
 <script setup lang="ts">
 import type { Trip } from '~/types/archive'
-import { greatCircle } from '~/utils/geo'
+import { greatCircle, bearing } from '~/utils/geo'
 const props = defineProps<{ trips: Trip[] }>(),
-    emit = defineEmits<{ frame: [value: { tripId: string; flightId?: string; point?: [number, number] }] }>()
+    emit = defineEmits<{
+        frame: [value: { tripId: string; flightId?: string; point?: [number, number]; bearing?: number }]
+    }>()
 const { flights, airports, photos } = useArchive(),
     { t, english, link } = useLanguage()
 const records = computed(() => [...props.trips].sort((a, b) => a.startDate.localeCompare(b.startDate)))
@@ -56,22 +58,28 @@ const index = ref(0),
     speed = ref(1),
     playing = ref(false)
 const photo = computed(() => photos.find((p) => p.id === records.value[index.value]?.cover))
+const shell = ref<HTMLElement>()
+let visible = true,
+    observer: IntersectionObserver | undefined
 let timer: ReturnType<typeof setInterval> | undefined
 function frame() {
     const trip = records.value[index.value]
     if (!trip) return
     const segments = trip.flights.map((id) => flights.find((f) => f.id === id)).filter(Boolean)
     const f = segments[Math.min(segments.length - 1, Math.floor(progress.value * segments.length))]
+    let direction = 0
     let point: [number, number] | undefined
     if (f) {
         const a = airports[f.departure.airport],
             b = airports[f.arrival.airport]
         if (a && b) {
             const path = greatCircle([a.lng, a.lat], [b.lng, b.lat], 100)
-            point = path[Math.min(100, Math.floor(((progress.value * segments.length) % 1) * 100))]
+            const at = Math.min(99, Math.floor(((progress.value * segments.length) % 1) * 100))
+            point = path[at]
+            direction = bearing(path[at]!, path[at + 1]!)
         }
     }
-    emit('frame', { tripId: trip.id, flightId: f?.id, point })
+    emit('frame', { tripId: trip.id, flightId: f?.id, point, bearing: direction })
 }
 function restart() {
     playing.value = false
@@ -86,8 +94,10 @@ watch(index, () => {
 watch(() => props.trips, restart)
 onMounted(() => {
     frame()
+    observer = new IntersectionObserver((entries) => (visible = !!entries[0]?.isIntersecting))
+    if (shell.value) observer.observe(shell.value)
     timer = setInterval(() => {
-        if (!playing.value || document.hidden) return
+        if (!playing.value || document.hidden || !visible) return
         progress.value += 0.025 * speed.value
         if (progress.value >= 1) {
             if (index.value < records.value.length - 1) index.value++
@@ -99,5 +109,8 @@ onMounted(() => {
         frame()
     }, 100)
 })
-onBeforeUnmount(() => clearInterval(timer))
+onBeforeUnmount(() => {
+    clearInterval(timer)
+    observer?.disconnect()
+})
 </script>

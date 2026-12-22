@@ -42,6 +42,7 @@ const props = withDefaults(
         visitedCountries?: string[]
         focus?: { lat: number; lng: number; id?: string }
         movingPoint?: [number, number]
+        movingBearing?: number
         showRoutes?: boolean
         showPoints?: boolean
         connectPlaces?: boolean
@@ -54,7 +55,8 @@ const props = withDefaults(
         showPoints: true,
         follow: true,
         focus: undefined,
-        movingPoint: undefined
+        movingPoint: undefined,
+        movingBearing: 0
     }
 )
 const emit = defineEmits<{ select: [id: string]; place: [id: string]; country: [code: string]; manual: [] }>()
@@ -91,7 +93,13 @@ function routes() {
 function points() {
     return {
         type: 'FeatureCollection' as const,
-        features: props.places.map((p) => ({
+        features: [
+            ...props.places,
+            ...[...new Set(props.flights.flatMap((f) => [f.departure.airport, f.arrival.airport]))].flatMap((code) => {
+                const a = airports[code]
+                return a ? [{ id: `airport-${code}`, name: code, lat: a.lat, lng: a.lng }] : []
+            })
+        ].map((p) => ({
             type: 'Feature' as const,
             properties: { id: p.id, name: p.name },
             geometry: { type: 'Point' as const, coordinates: [p.lng, p.lat] }
@@ -179,7 +187,15 @@ function moving() {
     const coordinates = props.movingPoint
     source('moving', {
         type: 'FeatureCollection',
-        features: coordinates ? [{ type: 'Feature', properties: {}, geometry: { type: 'Point', coordinates } }] : []
+        features: coordinates
+            ? [
+                  {
+                      type: 'Feature',
+                      properties: { bearing: props.movingBearing },
+                      geometry: { type: 'Point', coordinates }
+                  }
+              ]
+            : []
     })
 }
 onMounted(async () => {
@@ -216,7 +232,7 @@ onMounted(async () => {
                 ]
             }
         })
-        map.on('load', () => {
+        map.on('load', async () => {
             if (!map) return
             map.addSource('routes', { type: 'geojson', data: routes() })
             map.addLayer({
@@ -264,15 +280,25 @@ onMounted(async () => {
                 }
             })
             map.addSource('moving', { type: 'geojson', data: { type: 'FeatureCollection', features: [] } })
+            const icon = new Image(32, 32)
+            icon.src =
+                'data:image/svg+xml,' +
+                encodeURIComponent(
+                    '<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32"><path d="M16 2l3 11 11 6v3l-11-3v8l4 3H9l4-3v-8L2 22v-3l11-6z" fill="#ff784e" stroke="#fff" stroke-width="1"/></svg>'
+                )
+            await icon.decode()
+            if (disposed || !map) return
+            map.addImage('replay-plane', icon)
             map.addLayer({
                 id: 'moving',
-                type: 'circle',
+                type: 'symbol',
                 source: 'moving',
-                paint: {
-                    'circle-radius': 7,
-                    'circle-color': '#ff4500',
-                    'circle-stroke-color': '#fff',
-                    'circle-stroke-width': 2
+                layout: {
+                    'icon-image': 'replay-plane',
+                    'icon-size': 1,
+                    'icon-rotate': ['get', 'bearing'],
+                    'icon-rotation-alignment': 'map',
+                    'icon-allow-overlap': true
                 }
             })
             map.on('click', 'routes', (e) => {
@@ -280,8 +306,9 @@ onMounted(async () => {
                 if (id) emit('select', String(id))
             })
             map.on('click', 'places', (e) => {
-                const id = e.features?.[0]?.properties?.id
-                if (id) emit('place', String(id))
+                const id = String(e.features?.[0]?.properties?.id || '')
+                if (id.startsWith('airport-')) emit('airport', id.slice(8))
+                else if (id) emit('place', id)
             })
             map.on('click', 'clusters', async (e) => {
                 const feature = e.features?.[0]
