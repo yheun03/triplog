@@ -19,6 +19,9 @@ for (const path of [
     'eslint.config.mjs'
 ])
     await cp(join(source, path), join(root, path), { recursive: true })
+// Keep approved personal photos out of the isolated demo archive.
+await rm(join(root, 'public/images/trips'), { recursive: true, force: true })
+await rm(join(root, 'public/images/og'), { recursive: true, force: true })
 await symlink(join(source, 'node_modules'), join(root, 'node_modules'), 'dir')
 await mkdir(join(root, 'content/trips/2026'), { recursive: true })
 await mkdir(join(root, 'content/stories'), { recursive: true })
