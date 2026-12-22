@@ -1,4 +1,4 @@
-import { readdir, readFile, writeFile, mkdir } from 'node:fs/promises'
+import { readdir, readFile, writeFile, mkdir, unlink } from 'node:fs/promises'
 import MarkdownIt from 'markdown-it'
 import { resolve, join } from 'node:path'
 import { createInterface } from 'node:readline/promises'
@@ -263,9 +263,25 @@ if (command === 'add') {
     const safeTrips = trips.map((trip) =>
         Object.fromEntries(tripFields.filter((key) => trip[key] !== undefined).map((key) => [key, trip[key]]))
     )
+    await mkdir(join(root, 'data/details'), { recursive: true })
+    for (const file of await readdir(join(root, 'data/details')))
+        if (file.endsWith('.json')) await unlink(join(root, 'data/details', file))
+    for (const trip of safeTrips)
+        await writeFile(
+            join(root, 'data/details', `${trip.id}.json`),
+            JSON.stringify({ ...trip, photos: photos.filter((p) => p.tripId === trip.id) }, null, 4)
+        )
+    await writeFile(join(root, 'data/photos.json'), JSON.stringify(photos, null, 4))
+    const coverIds = new Set([...trips.map((t) => t.cover), ...stories.map((t) => t.cover)].filter(Boolean))
+    const previewPhotos = photos.filter((photo) => coverIds.has(photo.id) || coverIds.has(photo.src) || photo.featured)
+    const summaries = safeTrips.map((trip) => ({
+        ...trip,
+        days: [],
+        photoCount: photos.filter((photo) => photo.tripId === trip.id).length
+    }))
     await writeFile(
         join(root, 'data/archive.json'),
-        JSON.stringify({ trips: safeTrips, photos, stories, flights }, null, 4)
+        JSON.stringify({ trips: summaries, photos: previewPhotos, stories, flights }, null, 4)
     )
     const routes = [
         '',

@@ -44,6 +44,8 @@ export interface Trip {
     timeZone?: string
     nativeName?: string
     englishName?: string
+    photos?: Photo[]
+    photoCount?: number
     featured?: boolean
     memorable?: boolean
     epilogue?: string

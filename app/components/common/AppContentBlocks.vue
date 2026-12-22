@@ -32,9 +32,9 @@
     </template>
 </template>
 <script setup lang="ts">
-import type { ContentBlock, Place } from '~/types/archive'
-const props = defineProps<{ blocks: ContentBlock[]; places: Place[] }>(),
+import type { ContentBlock, Place, Photo } from '~/types/archive'
+const props = defineProps<{ blocks: ContentBlock[]; places: Place[]; photoRecords?: Photo[] }>(),
     { photos, flights } = useArchive()
-const images = (block: ContentBlock) => photos.filter((p) => block.photos?.includes(p.id))
+const images = (block: ContentBlock) => (props.photoRecords || photos).filter((p) => block.photos?.includes(p.id))
 const place = (block: ContentBlock) => props.places.find((p) => p.id === block.placeId)
 </script>

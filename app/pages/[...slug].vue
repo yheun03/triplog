@@ -75,7 +75,7 @@
                 >
             </section>
         </template>
-        <AppJourneyDetail v-else-if="trip" :trip="trip" />
+        <AppJourneyDetail v-else-if="trip" :trip="detail || trip" />
         <section v-else-if="story" class="section"><AppStories :story="story" /></section>
         <AppFlightDetail v-else-if="flight" :flight="flight" />
         <template v-else>
@@ -138,13 +138,14 @@
             <section v-else class="section section--compact">
                 <AppAtlasExplorer v-if="section === 'atlas'" />
                 <AppJourneys v-else-if="section === 'journeys'" />
-                <AppGallery v-else-if="section === 'gallery'" :photos="photos" />
+                <AppGallery v-else-if="section === 'gallery'" :photos="galleryPhotos" />
                 <AppStories v-else-if="section === 'stories'" />
             </section>
         </template>
     </div>
 </template>
 <script setup lang="ts">
+import type { Trip, Photo } from '~/types/archive'
 import { statistics } from '~/utils/statistics'
 const { t, english, link } = useLanguage()
 const ready = ref(false)
@@ -166,6 +167,10 @@ const flight = computed(() =>
     section.value === 'flights' && parts.value[1] ? flights.find((f) => f.id === parts.value[1]) : undefined
 )
 const trip = computed(() => (section.value === 'journeys' ? trips.find((t) => t.id === parts.value[1]) : undefined))
+const detailLoaders = import.meta.glob<{ default: Trip }>('../../data/details/*.json')
+const detail = trip.value ? (await detailLoaders[`../../data/details/${trip.value.id}.json`]?.())?.default : undefined
+const galleryPhotos: Photo[] =
+    section.value === 'gallery' ? ((await import('../../data/photos.json')).default as Photo[]) : []
 const story = computed(() => (section.value === 'stories' ? stories.find((s) => s.id === parts.value[1]) : undefined))
 if (
     !sections.includes(section.value as (typeof sections)[number]) ||
@@ -246,12 +251,69 @@ useSeoMeta({
         (english.value
             ? 'A personal archive of journeys and flights.'
             : '여행과 비행의 순간을 기록하는 개인 아카이브.'),
-    ogImage: 'https://yheun03.github.io/triplog/icons/og.png',
+    ogTitle: () => trip.value?.title || story.value?.title || `${sectionTitle.value} | Triplog.`,
+    ogDescription: () =>
+        trip.value?.description ||
+        story.value?.description ||
+        descriptions.value[section.value] ||
+        'Interactive Travel Archive',
+    ogUrl: () => canonical.value,
+    ogLocale: () => (english.value ? 'en_US' : 'ko_KR'),
+    ogType: () => (trip.value || story.value ? 'article' : 'website'),
+    ogImage: () =>
+        trip.value || story.value
+            ? `https://yheun03.github.io/triplog/images/og/${trip.value?.id || story.value?.id}.png`
+            : 'https://yheun03.github.io/triplog/icons/og.png',
     twitterCard: 'summary_large_image'
 })
+const schema = computed(() => {
+    const base = 'https://yheun03.github.io/triplog/'
+    const author = { '@type': 'Person', '@id': base + '#author', name: 'Younghwan Eun', alternateName: '은영환' }
+    const title = trip.value?.title || story.value?.title || sectionTitle.value
+    const page = {
+        '@type': trip.value ? 'BlogPosting' : story.value ? 'Article' : flight.value ? 'WebPage' : 'CollectionPage',
+        '@id': canonical.value,
+        name: title,
+        headline: title,
+        url: canonical.value,
+        inLanguage: trip.value || story.value ? 'ko' : english.value ? 'en' : 'ko',
+        description: trip.value?.description || story.value?.description || descriptions.value[section.value],
+        author: trip.value || story.value ? { '@id': base + '#author' } : undefined
+    }
+    const crumbs = {
+        '@type': 'BreadcrumbList',
+        itemListElement: [
+            { '@type': 'ListItem', position: 1, name: 'Triplog.', item: base },
+            {
+                '@type': 'ListItem',
+                position: 2,
+                name: sectionTitle.value,
+                item: base + (english.value ? 'en/' : '') + (section.value === 'home' ? '' : section.value + '/')
+            },
+            ...(trip.value || story.value || flight.value
+                ? [{ '@type': 'ListItem', position: 3, name: title, item: canonical.value }]
+                : [])
+        ]
+    }
+    return {
+        '@context': 'https://schema.org',
+        '@graph': [
+            author,
+            ...(section.value === 'home' ? [{ '@type': 'WebSite', name: 'Triplog.', url: base }] : []),
+            page,
+            crumbs
+        ]
+    }
+})
 useHead(() => ({
+    script: [{ type: 'application/ld+json', innerHTML: JSON.stringify(schema.value).replace(/</g, '\\u003c') }],
     link: [
         { rel: 'canonical', href: canonical.value },
+        {
+            rel: 'alternate',
+            hreflang: 'x-default',
+            href: `https://yheun03.github.io/triplog${route.path.replace(/^\/en/, '')}`
+        },
         {
             rel: 'alternate',
             hreflang: 'ko',

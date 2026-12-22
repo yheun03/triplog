@@ -58,6 +58,7 @@ const annualTrips = computed(() =>
     trips.filter((t) => t.startDate.startsWith(year.value)).sort((a, b) => a.startDate.localeCompare(b.startDate))
 )
 const annualPhotos = computed(() => photos.filter((p) => annualTrips.value.some((t) => t.id === p.tripId)))
+const annualPhotoCount = computed(() => annualTrips.value.reduce((sum, t) => sum + (t.photoCount || 0), 0))
 const featuredPhoto = computed(() => annualPhotos.value.find((p) => p.featured))
 const autoplay = ref(false)
 let timer: ReturnType<typeof setInterval> | undefined
@@ -174,9 +175,7 @@ const slides = computed(() => [
             value: t.title,
             note: t.description
         })),
-    ...(annualPhotos.value.length
-        ? [{ label: t('photosCount'), value: String(annualPhotos.value.length), note: '' }]
-        : []),
+    ...(annualPhotoCount.value ? [{ label: t('photosCount'), value: String(annualPhotoCount.value), note: '' }] : []),
     { label: t('aircraftCount'), value: String(result.value.aircraft), note: '' },
     ...(result.value.trips
         ? [
