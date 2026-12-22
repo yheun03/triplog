@@ -34,7 +34,10 @@
         <AppLogo />
         <p>Places I've been, moments I've kept.</p>
         <span>© {{ new Date().getFullYear() }} Younghwan Eun</span
-        ><a href="https://github.com/yheun03/triplog">GitHub ↗</a>
+        ><a href="https://github.com/yheun03/triplog">GitHub ↗</a
+        ><a href="https://github.com/yheun03/triplog/blob/main/docs/sources.md">{{
+            english ? 'Data and licenses' : '데이터와 라이선스'
+        }}</a>
     </footer>
 </template>
 <script setup lang="ts">
