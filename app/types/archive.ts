@@ -19,6 +19,10 @@ export interface Flight {
     aircraft: { registration: string | null; type: string | null }
     seat: string | null
     cabin: string | null
+    seatPosition?: 'window' | 'aisle' | 'middle'
+    seatPositionSource?: string
+    distanceKm?: number
+    distanceSource?: 'actual' | 'great-circle'
 }
 export interface Trip {
     id: string
@@ -31,8 +35,21 @@ export interface Trip {
     cities: string[]
     description: string
     flights: string[]
+    type?: string
+    companion?: string
+    season?: string
+    continent?: string
+    tags?: string[]
+    currency?: string
+    timeZone?: string
+    nativeName?: string
+    englishName?: string
+    featured?: boolean
+    memorable?: boolean
+    epilogue?: string
+    places?: Place[]
     cover?: string
-    days: { id: string; html: string }[]
+    days: { id: string; html: string; date?: string; title?: string; blocks?: ContentBlock[] }[]
     blog?: string
 }
 export interface Photo {
@@ -43,4 +60,60 @@ export interface Photo {
     height: number
     alt: string
     approved: boolean
+    variants?: { src: string; width: number; height: number }[]
+    fullSrc?: string
+    country?: string
+    city?: string
+    category?: string
+    featured?: boolean
+    capturedAt?: string | null
+    camera?: string
+}
+export interface Place {
+    id: string
+    name: string
+    city: string
+    country: string
+    lat: number
+    lng: number
+    day: string
+    order: number
+    public: boolean
+}
+export interface Story {
+    id: string
+    title: string
+    description: string
+    date: string
+    html: string
+    airline?: string
+    trips?: string[]
+    cover?: string
+    externalUrl?: string
+}
+export interface ContentBlock {
+    type:
+        | 'text'
+        | 'quote'
+        | 'photo'
+        | 'panorama'
+        | 'pair'
+        | 'asymmetric'
+        | 'slideshow'
+        | 'place'
+        | 'flight'
+        | 'tip'
+        | 'cost'
+        | 'stay'
+        | 'food'
+        | 'link'
+        | 'divider'
+    text?: string
+    title?: string
+    photos?: string[]
+    placeId?: string
+    flightId?: string
+    url?: string
+    amount?: number
+    currency?: string
 }

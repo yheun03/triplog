@@ -41,3 +41,26 @@ export function statistics(flights: Flight[], trips: Trip[], airports: Record<st
         timedFlights: completed.filter((f) => duration(f) !== null).length
     }
 }
+export function flightKm(f: Flight, airports: Record<string, Airport>) {
+    if (f.distanceSource === 'actual' && f.distanceKm !== undefined) return f.distanceKm
+    const a = airports[f.departure.airport],
+        b = airports[f.arrival.airport]
+    return a && b ? distance(a, b) : null
+}
+export function ranking(flights: Flight[], key: (flight: Flight) => string | null) {
+    const groups = new Map<string, Flight[]>()
+    for (const flight of flights) {
+        const value = key(flight)
+        if (value) groups.set(value, [...(groups.get(value) || []), flight])
+    }
+    return [...groups]
+        .map(([name, records]) => ({ name, records, count: records.length }))
+        .sort((a, b) => b.count - a.count || a.name.localeCompare(b.name))
+}
+export function offsetAt(zone: string, date: string) {
+    return (
+        new Intl.DateTimeFormat('en', { timeZone: zone, timeZoneName: 'longOffset' })
+            .formatToParts(new Date(`${date}T12:00:00Z`))
+            .find((part) => part.type === 'timeZoneName')?.value || ''
+    )
+}
