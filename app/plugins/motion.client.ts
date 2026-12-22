@@ -16,7 +16,6 @@ export default defineNuxtPlugin((nuxtApp) => {
             document.querySelectorAll('.section h2, .journey-entry, .stamp-grid button').forEach((element) => {
                 gsap.from(element, {
                     y: matchMedia('(max-width:767px)').matches ? 8 : 12,
-                    opacity: 0.85,
                     duration: 0.45,
                     ease: 'power2.out',
                     scrollTrigger: { trigger: element, start: 'top 90%', once: true }
