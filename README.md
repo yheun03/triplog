@@ -1,79 +1,100 @@
 # Triplog.
 
-여행의 순간과 비행의 기록을 지도, 사진과 타임라인으로 탐색하는 개인 여행 아카이브입니다. 은영환의 포트폴리오 브랜드에서 공통 토큰과 빨간 점을 이어받았습니다.
+여행의 순간과 비행의 기록을 지도, 사진과 타임라인으로 탐색하는 개인 인터랙티브 여행 아카이브입니다. 은영환의 포트폴리오 브랜드와 빨간 점을 이어받아 Nuxt 정적 사이트로 구성했습니다.
 
 [서비스](https://yheun03.github.io/triplog/) | [GitHub](https://github.com/yheun03/triplog)
 
 ![Triplog 홈 화면](docs/images/home.webp)
 
-## 적용 기준
+## 프로젝트 위치와 적용 기준
 
-Nuxt 4, Vue 3, TypeScript, SCSS, MapLibre로 정적 HTML을 생성합니다. 이 저장소 루트가 앱 루트이며 client 폴더를 중복 생성하지 않습니다. 서버, 데이터베이스, 로그인과 콘텐츠 저장 API는 없습니다. 공통 지침은 CLAUDE.md 한 곳에서 관리합니다. 정적 콘텐츠에는 API 계층을 만들지 않습니다.
+GitHub 프로젝트는 `/Users/eun/Desktop/GITHUB/`에서 관리하며 이 프로젝트의 실제 경로는 `/Users/eun/Desktop/GITHUB/triplog`입니다. 저장소 루트가 Nuxt 앱 루트입니다. 공통 개발 지침은 CLAUDE.md, 프로젝트별 내용은 이 문서와 docs에서 관리합니다.
 
-## 프로젝트 위치
+별도 서버, DB, 로그인, 관리자, 외부 CMS와 유료 API가 없습니다. 운영 콘텐츠는 저장소 내부의 JSON, Markdown과 승인된 이미지입니다. 브라우저는 공개 콘텐츠를 열람하며 저장소에 기록을 작성하지 않습니다.
 
-GitHub 프로젝트는 `/Users/eun/Desktop/GITHUB/` 아래에서 관리합니다. Triplog의 경로는 `/Users/eun/Desktop/GITHUB/triplog`입니다.
+## 주요 화면
 
-## 실행
+| 화면 | 기능 |
+| --- | --- |
+| Home | 실제 대표 사진 커버와 전환, 통계, 최근 비행과 사진 및 스토리 |
+| Atlas | 국가, 도시, 항공편, 사진, 타임라인 모드, 필터와 지도 및 여행 재생 |
+| Journeys | Grid, List, Timeline, 검색과 분류, 상세와 스크롤 지도 연동 |
+| Flights | 항공편 검색과 상세, 현지 시각, 통계, 기체와 항공사 컬렉션 |
+| Gallery | 사진 분류, 반응형 이미지, Lightbox와 키보드 및 Swipe |
+| Passport | 실제 여행의 기념 스탬프, 페이지와 필터, SVG 저장 |
+| Wrapped | 연도별 결산, 자동 및 수동 슬라이드, PNG와 URL 공유 |
+| Stories | 정적 Markdown 이야기와 연결 항공 기록, 관련 프로젝트 |
 
-Node.js 26.15.1에서 검증합니다. 전역 Node 설정을 바꾸지 말고 버전 관리자를 사용하세요.
+한국어와 영어, Light와 Dark 및 System 테마를 지원합니다. 본문의 번역이 없으면 원문임을 안내합니다. [구현 상태와 콘텐츠 조건](docs/status.md)을 참고하세요.
+
+## 데이터 현황
+
+초기 항공 기록은 Clone Flighty 2026-10-22 공개 스냅샷의 completed 28편입니다. 해당 날짜, 공항, 편명, 시각, 기종, 등록번호, 좌석과 클래스 공개를 사용자가 승인했습니다. 예정 4편은 날짜가 지나도 자동 승격하지 않습니다. 항공사 7개, 등록번호가 있는 기체 27대입니다.
+
+실제 여행 원문과 공개 승인 사진은 아직 제공되지 않아 여행과 사진은 각각 0건입니다. 공항 이용으로 방문 국가와 도시를 추정하지 않으며 현재 각각 0으로 표시합니다. Goodbye Asiana는 개인 회고 원문이 필요한 초안입니다. 데모 여행 101건은 별도 검사 작업 공간에만 생성합니다.
+
+## 실행과 검사
+
+Node.js 26.15.1에서 검증하며 .nvmrc와 engines를 사용합니다. 기존 프로젝트의 전역 환경을 변경하지 마세요.
 
 ```sh
+cd /Users/eun/Desktop/GITHUB/triplog
 nvm install
 nvm use
 npm ci
 npm run dev
 ```
 
-개발 주소는 http://localhost:3000/triplog/ 입니다.
+개발 서버는 로컬호스트의 http://127.0.0.1:3000/triplog/ 에서 실행합니다.
 
 ```sh
 npm run check
 npm test
 npm run generate
-npx playwright install chromium
+npx playwright install chromium webkit
 npm run test:e2e
+npm run test:fixtures
+npm run test:webkit
 npm run deploy
 ```
 
-build는 Nuxt 운영 빌드, generate는 GitHub Pages에 필요한 정적 빌드입니다. deploy는 검사와 테스트 후 gh-pages 브랜치에 게시합니다. main push CI는 검사만 수행하므로 중복 배포하지 않습니다.
+check는 타입, ESLint와 공개 콘텐츠 검사, build는 Nuxt 운영 빌드, generate는 GitHub Pages 정적 생성과 용량 검사입니다. deploy는 검사, 단위 테스트와 정적 생성 후 gh-pages에 게시합니다. main push CI는 검사만 수행하므로 수동 배포와 중복되지 않습니다. 실제 검증 기록은 [verification.md](docs/verification.md)에 있습니다.
 
-## 화면
+## 구조와 데이터 흐름
 
-Home, Atlas, Journeys, Flights, Gallery, Passport, Wrapped, Stories를 한국어와 영어로 제공합니다. 항공편 상세는 ID별 정적 HTML로 생성됩니다. 사진과 여행 본문이 없는 메뉴에는 빈 화면을 제공합니다. 가짜 여행이나 사진은 포함하지 않습니다.
+- app/pages: 정적 및 동적 경로의 화면 연결
+- app/components/common: 공통 UI와 기능별 화면 구성
+- app/store: 공유 UI 상태
+- app/assets/scss: 포트폴리오 기반 토큰과 반응형 SCSS
+- app/utils: 통계와 지리 계산
+- content/trips: 여행별 JSON, Markdown, 사진과 공개 장소 메타데이터
+- content/stories: 특별 콘텐츠 원문
+- data/archive.json: 생성한 공개 요약
+- data/details: 지연 로딩하는 여행별 생성 데이터
+- data/photos.json: 갤러리에서 로드하는 공개 사진 메타데이터
+- scripts: 등록과 가져오기, 검사, 이미지, OG와 크기 보고
+- tests: 단위, 운영 브라우저, 격리 데모와 WebKit 검사
+- public: 승인된 출력 이미지, 자체 호스팅 지도와 폰트
 
-실제 제공 기능은 항공편 검색, 연도와 항공사 필터, URL 필터 공유, 기체 등록번호별 집계, 현지 시간과 한국 시간, 대권 경로, 2D와 Globe, 지도 확대와 초기화, 클립보드 공유, 시스템 테마입니다. 여행 등록 도구와 Markdown 본문 렌더링, 사진 비공개 가공과 공개 승인 출력, 기본 갤러리 모달이 포함되어 있습니다.
-
-요청 전체가 구현 완료된 상태는 아닙니다. [구현 범위와 제한](docs/status.md)을 반드시 확인하세요.
-
-## 데이터
-
-초기 항공 기록은 Clone Flighty의 2026-10-22 스냅샷 중 completed인 28편입니다. 예정 4편은 날짜가 지나도 변환하지 않습니다. 여행은 항공편만으로 추정하지 않습니다. 공개 여행 0건, 사진 0장입니다. 방문 국가와 도시는 여행 콘텐츠가 확인되기 전에는 0으로 표시합니다. 공항과 방문 도시는 서로 다른 개념입니다.
-
-원본 콘텐츠는 content/trips, 비행은 data/flights.json, 공항과 항공사는 data에 있습니다. scripts/content.mjs가 공개 콘텐츠만 data/archive.json으로 컴파일합니다. data/archive.json은 생성 파일이므로 직접 수정하지 않습니다. private, originals, imports 폴더는 Git 제외 대상입니다. 원본을 public에 복사하지 마세요.
-
-## 구조
-
-- app/pages: 라우트와 페이지 구성
-- app/components/common: 공통 로고, 지도, 목록, 여행기, 사진 모달
-- app/assets/scss: 공통 토큰과 반응형 스타일
-- app/utils/statistics.ts: 공통 통계
-- content/trips: 연도와 여행별 JSON, Markdown
-- data: 확인된 공개 스냅샷과 빌드용 콘텐츠
-- scripts: 여행 등록, 이미지 처리와 가져오기
-- tests: 단위와 실제 Chromium 검사
-- public/maps: 자체 호스팅 국가 경계
+원본을 수정한 뒤 content:check로 생성 파일을 갱신합니다. 생성 파일을 직접 편집하지 않습니다. private, originals, imports와 .worklog는 Git 제외 대상입니다. 새 여행 초안도 기본적으로 Git에서 제외하며 공개 전환 명령으로 검증 후 해제합니다.
 
 ## 유지보수
 
-[콘텐츠 관리](docs/content-guide.md), [사진 처리](docs/photo-guide.md), [Flighty 가져오기](docs/flight-import.md), [데이터 모델](docs/data-model.md), [디자인](docs/design-system.md), [배포](docs/deployment.md)를 참고하세요.
+[콘텐츠 등록과 대표 여행 및 스토리](docs/content-guide.md), [사진과 최적화](docs/photo-guide.md), [Flighty CSV와 JSON](docs/flight-import.md), [데이터와 통계 기준](docs/data-model.md), [디자인](docs/design-system.md), [배포](docs/deployment.md)를 참고하세요.
 
-## 권리와 개인정보
+```sh
+npm run trip:add
+npm run trip:import -- --trip ID --source /path/to/photos --dry-run
+npm run trip:publish -- --trip ID
+npm run trip:validate
+npm run trip:stats
+npm run flight:import -- /path/to/flights.json --dry-run
+```
 
-전체 저장소에 오픈소스 라이선스를 부여하지 않습니다. 소스와 개인 여행 콘텐츠를 허가 없이 재사용하지 마세요. 외부 데이터의 권리는 [출처](docs/sources.md)에 따릅니다. Natural Earth는 공개 도메인, 공항은 CC BY 4.0, 항공사 파생 데이터베이스는 ODbL 1.0 / DbCL입니다. 항공사 로고와 타인의 사진은 포함하지 않았습니다.
+## 개인정보와 권리
 
-위치 권한과 개인정보를 수집하지 않습니다. 지도는 자체 호스팅 GeoJSON만 사용합니다. localStorage에는 ui:theme만 저장하며 저장소 접근이 차단되어도 공개 콘텐츠를 읽을 수 있습니다. 공유는 현재 URL을 클립보드로 복사합니다. 원본의 예약번호, 메모, 동행자 정보는 가져오지 않습니다.
+위치 권한과 개인정보를 수집하지 않습니다. 테마와 목록 보기 같은 UI 설정만 localStorage에 저장하며 원본 기록은 브라우저 저장소에 의존하지 않습니다. 예약번호, 메모와 동행자 정보는 항공 가져오기의 허용 필드에서 제외합니다. 사진은 EXIF를 제거해 가공하며 이미지에 찍힌 개인정보와 얼굴은 직접 검토해야 합니다.
 
-## 지원 환경
+전체 저장소에 오픈소스 라이선스를 부여하지 않습니다. 소스와 개인 콘텐츠를 허가 없이 재사용하지 마세요. Natural Earth는 공개 도메인, 공항 데이터는 CC BY 4.0, 항공사 파생 데이터베이스는 ODbL 1.0 / DbCL, Pretendard는 OFL입니다. 각 외부 데이터의 권리는 [sources.md](docs/sources.md)에 따릅니다. 항공사 로고와 기체 사진은 재사용 권리 확인 전에는 포함하지 않습니다.
 
-최신 Chromium을 Playwright로 검사합니다. Safari와 iOS 실기기 검증은 아직 수행하지 않았습니다. WebGL을 사용할 수 없으면 지도 대신 안내를 제공하고 항공 목록으로 탐색합니다. Lighthouse 수치는 측정 기록이 있는 경우에만 별도로 보고합니다.
+실제 iOS 기기와 화면낭독기 전체 감사는 자동 검사와 별개입니다. 지도는 실제 비행 궤적이나 도로 경로가 아닌 대권 및 방문 순서 연결선입니다. HEIC는 설치된 디코더의 지원 범위에 따릅니다.
