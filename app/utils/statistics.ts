@@ -32,11 +32,7 @@ export function statistics(flights: Flight[], trips: Trip[], airports: Record<st
         days: published.reduce((n, t) => n + days(t.startDate, t.endDate), 0),
         airlines: new Set(completed.map((f) => f.airline)).size,
         aircraft: new Set(completed.map((f) => f.aircraft.registration).filter(Boolean)).size,
-        km: completed.reduce((n, f) => {
-            const a = airports[f.departure.airport],
-                b = airports[f.arrival.airport]
-            return n + (a && b ? distance(a, b) : 0)
-        }, 0),
+        km: completed.reduce((n, f) => n + (flightKm(f, airports) || 0), 0),
         minutes: completed.reduce((n, f) => n + (duration(f) || 0), 0),
         timedFlights: completed.filter((f) => duration(f) !== null).length
     }

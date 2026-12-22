@@ -60,62 +60,24 @@
                 <h2>{{ english ? 'Every flight, a new chapter.' : '또 하나의 여행을 향해.' }}</h2>
                 <AppFlightList :flights="[...flights].sort((a, b) => b.date.localeCompare(a.date)).slice(0, 5)" />
             </section>
-        </template>
-        <AppJourneyDetail v-else-if="trip" :trip="trip" />
-        <template v-else-if="flight">
-            <section class="section flight-detail">
-                <NuxtLink :to="link('/flights/')">← {{ t('flights') }}</NuxtLink>
-                <div class="section__heading">
-                    <span>{{ flight.airline }}{{ flight.number }}</span
-                    ><time>{{ flight.date }}</time>
+            <section v-if="photos.length" class="section">
+                <h2>{{ t('gallery') }}</h2>
+                <div class="home-photos">
+                    <NuxtLink v-for="photo in photos.slice(0, 3)" :key="photo.id" :to="link('/gallery/')"
+                        ><AppPhoto :image="photo"
+                    /></NuxtLink>
                 </div>
-                <h1 class="flight-detail__route">
-                    {{ flight.departure.airport }}<span>→</span>{{ flight.arrival.airport }}
-                </h1>
-                <p>
-                    {{ airports[flight.departure.airport]?.fullName }} →
-                    {{ airports[flight.arrival.airport]?.fullName }}
-                </p>
-                <AppAtlas :flights="[flight]" />
-                <dl class="details">
-                    <div v-for="endpoint in ['departure', 'arrival'] as const" :key="endpoint">
-                        <dt>{{ t(endpoint) }}</dt>
-                        <dd>{{ flight[endpoint].airport }}</dd>
-                        <dt>{{ t('actual') }} / {{ t('local') }}</dt>
-                        <dd>
-                            {{ formatTime(flight[endpoint].actualAt, airports[flight[endpoint].airport]?.timeZone) }}
-                        </dd>
-                        <dt>{{ t('korea') }}</dt>
-                        <dd>{{ formatTime(flight[endpoint].actualAt, 'Asia/Seoul') }}</dd>
-                        <dt>{{ t('scheduled') }}</dt>
-                        <dd>
-                            {{ formatTime(flight[endpoint].scheduledAt, airports[flight[endpoint].airport]?.timeZone) }}
-                        </dd>
-                    </div>
-                    <div>
-                        <dt>{{ t('aircraft') }}</dt>
-                        <dd>{{ flight.aircraft.type || t('missing') }}</dd>
-                        <dd>{{ flight.aircraft.registration || t('missing') }}</dd>
-                        <dt>{{ t('duration') }}</dt>
-                        <dd>{{ duration(flight) === null ? t('missing') : `${duration(flight)} min` }}</dd>
-                        <dt>{{ t('distance') }}</dt>
-                        <dd>{{ flightDistance(flight).toLocaleString() }} km</dd>
-                    </div>
-                </dl>
-                <button class="text-button" @click="share">{{ t('share') }}</button>
-                <p role="status">{{ message }}</p>
-                <AppFlightList
-                    :flights="
-                        flights.filter(
-                            (f) =>
-                                f.id !== flight?.id &&
-                                f.aircraft.registration &&
-                                f.aircraft.registration === flight?.aircraft.registration
-                        )
-                    "
-                />
+            </section>
+            <section v-if="stories.length" class="section">
+                <h2>{{ t('stories') }}</h2>
+                <NuxtLink v-for="item in stories" :key="item.id" :to="link(`/stories/${item.id}/`)"
+                    >{{ item.title }} ↗</NuxtLink
+                >
             </section>
         </template>
+        <AppJourneyDetail v-else-if="trip" :trip="trip" />
+        <section v-else-if="story" class="section"><AppStories :story="story" /></section>
+        <AppFlightDetail v-else-if="flight" :flight="flight" />
         <template v-else>
             <section class="page-heading">
                 <div class="section__heading">
@@ -124,7 +86,7 @@
                 <h1>{{ sectionTitle }}<span class="dot">.</span></h1>
                 <p>{{ descriptions[section] }}</p>
             </section>
-            <section v-if="section === 'flights' || section === 'atlas'" class="section section--compact">
+            <section v-if="section === 'flights'" class="section section--compact">
                 <div class="filters">
                     <label
                         >{{ t('search')
@@ -147,7 +109,7 @@
                         </select></label
                     ><button @click="reset">{{ t('reset') }}</button>
                 </div>
-                <div v-if="section !== 'atlas'" class="stats">
+                <div class="stats">
                     <div>
                         <strong>{{ filteredStats.flights }}</strong><span>{{ t('flightsCount') }}</span>
                     </div>
@@ -165,54 +127,25 @@
                         <strong>{{ filteredStats.aircraft }}</strong><span>{{ t('aircraftCount') }}</span>
                     </div>
                 </div>
-                <AppAtlas v-if="section === 'atlas'" :flights="filtered" @select="openFlight" />
                 <p class="caption" aria-live="polite">{{ filtered.length }} {{ t('record') }}</p>
                 <AppFlightList :flights="filtered" /><AppEmpty v-if="!filtered.length" />
-                <template v-if="section === 'flights'"
-                    ><h2 class="collection-title">{{ t('collection') }}</h2>
-                    <div class="aircraft-grid">
-                        <article v-for="a in collection" :key="a.registration">
-                            <span>{{ a.type }}</span>
-                            <h3>{{ a.registration }}</h3>
-                            <p>{{ a.first }} → {{ a.last }}</p>
-                            <strong>{{ a.count }} {{ t('flightsCount') }}</strong>
-                        </article>
-                    </div>
-                    <p class="caption">
-                        {{ t('source') }}: <a href="https://github.com/yheun03/clone-flighty">Clone Flighty</a> /
-                        2026-10-22
-                    </p></template
-                >
+                <AppFlightDashboard :flights="filtered" />
             </section>
             <section v-else-if="section === 'wrapped'" class="section">
                 <AppWrapped :selected-year="parts[1]" />
             </section>
             <section v-else-if="section === 'passport'" class="section"><AppPassport /></section>
             <section v-else class="section section--compact">
-                <div v-if="section === 'journeys'" class="filters">
-                    <label>{{ t('search') }}<input v-model="query" :disabled="!ready" type="search" /></label
-                    ><button v-for="v in views" :key="v" :aria-pressed="view === v" @click="view = v">
-                        {{ t(v) }}
-                    </button>
-                </div>
-                <AppGallery v-if="section === 'gallery' && photos.length" :photos="photos" /><AppEmpty
-                    v-else-if="section !== 'journeys' || !trips.length"
-                />
-                <div v-else :class="`journey-${view}`">
-                    <NuxtLink
-                        v-for="journey in trips.filter((t) => t.title.includes(query))"
-                        :key="journey.id"
-                        :to="link(`/journeys/${journey.id}/`)"
-                        >{{ journey.title }} / {{ journey.startDate }}</NuxtLink
-                    >
-                </div>
+                <AppAtlasExplorer v-if="section === 'atlas'" />
+                <AppJourneys v-else-if="section === 'journeys'" />
+                <AppGallery v-else-if="section === 'gallery'" :photos="photos" />
+                <AppStories v-else-if="section === 'stories'" />
             </section>
         </template>
     </div>
 </template>
 <script setup lang="ts">
-import { distance, duration, statistics } from '~/utils/statistics'
-import type { Flight } from '~/types/archive'
+import { statistics } from '~/utils/statistics'
 const { t, english, link } = useLanguage()
 const ready = ref(false)
 onMounted(() => {
@@ -220,7 +153,7 @@ onMounted(() => {
 })
 const route = useRoute(),
     router = useRouter()
-const { flights, trips, photos, airports, stats } = useArchive()
+const { flights, trips, photos, stories, airports, stats } = useArchive()
 const parts = computed(() =>
     route.path
         .replace(/^\/en(?=\/|$)/, '')
@@ -233,11 +166,13 @@ const flight = computed(() =>
     section.value === 'flights' && parts.value[1] ? flights.find((f) => f.id === parts.value[1]) : undefined
 )
 const trip = computed(() => (section.value === 'journeys' ? trips.find((t) => t.id === parts.value[1]) : undefined))
+const story = computed(() => (section.value === 'stories' ? stories.find((s) => s.id === parts.value[1]) : undefined))
 if (
     !sections.includes(section.value as (typeof sections)[number]) ||
     (parts.value.length > 1 &&
         !flight.value &&
         !trip.value &&
+        !story.value &&
         !(section.value === 'wrapped' && /^\d{4}$/.test(parts.value[1] || '')))
 )
     throw createError({ statusCode: 404, statusMessage: 'Record not found' })
@@ -275,8 +210,6 @@ const statItems = computed(() => [
 const query = ref(String(route.query.q || '')),
     year = ref(String(route.query.year || '')),
     airline = ref(String(route.query.airline || ''))
-const views = ['grid', 'list', 'timeline'] as const
-const view = ref<(typeof views)[number]>('grid')
 const years = [...new Set(flights.map((f) => f.date.slice(0, 4)))].sort().reverse()
 const airlines = [...new Set(flights.map((f) => f.airline))].sort()
 const filtered = computed(() =>
@@ -302,50 +235,13 @@ function reset() {
     year.value = ''
     airline.value = ''
 }
-const collection = computed(() =>
-    [...new Set(filtered.value.map((f) => f.aircraft.registration).filter(Boolean))].map((registration) => {
-        const records = filtered.value
-            .filter((f) => f.aircraft.registration === registration)
-            .sort((a, b) => a.date.localeCompare(b.date))
-        return {
-            registration: registration!,
-            type: records[0]!.aircraft.type,
-            first: records[0]!.date,
-            last: records.at(-1)!.date,
-            count: records.length
-        }
-    })
-)
-function flightDistance(f: Flight) {
-    const a = airports[f.departure.airport],
-        b = airports[f.arrival.airport]
-    return a && b ? Math.round(distance(a, b)) : 0
-}
-function formatTime(value: string | null, zone?: string) {
-    return value
-        ? new Intl.DateTimeFormat(english.value ? 'en-GB' : 'ko-KR', {
-              timeZone: zone || 'UTC',
-              dateStyle: 'medium',
-              timeStyle: 'short'
-          }).format(new Date(value))
-        : t('missing')
-}
-function openFlight(id: string) {
-    router.push(link(`/flights/${id}/`))
-}
-const message = ref('')
-async function share() {
-    try {
-        await navigator.clipboard.writeText(location.href)
-        message.value = t('copied')
-    } catch {
-        message.value = location.href
-    }
-}
 const canonical = computed(() => `https://yheun03.github.io/triplog${route.path}`)
 useSeoMeta({
-    title: () => `${flight.value ? `${flight.value.airline}${flight.value.number}` : sectionTitle.value} | Triplog.`,
+    title: () =>
+        `${flight.value ? `${flight.value.airline}${flight.value.number}` : trip.value?.title || story.value?.title || sectionTitle.value} | Triplog.`,
     description: () =>
+        trip.value?.description ||
+        story.value?.description ||
         descriptions.value[section.value] ||
         (english.value
             ? 'A personal archive of journeys and flights.'
