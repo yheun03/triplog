@@ -7,7 +7,10 @@ const root = process.env.TRIPLOG_CONTENT_ROOT
     : resolve(import.meta.dirname, '..')
 const json = async (p) => JSON.parse(await readFile(p, 'utf8'))
 async function discover(dir) {
-    const entries = await readdir(dir, { withFileTypes: true })
+    const entries = await readdir(dir, { withFileTypes: true }).catch((error) => {
+        if (error.code === 'ENOENT') return []
+        throw error
+    })
     return (
         await Promise.all(
             entries.map((e) =>
@@ -69,12 +72,22 @@ if (command === 'add') {
         ),
         { flag: 'wx' }
     )
-    await writeFile(join(dir, 'day-01.md'), '# 첫날\n\n여행 기록을 작성하세요.\n')
+    const length =
+        Math.round((Date.parse(endDate + 'T00:00:00Z') - Date.parse(startDate + 'T00:00:00Z')) / 86400000) + 1
+    if (!Number.isInteger(length) || length < 1 || length > 366)
+        throw new Error('여행 기간을 확인하세요. 최대 366일입니다.')
+    for (let day = 1; day <= length; day++)
+        await writeFile(
+            join(dir, `day-${String(day).padStart(2, '0')}.md`),
+            `# Day ${day}\n\n여행 기록을 작성하세요.\n`
+        )
+
     await writeFile(join(dir, 'photos.json'), '[]\n')
     await writeFile(join(dir, 'places.json'), '[]\n')
     console.log(`초안 생성: ${dir}${photoSource ? '\n사진은 공개 승인 후 trip:import로 처리하세요.' : ''}`)
 } else {
     const paths = await discover(join(root, 'content/trips'))
+    const stories = []
     const trips = [],
         photos = [],
         ids = new Set()
@@ -90,16 +103,41 @@ if (command === 'add') {
         )
             throw new Error(`여행 필수 값 오류: ${t.id}`)
         if (t.status !== 'published' || t.visibility !== 'public') continue
+        for (const country of t.countries || [])
+            if (!/^[A-Z]{2}$/.test(country)) throw new Error(`${path}: countries 코드 오류`)
+        if (!t.countries?.length || !t.cities?.length) throw new Error(`${path}: 공개 여행의 국가와 도시가 필요합니다`)
+        for (const date of [t.startDate, t.endDate])
+            if (new Date(`${date}T00:00:00Z`).toISOString().slice(0, 10) !== date)
+                throw new Error(`${path}: 유효하지 않은 달력 날짜`)
+        if (t.blog && !/^https:\/\//.test(t.blog)) throw new Error(`${path}: blog는 HTTPS URL이어야 합니다`)
+        const originalDays = t.days || []
+        const places = await json(join(resolve(path, '..'), 'places.json')).catch((e) => {
+            if (e.code === 'ENOENT') return []
+            throw e
+        })
+        t.places = places.filter((place) => place.public === true)
+        for (const place of t.places)
+            if (
+                !place.id ||
+                !place.name ||
+                !Number.isFinite(place.lat) ||
+                !Number.isFinite(place.lng) ||
+                Math.abs(place.lat) > 90 ||
+                Math.abs(place.lng) > 180
+            )
+                throw new Error(`${path}: places 좌표 오류`)
         const md = new MarkdownIt({ html: false, linkify: false })
         t.days = await Promise.all(
             (await readdir(resolve(path, '..')))
                 .filter((n) => /^day-.*\.md$/.test(n))
                 .sort()
                 .map(async (name) => ({
+                    ...originalDays.find((day) => day.id === name.replace('.md', '')),
                     id: name.replace('.md', ''),
                     html: md.render(await readFile(join(resolve(path, '..'), name), 'utf8'))
                 }))
         )
+        if (!t.days.length) throw new Error(`${path}: day Markdown이 없습니다`)
         trips.push(t)
         const ps = await json(join(resolve(path, '..'), 'photos.json'))
         for (const photo of ps.filter((p) => p.approved === true)) {
@@ -112,8 +150,41 @@ if (command === 'add') {
             )
                 throw new Error(`공개 사진 메타데이터 오류: ${photo.id}`)
             await readFile(join(root, 'public', photo.src))
+            if (photo.tripId !== t.id || photos.some((p) => p.id === photo.id))
+                throw new Error(`${path}: 사진 연결 또는 중복 오류 ${photo.id}`)
+            for (const variant of photo.variants || []) {
+                if (!variant.src.startsWith('images/trips/') || variant.src.includes('..'))
+                    throw new Error('이미지 경로 오류')
+                await readFile(join(root, 'public', variant.src))
+            }
             photos.push(photo)
         }
+    }
+    for (const path of await discover(join(root, 'content/stories'))) {
+        const story = await json(path)
+        if (story.status !== 'published' || story.visibility !== 'public') continue
+        if (
+            !/^[a-z0-9-]+$/.test(story.id) ||
+            !story.title ||
+            !story.description ||
+            stories.some((s) => s.id === story.id)
+        )
+            throw new Error(`${path}: 스토리 필수 값 오류`)
+        if (story.externalUrl && !/^https:\/\//.test(story.externalUrl)) throw new Error(`${path}: externalUrl 오류`)
+        const html = new MarkdownIt({ html: false }).render(
+            await readFile(join(resolve(path, '..'), 'body.md'), 'utf8')
+        )
+        stories.push({
+            id: story.id,
+            title: story.title,
+            description: story.description,
+            date: story.date,
+            airline: story.airline,
+            trips: story.trips || [],
+            cover: story.cover,
+            externalUrl: story.externalUrl,
+            html
+        })
     }
     const { flights } = await json(join(root, 'data/flights.json'))
     const airports = await json(join(root, 'data/airports.json'))
@@ -129,7 +200,7 @@ if (command === 'add') {
         }
     }
     for (const t of trips) for (const id of t.flights) if (!seen.has(id)) throw new Error(`항공편 연결 오류: ${id}`)
-    await writeFile(join(root, 'data/archive.json'), JSON.stringify({ trips, photos, stories: [], flights }, null, 4))
+    await writeFile(join(root, 'data/archive.json'), JSON.stringify({ trips, photos, stories, flights }, null, 4))
     const routes = [
         '',
         'atlas/',
@@ -141,6 +212,7 @@ if (command === 'add') {
         'stories/',
         ...flights.map((f) => `flights/${f.id}/`),
         ...trips.map((t) => `journeys/${t.id}/`),
+        ...stories.map((story) => `stories/${story.id}/`),
         ...[...new Set(flights.map((f) => f.date.slice(0, 4)))].map((y) => `wrapped/${y}/`)
     ]
     await writeFile(
