@@ -16,8 +16,14 @@
 
 항공사 기준 데이터는 [OpenFlights](https://openflights.org/data.php)의 ODbL 1.0 / DbCL 파생 데이터베이스이며 data/airlines.json도 같은 조건으로 제공합니다. 원본은 Clone Flighty의 공개 기준 데이터 스냅샷입니다. 소스코드 전체의 라이선스로 확대 적용하지 않습니다.
 
-로고와 개인 콘텐츠에 다른 데이터의 라이선스를 확대 적용하지 않습니다. 항공사 로고와 기체 사진은 권리 확인 전에는 가져오지 않았습니다.
+로고와 개인 콘텐츠에 다른 데이터의 라이선스를 확대 적용하지 않습니다. 항공사 로고와 제3자가 촬영한 기체 사진은 권리 확인 전에는 가져오지 않았습니다.
 
 디자인 방향 검토에는 Apple iPhone 제품 페이지의 제목과 섹션 위계, Flighty의 항공 정보 우선순위, National Geographic Travel의 사진과 기사 계층, Airbnb의 목적별 탐색을 참고했습니다. Google Earth는 현재 문서 접근 환경에서 지원되지 않는다는 화면을 반환했고 Awwwards 여행 페이지는 접근에 실패했으므로 실제 화면을 검토했다고 기록하지 않습니다. Apple Photos Memories의 앱 화면도 검증하지 않았습니다. 서비스 자산은 복사하지 않았습니다.
 
 Pretendard는 공식 orioncactus/pretendard의 커밋 7aeb0698819be2b4097dae8ec8fe6a795e5cf3ae에서 가져왔습니다. public/fonts/OFL.txt를 함께 제공하며 Unicode 서브셋 바이너리는 변경하지 않았습니다. CSS의 font-display만 optional로 조정했습니다. 워드마크는 해당 글꼴의 700 굵기 윤곽에서 제작했습니다.
+
+## 센다이 여행 콘텐츠
+
+사용자 소유의 일자별 메모를 편집한 2026-12-03부터 2026-12-06까지의 여행기와 사용자 선별 사진 19장은 명시적인 공개 승인을 받았습니다. 원본은 공개하지 않고 EXIF를 제거한 WebP만 제공합니다. 개인 글과 사진의 권리를 다른 데이터의 라이선스로 확대하지 않습니다.
+
+지도는 개별 식당이나 숙소의 정확한 위치 대신 공개 도시 기준점을 사용합니다. 센다이는 [UNGEGN 도시 기준점](https://ungegn.un.org/dashboard/cities/details?id=1442), 시오가마는 [시오가마 시 소개](https://shiomo.jp/about_shiogama)의 좌표를 소수 둘째 자리로 반올림했습니다. 방문 순서를 연결한 선이며 실제 도로 경로나 시청 방문을 뜻하지 않습니다.
