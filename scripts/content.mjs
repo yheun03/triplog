@@ -6,8 +6,28 @@ import { createInterface } from 'node:readline/promises'
 const root = process.env.TRIPLOG_CONTENT_ROOT
     ? resolve(process.env.TRIPLOG_CONTENT_ROOT)
     : resolve(import.meta.dirname, '..')
-function createMarkdown() {
+function createMarkdown(photoRecords = []) {
     const md = new MarkdownIt({ html: false, linkify: false })
+    md.renderer.rules.image = (tokens, index, _options, _env, self) => {
+        const token = tokens[index]
+        const path = (token.attrGet('src') || '').replace(/^\/triplog\//, '').replace(/^\/+/, '')
+        const photo = photoRecords.find(
+            (p) => p.approved && (p.src === path || p.variants?.some((v) => v.src === path))
+        )
+        if (!photo || !path.startsWith('images/trips/') || path.includes('..'))
+            throw new Error(`Markdown image must reference an approved local photo: ${path}`)
+        token.attrSet('src', '/triplog/' + path)
+        token.attrSet('alt', token.content || photo.alt)
+        token.attrSet('width', String(photo.width))
+        token.attrSet('height', String(photo.height))
+        token.attrSet('loading', 'lazy')
+        token.attrSet('decoding', 'async')
+        if (photo.variants?.length) {
+            token.attrSet('srcset', photo.variants.map((v) => `/triplog/${v.src} ${v.width}w`).join(', '))
+            token.attrSet('sizes', '(max-width:767px) 90vw, 45vw')
+        }
+        return self.renderToken(tokens, index, _options)
+    }
     md.core.ruler.push('section-headings', (state) => {
         for (const token of state.tokens)
             if (/^h[1-6]$/.test(token.tag)) token.tag = `h${Math.min(6, Number(token.tag.slice(1)) + 1)}`
@@ -174,7 +194,8 @@ if (command === 'publish') {
                 Math.abs(place.lng) > 180
             )
                 throw new Error(`${path}: places 좌표 오류`)
-        const md = createMarkdown()
+        const ps = await json(join(resolve(path, '..'), 'photos.json'))
+        const md = createMarkdown(ps)
         t.days = await Promise.all(
             (await readdir(resolve(path, '..')))
                 .filter((n) => /^day-.*\.md$/.test(n))
@@ -187,7 +208,6 @@ if (command === 'publish') {
         )
         if (!t.days.length) throw new Error(`${path}: day Markdown이 없습니다`)
         trips.push(t)
-        const ps = await json(join(resolve(path, '..'), 'photos.json'))
         for (const photo of ps.filter((p) => p.approved === true)) {
             if (
                 !photo.alt ||
@@ -246,7 +266,7 @@ if (command === 'publish') {
         )
             throw new Error(`${path}: 스토리 필수 값 오류`)
         if (story.externalUrl && !/^https:\/\//.test(story.externalUrl)) throw new Error(`${path}: externalUrl 오류`)
-        const html = createMarkdown().render(await readFile(join(resolve(path, '..'), 'body.md'), 'utf8'))
+        const html = createMarkdown(photos).render(await readFile(join(resolve(path, '..'), 'body.md'), 'utf8'))
         stories.push({
             id: story.id,
             title: story.title,

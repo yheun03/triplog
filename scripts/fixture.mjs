@@ -69,7 +69,10 @@ for (let n = 0; n < 101; n++) {
             memorable: n === 0
         })
     )
-    await writeFile(join(dir, 'day-01.md'), '# Demo first day\n\nFixture journal body.\n\n<script>unsafe()</script>\n')
+    await writeFile(
+        join(dir, 'day-01.md'),
+        `# Demo first day\n\nFixture journal body.\n\n![DEMO local image](${src})\n\n<script>unsafe()</script>\n`
+    )
     await writeFile(join(dir, 'day-02.md'), '# Demo second day\n\nThe second fixture day.\n')
     await writeFile(
         join(dir, 'places.json'),
