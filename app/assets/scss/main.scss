@@ -1124,3 +1124,67 @@ h2 {
         grid-template-columns: 1fr;
     }
 }
+.home-cover {
+    position: relative;
+    height: 72svh;
+    min-height: 400px;
+    background: #191919;
+    color: #fff;
+    overflow: hidden;
+}
+.home-cover > .archive-photo {
+    position: absolute;
+    inset: 0;
+}
+.home-cover > .archive-photo img {
+    height: 100%;
+    object-fit: cover;
+}
+.home-cover::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(transparent 35%, #000c);
+    pointer-events: none;
+}
+.home-cover__caption {
+    position: absolute;
+    left: 32px;
+    bottom: 36px;
+    right: 32px;
+    z-index: 1;
+}
+.home-cover__caption h2 {
+    margin: 12px 0;
+    font-size: clamp(2rem, 5vw, 5rem);
+}
+.home-cover__controls {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    z-index: 2;
+    display: flex;
+    gap: 6px;
+}
+.home-cover__controls button {
+    background: #191919;
+    color: #fff;
+}
+.cover-enter-active,
+.cover-leave-active {
+    transition: opacity 0.65s ease;
+}
+.cover-enter-from,
+.cover-leave-to {
+    opacity: 0;
+}
+@media (max-width: 639px) {
+    .home-cover {
+        height: 65svh;
+    }
+    .home-cover__caption {
+        left: 20px;
+        right: 20px;
+        bottom: 24px;
+    }
+}

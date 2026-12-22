@@ -18,7 +18,8 @@
                     </p>
                     <NuxtLink :to="link('/atlas/')">{{ t('viewAtlas') }} ↗</NuxtLink>
                 </div>
-                <div class="hero__map">
+                <AppHomeCover v-if="featuredCovers.length" :photos="featuredCovers" />
+                <div v-else class="hero__map">
                     <NuxtLink :to="link('/atlas/')" :aria-label="t('viewAtlas')"
                         ><img
                             class="hero__preview"
@@ -155,6 +156,15 @@ onMounted(() => {
 const route = useRoute(),
     router = useRouter()
 const { flights, trips, photos, stories, airports, stats } = useArchive()
+const featuredCovers = computed(() => {
+    const candidates = [...trips]
+        .filter((t) => t.cover)
+        .sort((a, b) => Number(!!b.featured) - Number(!!a.featured) || b.startDate.localeCompare(a.startDate))
+    return candidates
+        .slice(0, 4)
+        .map((t) => photos.find((p) => p.id === t.cover || p.src === t.cover))
+        .filter((p): p is Photo => !!p)
+})
 const parts = computed(() =>
     route.path
         .replace(/^\/en(?=\/|$)/, '')
