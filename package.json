@@ -1,54 +1,54 @@
 {
-  "name": "triplog",
-  "private": true,
-  "type": "module",
-  "engines": {
-    "node": ">=26.0.0"
-  },
-  "scripts": {
-    "dev": "nuxt dev --host 0.0.0.0",
-    "postinstall": "nuxt prepare",
-    "build": "npm run content:check && nuxt build",
-    "generate": "npm run content:check && nuxt generate",
-    "preview": "nuxt preview",
-    "typecheck": "nuxt typecheck",
-    "lint": "eslint .",
-    "check": "npm run typecheck && npm run lint && npm run content:check",
-    "test": "vitest run",
-    "test:e2e": "playwright test",
-    "trip:add": "node scripts/content.mjs add",
-    "trip:import": "node scripts/images.mjs",
-    "trip:optimize": "node scripts/images.mjs",
-    "trip:validate": "node scripts/content.mjs validate",
-    "trip:stats": "node scripts/content.mjs stats",
-    "content:check": "node scripts/content.mjs validate",
-    "flight:import": "node scripts/flights.mjs",
-    "deploy": "npm run check && npm test && npm run generate && gh-pages -d .output/public -b gh-pages --nojekyll"
-  },
-  "dependencies": {
-    "@pinia/nuxt": "^0.11.0",
-    "gsap": "^3.14.0",
-    "maplibre-gl": "^5.0.0",
-    "markdown-it": "^14.1.0",
-    "nuxt": "4.7.1",
-    "pinia": "^3.0.0",
-    "vue": "^3.5.0"
-  },
-  "devDependencies": {
-    "@nuxt/eslint": "^1.0.0",
-    "@playwright/test": "^1.56.0",
-    "@types/markdown-it": "^14.1.0",
-    "@types/node": "^26.6.12",
-    "eslint": "^10.17.0",
-    "exifr": "^7.1.3",
-    "gh-pages": "^6.3.0",
-    "lighthouse": "^13.9.1",
-    "prettier": "^3.10.3",
-    "sass": "^1.93.0",
-    "serve": "^14.2.8",
-    "sharp": "^0.34.0",
-    "typescript": "^5.9.0",
-    "vitest": "^4.0.0",
-    "vue-tsc": "^3.0.0"
-  }
+    "name": "triplog",
+    "private": true,
+    "type": "module",
+    "engines": {
+        "node": ">=26.0.0"
+    },
+    "scripts": {
+        "dev": "nuxt dev --host 127.0.0.1",
+        "postinstall": "nuxt prepare",
+        "build": "npm run content:check && nuxt build",
+        "generate": "npm run content:check && nuxt generate",
+        "preview": "nuxt preview",
+        "typecheck": "nuxt typecheck",
+        "lint": "eslint .",
+        "check": "npm run typecheck && npm run lint && npm run content:check",
+        "test": "vitest run",
+        "test:e2e": "playwright test",
+        "trip:add": "node scripts/content.mjs add",
+        "trip:import": "node scripts/images.mjs",
+        "trip:optimize": "node scripts/images.mjs",
+        "trip:validate": "node scripts/content.mjs validate",
+        "trip:stats": "node scripts/content.mjs stats",
+        "content:check": "node scripts/content.mjs validate",
+        "flight:import": "node scripts/flights.mjs",
+        "deploy": "npm run check && npm test && npm run generate && gh-pages -d .output/public -b gh-pages --nojekyll"
+    },
+    "dependencies": {
+        "@pinia/nuxt": "^0.11.0",
+        "gsap": "^3.14.0",
+        "maplibre-gl": "^5.0.0",
+        "markdown-it": "^14.1.0",
+        "nuxt": "4.7.1",
+        "pinia": "^3.0.0",
+        "vue": "^3.5.0"
+    },
+    "devDependencies": {
+        "@nuxt/eslint": "^1.0.0",
+        "@playwright/test": "^1.56.0",
+        "@types/markdown-it": "^14.1.0",
+        "@types/node": "^26.6.12",
+        "eslint": "^10.17.0",
+        "exifr": "^7.1.3",
+        "gh-pages": "^6.3.0",
+        "lighthouse": "^13.9.1",
+        "prettier": "^3.10.3",
+        "sass": "^1.93.0",
+        "serve": "^14.2.8",
+        "sharp": "^0.34.0",
+        "typescript": "^5.9.0",
+        "vitest": "^4.0.0",
+        "vue-tsc": "^3.0.0"
+    }
 }
