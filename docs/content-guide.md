@@ -26,6 +26,16 @@ npm run generate
 
 전체 공개 검증을 통과해야 초안의 Git 제외를 해제합니다. git diff로 실제 공개 내용을 확인한 다음 커밋합니다. 승인되지 않은 사진이나 비공개 기록을 public에 옮기지 마세요.
 
+## 비공개 초안 미리보기
+
+```sh
+npm run trip:preview -- --trip 2026-example
+```
+
+여행을 `.worklog/draft-preview/ID`에 복사해 기존 화면으로 정적 생성하고, 로컬호스트 4180 포트에서 엽니다. `--port 4181`로 포트를 바꾸거나 `--build-only`로 생성만 할 수 있습니다. 이 명령은 배포와 푸시를 실행하지 않습니다.
+
+초안의 사진은 `private/processed/ID`에서 읽으며 원본 index.json의 draft/private와 사진의 approved:false를 유지합니다. 렌더링용 복사본만 공개 상태로 바꾸므로 생성된 `.worklog` 결과물을 배포하지 마세요. 미리보기에는 noindex를 적용합니다. 공개 승인 전 초안은 Git 제외 상태로 보관하며, 공개 전환은 위의 trip:publish 절차를 따릅니다.
+
 ## index.json 예시
 
 아래는 형식 설명용이며 개인의 실제 여행 기록이 아닙니다.

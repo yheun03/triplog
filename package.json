@@ -26,7 +26,8 @@
         "deploy": "npm run check && npm test && npm run generate && gh-pages -d .output/public -b gh-pages --nojekyll",
         "test:fixtures": "node scripts/fixture.mjs && playwright test --config playwright-fixture.config.ts",
         "trip:publish": "node scripts/content.mjs publish",
-        "test:webkit": "playwright test --config playwright-webkit.config.ts"
+        "test:webkit": "playwright test --config playwright-webkit.config.ts",
+        "trip:preview": "node scripts/draft-preview.mjs"
     },
     "dependencies": {
         "@pinia/nuxt": "^0.11.0",
