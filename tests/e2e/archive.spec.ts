@@ -33,3 +33,37 @@ test('전체 메뉴와 영문 전환', async ({ page }) => {
     }
     await expect(page.locator('html')).toHaveAttribute('lang', 'en')
 })
+
+test('지도 로딩, 테마와 결산 이미지 저장', async ({ page }) => {
+    const errors: string[] = []
+    page.on('pageerror', (e) => errors.push(e.message))
+    await page.goto('http://127.0.0.1:4173/triplog/atlas/')
+    await expect(page.locator('canvas')).toBeVisible()
+    await page.waitForLoadState('networkidle')
+    await page.getByRole('button', { name: 'Globe', exact: true }).click()
+    await expect(page.getByRole('button', { name: '2D', exact: true })).toBeVisible()
+    await page.locator('.header__tools select').selectOption('dark')
+    await expect(page.locator('html')).toHaveAttribute('data-theme', 'dark')
+    await page.goto('http://127.0.0.1:4173/triplog/wrapped/2026/')
+    await expect(page.locator('.wrapped__slide')).toContainText('2026')
+    const download = page.waitForEvent('download')
+    await page.getByRole('button', { name: 'PNG 1080 × 1080 ↓', exact: true }).click()
+    expect((await download).suggestedFilename()).toBe('triplog-2026-1080.png')
+    expect(errors).toEqual([])
+})
+
+test('저장소 차단과 알 수 없는 정적 경로', async ({ page }) => {
+    await page.addInitScript(() =>
+        Object.defineProperty(window, 'localStorage', {
+            get() {
+                throw new Error('blocked')
+            }
+        })
+    )
+    await page.goto('http://127.0.0.1:4173/triplog/flights/')
+    await expect(page.getByRole('searchbox')).toBeEnabled()
+    await expect(page.locator('.flight-row')).toHaveCount(28)
+    const response = await page.goto('http://127.0.0.1:4173/triplog/flights/nonexistent/')
+    expect(response?.status()).toBe(404)
+    await expect(page.locator('h1')).toContainText('404')
+})
