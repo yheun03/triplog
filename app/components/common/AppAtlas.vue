@@ -32,6 +32,7 @@
 </template>
 <script setup lang="ts">
 import type { Map as LibreMap, GeoJSONSource, LngLatLike } from 'maplibre-gl'
+import type { FeatureCollection } from 'geojson'
 import type { Flight, Place } from '~/types/archive'
 import { greatCircle, splitDateline } from '~/utils/geo'
 const props = withDefaults(
@@ -43,6 +44,7 @@ const props = withDefaults(
         movingPoint?: [number, number]
         showRoutes?: boolean
         showPoints?: boolean
+        connectPlaces?: boolean
         follow?: boolean
     }>(),
     { places: () => [], visitedCountries: () => [], showRoutes: true, showPoints: true, follow: true }
@@ -88,7 +90,7 @@ function points() {
         }))
     }
 }
-function source(id: string, data: ReturnType<typeof routes> | ReturnType<typeof points>) {
+function source(id: string, data: FeatureCollection) {
     const s = map?.getSource(id)
     if (s?.type === 'geojson') (s as GeoJSONSource).setData(data)
 }
@@ -96,6 +98,19 @@ function update() {
     if (!map?.isStyleLoaded()) return
     source('routes', routes())
     source('places', points())
+    source('place-route', {
+        type: 'FeatureCollection',
+        features:
+            props.connectPlaces && props.places.length > 1
+                ? [
+                      {
+                          type: 'Feature',
+                          properties: {},
+                          geometry: { type: 'LineString', coordinates: props.places.map((p) => [p.lng, p.lat]) }
+                      }
+                  ]
+                : []
+    })
     map.setLayoutProperty('routes', 'visibility', props.showRoutes ? 'visible' : 'none')
     for (const id of ['places', 'clusters'])
         map.setLayoutProperty(id, 'visibility', props.showPoints ? 'visible' : 'none')
@@ -201,6 +216,13 @@ onMounted(async () => {
                 type: 'line',
                 source: 'routes',
                 paint: { 'line-color': '#ff784e', 'line-width': 1.8, 'line-opacity': 0.85 }
+            })
+            map.addSource('place-route', { type: 'geojson', data: { type: 'FeatureCollection', features: [] } })
+            map.addLayer({
+                id: 'place-route',
+                type: 'line',
+                source: 'place-route',
+                paint: { 'line-color': '#d0b480', 'line-width': 2, 'line-dasharray': [2, 2] }
             })
             map.addSource('places', {
                 type: 'geojson',
