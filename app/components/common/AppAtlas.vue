@@ -59,7 +59,13 @@ const props = withDefaults(
         movingBearing: 0
     }
 )
-const emit = defineEmits<{ select: [id: string]; place: [id: string]; country: [code: string]; manual: [] }>()
+const emit = defineEmits<{
+    airport: [code: string]
+    select: [id: string]
+    place: [id: string]
+    country: [code: string]
+    manual: []
+}>()
 const { airports } = useArchive(),
     { t, english } = useLanguage()
 const shell = ref<HTMLElement>(),
