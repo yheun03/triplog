@@ -1,4 +1,5 @@
 import { readdir, readFile, writeFile, mkdir, unlink } from 'node:fs/promises'
+import { spawnSync } from 'node:child_process'
 import MarkdownIt from 'markdown-it'
 import { resolve, join } from 'node:path'
 import { createInterface } from 'node:readline/promises'
@@ -27,7 +28,25 @@ async function discover(dir) {
     ).flat()
 }
 const command = process.argv[2]
-if (command === 'add') {
+if (command === 'publish') {
+    const id = process.argv[process.argv.indexOf('--trip') + 1]
+    if (!process.argv.includes('--trip') || !/^[a-z0-9-]+$/.test(id))
+        throw new Error('Usage: npm run trip:publish -- --trip ID')
+    const path = (await discover(join(root, 'content/trips'))).find((file) => file.endsWith(`/${id}/index.json`))
+    if (!path) throw new Error('Journey not found')
+    const trip = await json(path)
+    if (trip.status !== 'published' || trip.visibility !== 'public')
+        throw new Error('Set status=published and visibility=public after reviewing the content')
+    const result = spawnSync(process.execPath, [resolve(import.meta.dirname, 'content.mjs'), 'validate'], {
+        env: process.env,
+        stdio: 'inherit'
+    })
+    if (result.status) process.exit(result.status)
+    await unlink(join(resolve(path, '..'), '.gitignore')).catch((error) => {
+        if (error.code !== 'ENOENT') throw error
+    })
+    console.log('Public content validation passed. Review git diff before committing.')
+} else if (command === 'add') {
     const rl = createInterface({ input: process.stdin, output: process.stdout })
     const title = await rl.question('여행 제목: ')
     const stem = title
@@ -74,6 +93,7 @@ if (command === 'add') {
     if (length > 366) throw new Error('Maximum journey length is 366 days')
     const dir = join(root, 'content/trips', startDate.slice(0, 4), id)
     await mkdir(dir, { recursive: true })
+    await writeFile(join(dir, '.gitignore'), '*\n', { flag: 'wx' })
     await writeFile(
         join(dir, 'index.json'),
         JSON.stringify(
