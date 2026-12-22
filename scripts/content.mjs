@@ -292,7 +292,15 @@ if (command === 'publish') {
             new Intl.DateTimeFormat('en', { timeZone: a.timeZone })
         }
     }
-    for (const t of trips) for (const id of t.flights) if (!seen.has(id)) throw new Error(`항공편 연결 오류: ${id}`)
+    for (const trip of trips)
+        for (const id of trip.flights) {
+            const flight = flights.find((f) => f.id === id)
+            if (!flight) throw new Error(`Missing linked flight: ${trip.id}/${id}`)
+            const first = new Date(Date.parse(trip.startDate + 'T00:00:00Z') - 86400000).toISOString().slice(0, 10)
+            const last = new Date(Date.parse(trip.endDate + 'T00:00:00Z') + 86400000).toISOString().slice(0, 10)
+            if (flight.date < first || flight.date > last)
+                throw new Error(`Flight date outside journey period: ${trip.id}/${id}`)
+        }
     const allowedPhotos = new Set(
         photos
             .flatMap((photo) => [photo.src, photo.fullSrc, ...(photo.variants || []).map((v) => v.src)])

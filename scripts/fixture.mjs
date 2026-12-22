@@ -1,4 +1,4 @@
-import { cp, mkdir, writeFile, readFile, symlink, rm } from 'node:fs/promises'
+import { cp, mkdir, writeFile, symlink, rm } from 'node:fs/promises'
 import { resolve, join } from 'node:path'
 import { spawnSync } from 'node:child_process'
 import sharp from 'sharp'
@@ -22,7 +22,20 @@ for (const path of [
 await symlink(join(source, 'node_modules'), join(root, 'node_modules'), 'dir')
 await mkdir(join(root, 'content/trips/2026'), { recursive: true })
 await mkdir(join(root, 'content/stories'), { recursive: true })
-const flightData = JSON.parse(await readFile(join(source, 'data/flights.json'), 'utf8'))
+const demoFlight = {
+    id: 'demo-flight-2026-03-01',
+    date: '2026-03-01',
+    airline: 'KE',
+    number: '0000',
+    status: 'completed',
+    departure: { airport: 'ICN', actualAt: '2026-03-01T09:00:00+09:00', scheduledAt: '2026-03-01T09:00:00+09:00' },
+    arrival: { airport: 'HND', actualAt: '2026-03-01T11:00:00+09:00', scheduledAt: '2026-03-01T11:00:00+09:00' },
+    aircraft: { registration: null, type: 'DEMO Aircraft' },
+    seat: null,
+    cabin: 'Economy'
+}
+const flightData = { flights: [demoFlight] }
+await writeFile(join(root, 'data/flights.json'), JSON.stringify({ source: 'TEST FIXTURE ONLY', ...flightData }))
 for (let n = 0; n < 101; n++) {
     const id = `fixture-${String(n).padStart(3, '0')}`,
         dir = join(root, 'content/trips/2026', id),
