@@ -1,5 +1,5 @@
 <template>
-    <div class="wrapped">
+    <div ref="shell" class="wrapped">
         <div class="wrapped__toolbar">
             <label
                 >{{ t('year') }}
@@ -62,16 +62,24 @@ const annualPhotos = computed(() => photos.filter((p) => annualTrips.value.some(
 const annualPhotoCount = computed(() => annualTrips.value.reduce((sum, t) => sum + (t.photoCount || 0), 0))
 const featuredPhoto = computed(() => annualPhotos.value.find((p) => p.featured))
 const autoplay = ref(false)
+const shell = ref<HTMLElement>()
+let visible = true,
+    observer: IntersectionObserver | undefined
 let timer: ReturnType<typeof setInterval> | undefined
 onMounted(() => {
+    observer = new IntersectionObserver((entries) => (visible = !!entries[0]?.isIntersecting))
+    if (shell.value) observer.observe(shell.value)
     timer = setInterval(() => {
-        if (autoplay.value && !document.hidden) {
+        if (autoplay.value && !document.hidden && visible) {
             if (step.value < slides.value.length - 1) step.value++
             else autoplay.value = false
         }
     }, 8000)
 })
-onBeforeUnmount(() => clearInterval(timer))
+onBeforeUnmount(() => {
+    clearInterval(timer)
+    observer?.disconnect()
+})
 const slides = computed(() => [
     ...(annualTrips.value[0]
         ? [

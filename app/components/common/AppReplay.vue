@@ -48,7 +48,9 @@ import type { Trip } from '~/types/archive'
 import { greatCircle, bearing } from '~/utils/geo'
 const props = defineProps<{ trips: Trip[] }>(),
     emit = defineEmits<{
-        frame: [value: { tripId: string; flightId?: string; point?: [number, number]; bearing?: number }]
+        frame: [
+            value: { tripId: string; flightId?: string; point?: [number, number]; bearing?: number; progress: number }
+        ]
     }>()
 const { flights, airports, photos } = useArchive(),
     { t, english, link } = useLanguage()
@@ -79,7 +81,7 @@ function frame() {
             direction = bearing(path[at]!, path[at + 1]!)
         }
     }
-    emit('frame', { tripId: trip.id, flightId: f?.id, point, bearing: direction })
+    emit('frame', { tripId: trip.id, flightId: f?.id, point, bearing: direction, progress: progress.value })
 }
 function restart() {
     playing.value = false

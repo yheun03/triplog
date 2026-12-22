@@ -40,7 +40,7 @@ const props = withDefaults(
         flights: Flight[]
         places?: Place[]
         visitedCountries?: string[]
-        focus?: { lat: number; lng: number; id?: string }
+        focus?: { lat: number; lng: number; id?: string; zoom?: number }
         movingPoint?: [number, number]
         movingBearing?: number
         showRoutes?: boolean
@@ -186,7 +186,11 @@ async function fullscreen() {
 }
 function focusPlace() {
     if (props.focus && props.follow)
-        map?.easeTo({ center: [props.focus.lng, props.focus.lat], zoom: 8, duration: reduced() ? 0 : 900 })
+        map?.easeTo({
+            center: [props.focus.lng, props.focus.lat],
+            zoom: props.focus.zoom || 8,
+            duration: reduced() ? 0 : 900
+        })
 }
 function moving() {
     if (!map?.isStyleLoaded()) return

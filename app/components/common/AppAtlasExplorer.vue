@@ -14,7 +14,8 @@
         ><button @click="reset">{{ t('reset') }}</button>
     </div>
     <AppAtlas
-        :flights="mode === 'flights' || mode === 'timeline' ? filteredFlights : []"
+        :flights="displayFlights"
+        :focus="replayFocus"
         :places="points"
         :visited-countries="visited"
         :moving-point="frame?.point"
@@ -67,7 +68,7 @@
 </template>
 <script setup lang="ts">
 import type { Photo } from '~/types/archive'
-const { flights, trips, photos } = useArchive(),
+const { flights, trips, photos, airports } = useArchive(),
     { t, english, link } = useLanguage(),
     route = useRoute(),
     router = useRouter()
@@ -169,7 +170,28 @@ const selectedTrips = computed(() =>
         .sort((a, b) => a.startDate.localeCompare(b.startDate))
 )
 const selectedPhoto = computed(() => photos.find((p) => selectedTrips.value.some((t) => t.id === p.tripId)))
-const frame = ref<{ tripId: string; flightId?: string; point?: [number, number]; bearing?: number }>()
+const frame = ref<{ tripId: string; flightId?: string; point?: [number, number]; bearing?: number; progress: number }>()
+const replayFocus = ref<{ lat: number; lng: number; zoom: number; id: string }>()
+const displayFlights = computed(() => {
+    if (mode.value === 'flights') return filteredFlights.value
+    if (mode.value !== 'timeline' || !frame.value) return []
+    const sorted = [...matchedTrips.value].sort((a, b) => a.startDate.localeCompare(b.startDate))
+    const at = sorted.findIndex((t) => t.id === frame.value?.tripId)
+    const ids = new Set(sorted.slice(0, at + 1).flatMap((t) => t.flights))
+    return filteredFlights.value.filter((f) => ids.has(f.id))
+})
+watch([() => frame.value?.tripId, () => frame.value?.flightId, () => (frame.value?.progress || 0) > 0.85], () => {
+    const value = frame.value
+    if (!value) return
+    const flight = flights.find((f) => f.id === value.flightId)
+    const airport = flight
+        ? airports[value.progress > 0.85 ? flight.arrival.airport : flight.departure.airport]
+        : undefined
+    const place = matchedTrips.value.find((t) => t.id === value.tripId)?.places?.[0]
+    if (airport)
+        replayFocus.value = { lat: airport.lat, lng: airport.lng, zoom: value.progress > 0.85 ? 5 : 2, id: flight!.id }
+    else if (place) replayFocus.value = { lat: place.lat, lng: place.lng, zoom: 8, id: place.id }
+})
 function countryName(code: string) {
     return code ? new Intl.DisplayNames([english.value ? 'en' : 'ko'], { type: 'region' }).of(code) : ''
 }
@@ -189,7 +211,14 @@ watch(
     },
     { immediate: true }
 )
+watch(matchedTrips, (list) => {
+    if (!list.length) {
+        frame.value = undefined
+        replayFocus.value = undefined
+    }
+})
 function reset() {
+    selectedAirport.value = ''
     Object.keys(filters).forEach((k) => (filters[k] = ''))
     selectedCountry.value = ''
     selectedPlace.value = ''
