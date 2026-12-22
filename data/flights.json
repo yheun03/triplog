@@ -1,0 +1,650 @@
+{
+    "source": "https://github.com/yheun03/clone-flighty",
+    "referenceDate": "2026-10-22",
+    "flights": [
+        {
+            "id": "ke-1269-2017-05-31",
+            "date": "2017-05-31",
+            "airline": "KE",
+            "number": "1269",
+            "status": "completed",
+            "departure": {
+                "airport": "GMP",
+                "actualAt": "2017-05-31T11:57:00+09:00",
+                "scheduledAt": "2017-05-31T12:00:00+09:00"
+            },
+            "arrival": {
+                "airport": "CJU",
+                "actualAt": "2017-05-31T13:09:00+09:00",
+                "scheduledAt": "2017-05-31T13:10:00+09:00"
+            },
+            "aircraft": {
+                "registration": "HL7566",
+                "type": "Boeing 737-800"
+            },
+            "seat": null,
+            "cabin": "Economy"
+        },
+        {
+            "id": "ke-1238-2017-06-02",
+            "date": "2017-06-02",
+            "airline": "KE",
+            "number": "1238",
+            "status": "completed",
+            "departure": {
+                "airport": "CJU",
+                "actualAt": "2017-06-02T16:03:00+09:00",
+                "scheduledAt": "2017-06-02T16:00:00+09:00"
+            },
+            "arrival": {
+                "airport": "GMP",
+                "actualAt": "2017-06-02T17:19:00+09:00",
+                "scheduledAt": "2017-06-02T17:10:00+09:00"
+            },
+            "aircraft": {
+                "registration": "HL7765",
+                "type": "Boeing 777-200 ER"
+            },
+            "seat": null,
+            "cabin": "Economy"
+        },
+        {
+            "id": "as-3329-2024-09-13",
+            "date": "2024-09-13",
+            "airline": "AS",
+            "number": "3329",
+            "status": "completed",
+            "departure": {
+                "airport": "LAX",
+                "actualAt": "2024-09-13T15:42:00-07:00",
+                "scheduledAt": "2024-09-13T15:45:00-07:00"
+            },
+            "arrival": {
+                "airport": "SFO",
+                "actualAt": "2024-09-13T16:57:00-07:00",
+                "scheduledAt": "2024-09-13T17:13:00-07:00"
+            },
+            "aircraft": {
+                "registration": "N413SY",
+                "type": "Embraer 175"
+            },
+            "seat": "17D",
+            "cabin": "Economy"
+        },
+        {
+            "id": "ke-5925-2025-12-23",
+            "date": "2025-12-23",
+            "airline": "KE",
+            "number": "5925",
+            "status": "completed",
+            "departure": {
+                "airport": "ICN",
+                "actualAt": "2025-12-23T23:04:00+09:00",
+                "scheduledAt": "2025-12-23T23:05:00+09:00"
+            },
+            "arrival": {
+                "airport": "AMS",
+                "actualAt": "2025-12-24T04:45:00+01:00",
+                "scheduledAt": "2025-12-24T05:20:00+01:00"
+            },
+            "aircraft": {
+                "registration": "PHBHH",
+                "type": "Boeing 787-9"
+            },
+            "seat": "38K",
+            "cabin": "Economy"
+        },
+        {
+            "id": "kl-1251-2025-12-24",
+            "date": "2025-12-24",
+            "airline": "KL",
+            "number": "1251",
+            "status": "completed",
+            "departure": {
+                "airport": "AMS",
+                "actualAt": "2025-12-24T10:08:00+01:00",
+                "scheduledAt": "2025-12-24T09:50:00+01:00"
+            },
+            "arrival": {
+                "airport": "HEL",
+                "actualAt": "2025-12-24T13:57:00+02:00",
+                "scheduledAt": "2025-12-24T13:10:00+02:00"
+            },
+            "aircraft": {
+                "registration": "PHAXL",
+                "type": "Airbus A321neo"
+            },
+            "seat": "22F",
+            "cabin": "Economy"
+        },
+        {
+            "id": "ay-911-2025-12-27",
+            "date": "2025-12-27",
+            "airline": "AY",
+            "number": "911",
+            "status": "completed",
+            "departure": {
+                "airport": "HEL",
+                "actualAt": "2025-12-27T07:36:00+02:00",
+                "scheduledAt": "2025-12-27T07:20:00+02:00"
+            },
+            "arrival": {
+                "airport": "OSL",
+                "actualAt": "2025-12-27T08:17:00+01:00",
+                "scheduledAt": "2025-12-27T08:00:00+01:00"
+            },
+            "aircraft": {
+                "registration": "OHLKG",
+                "type": "Embraer 190"
+            },
+            "seat": "7E",
+            "cabin": "Economy"
+        },
+        {
+            "id": "ke-6410-2025-12-29",
+            "date": "2025-12-29",
+            "airline": "KE",
+            "number": "6410",
+            "status": "completed",
+            "departure": {
+                "airport": "CPH",
+                "actualAt": "2025-12-29T18:00:00+01:00",
+                "scheduledAt": "2025-12-29T17:30:00+01:00"
+            },
+            "arrival": {
+                "airport": "AMS",
+                "actualAt": "2025-12-29T19:24:00+01:00",
+                "scheduledAt": "2025-12-29T18:55:00+01:00"
+            },
+            "aircraft": {
+                "registration": "PHBXM",
+                "type": "Boeing 737-800"
+            },
+            "seat": "3F",
+            "cabin": "Economy"
+        },
+        {
+            "id": "ke-5926-2025-12-29",
+            "date": "2025-12-29",
+            "airline": "KE",
+            "number": "5926",
+            "status": "completed",
+            "departure": {
+                "airport": "AMS",
+                "actualAt": "2025-12-29T21:15:00+01:00",
+                "scheduledAt": "2025-12-29T20:55:00+01:00"
+            },
+            "arrival": {
+                "airport": "ICN",
+                "actualAt": "2025-12-30T16:43:00+09:00",
+                "scheduledAt": "2025-12-30T16:55:00+09:00"
+            },
+            "aircraft": {
+                "registration": "PHBHG",
+                "type": "Boeing 787-9"
+            },
+            "seat": "21A",
+            "cabin": "Premium Economy"
+        },
+        {
+            "id": "ke-415-2026-03-05",
+            "date": "2026-03-05",
+            "airline": "KE",
+            "number": "415",
+            "status": "completed",
+            "departure": {
+                "airport": "ICN",
+                "actualAt": "2026-03-05T09:30:00+09:00",
+                "scheduledAt": "2026-03-05T09:15:00+09:00"
+            },
+            "arrival": {
+                "airport": "GUM",
+                "actualAt": "2026-03-05T14:42:00+10:00",
+                "scheduledAt": "2026-03-05T14:35:00+10:00"
+            },
+            "aircraft": {
+                "registration": "HL7533",
+                "type": "Boeing 777-300"
+            },
+            "seat": "42H",
+            "cabin": "Economy"
+        },
+        {
+            "id": "ke-418-2026-03-09",
+            "date": "2026-03-09",
+            "airline": "KE",
+            "number": "418",
+            "status": "completed",
+            "departure": {
+                "airport": "GUM",
+                "actualAt": "2026-03-09T00:52:00+10:00",
+                "scheduledAt": "2026-03-09T01:00:00+10:00"
+            },
+            "arrival": {
+                "airport": "ICN",
+                "actualAt": "2026-03-09T04:23:00+09:00",
+                "scheduledAt": "2026-03-09T04:50:00+09:00"
+            },
+            "aircraft": {
+                "registration": "HL7532",
+                "type": "Boeing 777-300"
+            },
+            "seat": "29A",
+            "cabin": "Economy"
+        },
+        {
+            "id": "mu-892-2026-07-10",
+            "date": "2026-07-10",
+            "airline": "MU",
+            "number": "892",
+            "status": "completed",
+            "departure": {
+                "airport": "ICN",
+                "actualAt": "2026-07-10T17:51:00+09:00",
+                "scheduledAt": "2026-07-10T15:40:00+09:00"
+            },
+            "arrival": {
+                "airport": "YNJ",
+                "actualAt": "2026-07-10T18:59:00+08:00",
+                "scheduledAt": "2026-07-10T16:55:00+08:00"
+            },
+            "aircraft": {
+                "registration": "B32LV",
+                "type": "Airbus A320neo"
+            },
+            "seat": "42L",
+            "cabin": "Economy"
+        },
+        {
+            "id": "mu-891-2026-07-14",
+            "date": "2026-07-14",
+            "airline": "MU",
+            "number": "891",
+            "status": "completed",
+            "departure": {
+                "airport": "YNJ",
+                "actualAt": "2026-07-14T11:26:00+08:00",
+                "scheduledAt": "2026-07-14T11:35:00+08:00"
+            },
+            "arrival": {
+                "airport": "ICN",
+                "actualAt": "2026-07-14T14:40:00+09:00",
+                "scheduledAt": "2026-07-14T14:40:00+09:00"
+            },
+            "aircraft": {
+                "registration": "B327A",
+                "type": "Airbus A320neo"
+            },
+            "seat": "42L",
+            "cabin": "Economy"
+        },
+        {
+            "id": "7c-1701-2026-07-31",
+            "date": "2026-07-31",
+            "airline": "7C",
+            "number": "1701",
+            "status": "completed",
+            "departure": {
+                "airport": "ICN",
+                "actualAt": "2026-07-31T06:57:00+09:00",
+                "scheduledAt": "2026-07-31T07:00:00+09:00"
+            },
+            "arrival": {
+                "airport": "MYJ",
+                "actualAt": "2026-07-31T08:24:00+09:00",
+                "scheduledAt": "2026-07-31T08:35:00+09:00"
+            },
+            "aircraft": {
+                "registration": "HL8335",
+                "type": "Boeing 737-800"
+            },
+            "seat": "13F",
+            "cabin": "Economy"
+        },
+        {
+            "id": "7c-1702-2026-08-02",
+            "date": "2026-08-02",
+            "airline": "7C",
+            "number": "1702",
+            "status": "completed",
+            "departure": {
+                "airport": "MYJ",
+                "actualAt": "2026-08-02T09:32:00+09:00",
+                "scheduledAt": "2026-08-02T09:35:00+09:00"
+            },
+            "arrival": {
+                "airport": "ICN",
+                "actualAt": "2026-08-02T10:57:00+09:00",
+                "scheduledAt": "2026-08-02T11:15:00+09:00"
+            },
+            "aircraft": {
+                "registration": "HL8339",
+                "type": "Boeing 737-800"
+            },
+            "seat": "8F",
+            "cabin": "Economy"
+        },
+        {
+            "id": "ke-81-2026-10-15",
+            "date": "2026-10-15",
+            "airline": "KE",
+            "number": "81",
+            "status": "completed",
+            "departure": {
+                "airport": "ICN",
+                "actualAt": null,
+                "scheduledAt": "2026-10-15T10:00:00+09:00"
+            },
+            "arrival": {
+                "airport": "JFK",
+                "actualAt": null,
+                "scheduledAt": "2026-10-15T11:00:00-04:00"
+            },
+            "aircraft": {
+                "registration": "HL7621",
+                "type": "Airbus A380-800"
+            },
+            "seat": null,
+            "cabin": null
+        },
+        {
+            "id": "ke-86-2026-10-17",
+            "date": "2026-10-17",
+            "airline": "KE",
+            "number": "86",
+            "status": "completed",
+            "departure": {
+                "airport": "JFK",
+                "actualAt": null,
+                "scheduledAt": "2026-10-17T00:50:00-04:00"
+            },
+            "arrival": {
+                "airport": "ICN",
+                "actualAt": null,
+                "scheduledAt": "2026-10-18T05:10:00+09:00"
+            },
+            "aircraft": {
+                "registration": "HL8041",
+                "type": "Boeing 777-300ER"
+            },
+            "seat": null,
+            "cabin": null
+        },
+        {
+            "id": "ke-703-2023-08-02",
+            "date": "2023-08-02",
+            "airline": "KE",
+            "number": "703",
+            "status": "completed",
+            "departure": {
+                "airport": "ICN",
+                "actualAt": "2023-08-02T10:16:00+09:00",
+                "scheduledAt": "2023-08-02T10:10:00+09:00"
+            },
+            "arrival": {
+                "airport": "NRT",
+                "actualAt": "2023-08-02T12:57:00+09:00",
+                "scheduledAt": "2023-08-02T12:35:00+09:00"
+            },
+            "aircraft": {
+                "registration": "HL7710",
+                "type": "Airbus A330-300"
+            },
+            "seat": "52G",
+            "cabin": "Economy"
+        },
+        {
+            "id": "oz-542-2023-11-21",
+            "date": "2023-11-21",
+            "airline": "OZ",
+            "number": "542",
+            "status": "completed",
+            "departure": {
+                "airport": "FRA",
+                "actualAt": "2023-11-21T17:27:00+01:00",
+                "scheduledAt": "2023-11-21T17:35:00+01:00"
+            },
+            "arrival": {
+                "airport": "ICN",
+                "actualAt": "2023-11-22T12:57:00+09:00",
+                "scheduledAt": "2023-11-22T13:15:00+09:00"
+            },
+            "aircraft": {
+                "registration": "HL7578",
+                "type": "Airbus A350-900"
+            },
+            "seat": "32A",
+            "cabin": "Economy"
+        },
+        {
+            "id": "oz-3625-2023-12-27",
+            "date": "2023-12-27",
+            "airline": "OZ",
+            "number": "3625",
+            "status": "completed",
+            "departure": {
+                "airport": "SHA",
+                "actualAt": "2023-12-27T18:42:00+08:00",
+                "scheduledAt": "2023-12-27T18:15:00+08:00"
+            },
+            "arrival": {
+                "airport": "GMP",
+                "actualAt": null,
+                "scheduledAt": "2023-12-27T21:05:00+09:00"
+            },
+            "aircraft": {
+                "registration": "HL8038",
+                "type": "Airbus A321"
+            },
+            "seat": "32K",
+            "cabin": "Economy"
+        },
+        {
+            "id": "oz-711-2025-02-15",
+            "date": "2025-02-15",
+            "airline": "OZ",
+            "number": "711",
+            "status": "completed",
+            "departure": {
+                "airport": "ICN",
+                "actualAt": "2025-02-15T09:50:00+09:00",
+                "scheduledAt": "2025-02-15T09:45:00+09:00"
+            },
+            "arrival": {
+                "airport": "TPE",
+                "actualAt": null,
+                "scheduledAt": "2025-02-15T11:40:00+08:00"
+            },
+            "aircraft": {
+                "registration": "HL7640",
+                "type": "Airbus A380"
+            },
+            "seat": "71A",
+            "cabin": "Economy"
+        },
+        {
+            "id": "ke-644-2025-08-24",
+            "date": "2025-08-24",
+            "airline": "KE",
+            "number": "644",
+            "status": "completed",
+            "departure": {
+                "airport": "SIN",
+                "actualAt": "2025-08-24T22:45:00+08:00",
+                "scheduledAt": "2025-08-24T22:30:00+08:00"
+            },
+            "arrival": {
+                "airport": "ICN",
+                "actualAt": "2025-08-25T06:16:00+09:00",
+                "scheduledAt": "2025-08-25T06:00:00+09:00"
+            },
+            "aircraft": {
+                "registration": "HL7203",
+                "type": "Boeing 777-300 ER"
+            },
+            "seat": "52j",
+            "cabin": "Economy"
+        },
+        {
+            "id": "ke-647-2025-08-20",
+            "date": "2025-08-20",
+            "airline": "KE",
+            "number": "647",
+            "status": "completed",
+            "departure": {
+                "airport": "ICN",
+                "actualAt": "2025-08-20T23:36:00+09:00",
+                "scheduledAt": "2025-08-20T23:35:00+09:00"
+            },
+            "arrival": {
+                "airport": "SIN",
+                "actualAt": "2025-08-21T04:50:00+08:00",
+                "scheduledAt": "2025-08-21T05:00:00+08:00"
+            },
+            "aircraft": {
+                "registration": "HL7587",
+                "type": "Airbus A330-300"
+            },
+            "seat": "40a",
+            "cabin": "Economy"
+        },
+        {
+            "id": "oz-202-2024-09-10",
+            "date": "2024-09-10",
+            "airline": "OZ",
+            "number": "202",
+            "status": "completed",
+            "departure": {
+                "airport": "ICN",
+                "actualAt": "2024-09-10T14:51:00+09:00",
+                "scheduledAt": "2024-09-10T14:40:00+09:00"
+            },
+            "arrival": {
+                "airport": "LAX",
+                "actualAt": null,
+                "scheduledAt": "2024-09-10T10:20:00-07:00"
+            },
+            "aircraft": {
+                "registration": "HL7626",
+                "type": "Airbus A380"
+            },
+            "seat": "31B",
+            "cabin": "Economy"
+        },
+        {
+            "id": "oz-541-2023-11-15",
+            "date": "2023-11-15",
+            "airline": "OZ",
+            "number": "541",
+            "status": "completed",
+            "departure": {
+                "airport": "ICN",
+                "actualAt": "2023-11-15T08:52:00+09:00",
+                "scheduledAt": "2023-11-15T08:50:00+09:00"
+            },
+            "arrival": {
+                "airport": "FRA",
+                "actualAt": "2023-11-15T15:05:00+01:00",
+                "scheduledAt": "2023-11-15T14:50:00+01:00"
+            },
+            "aircraft": {
+                "registration": "HL8078",
+                "type": "Airbus A350-900"
+            },
+            "seat": "32K",
+            "cabin": "Economy"
+        },
+        {
+            "id": "oz-211-2024-09-17",
+            "date": "2024-09-17",
+            "airline": "OZ",
+            "number": "211",
+            "status": "completed",
+            "departure": {
+                "airport": "SFO",
+                "actualAt": "2024-09-17T23:40:00-07:00",
+                "scheduledAt": "2024-09-17T23:30:00-07:00"
+            },
+            "arrival": {
+                "airport": "ICN",
+                "actualAt": "2024-09-19T03:57:00+09:00",
+                "scheduledAt": "2024-09-19T04:30:00+09:00"
+            },
+            "aircraft": {
+                "registration": "HL8078",
+                "type": "Airbus A350-900"
+            },
+            "seat": "33K",
+            "cabin": "Economy"
+        },
+        {
+            "id": "oz-714-2025-02-19",
+            "date": "2025-02-19",
+            "airline": "OZ",
+            "number": "714",
+            "status": "completed",
+            "departure": {
+                "airport": "TPE",
+                "actualAt": "2025-02-19T17:08:00+08:00",
+                "scheduledAt": "2025-02-19T17:10:00+08:00"
+            },
+            "arrival": {
+                "airport": "ICN",
+                "actualAt": "2025-02-19T20:35:00+09:00",
+                "scheduledAt": "2025-02-19T20:30:00+09:00"
+            },
+            "aircraft": {
+                "registration": "HL7741",
+                "type": "Airbus A330-300"
+            },
+            "seat": "36K",
+            "cabin": "Economy"
+        },
+        {
+            "id": "ke-720-2023-08-06",
+            "date": "2023-08-06",
+            "airline": "KE",
+            "number": "720",
+            "status": "completed",
+            "departure": {
+                "airport": "HND",
+                "actualAt": "2023-08-06T02:01:00+09:00",
+                "scheduledAt": "2023-08-06T02:00:00+09:00"
+            },
+            "arrival": {
+                "airport": "ICN",
+                "actualAt": "2023-08-06T04:11:00+09:00",
+                "scheduledAt": "2023-08-06T04:35:00+09:00"
+            },
+            "aircraft": {
+                "registration": "HL7728",
+                "type": "Boeing 737-900"
+            },
+            "seat": "48A",
+            "cabin": "Economy"
+        },
+        {
+            "id": "oz-361-2023-12-24",
+            "date": "2023-12-24",
+            "airline": "OZ",
+            "number": "361",
+            "status": "completed",
+            "departure": {
+                "airport": "ICN",
+                "actualAt": "2023-12-24T10:08:00+09:00",
+                "scheduledAt": "2023-12-24T09:05:00+09:00"
+            },
+            "arrival": {
+                "airport": "PVG",
+                "actualAt": null,
+                "scheduledAt": "2023-12-24T10:05:00+08:00"
+            },
+            "aircraft": {
+                "registration": "HL7740",
+                "type": "Airbus A330-300"
+            },
+            "seat": "32K",
+            "cabin": "Economy"
+        }
+    ]
+}

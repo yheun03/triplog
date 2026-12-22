@@ -1,0 +1,13 @@
+node_modules/
+.nuxt/
+.output/
+.cache/
+.env*
+!.env.example
+originals/
+imports/
+private/
+test-results/
+playwright-report/
+.DS_Store
+.worklog/
