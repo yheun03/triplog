@@ -17,10 +17,22 @@ for (const item of [...archive.trips, ...archive.stories]) {
     const label = escape(item.title),
         subtitle = escape(item.startDate || item.date || '')
     const overlay = Buffer.from(
-        `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630"><rect width="1200" height="630" fill="#000" opacity=".4"/><text x="70" y="110" fill="#f3f3ef" font-family="sans-serif" font-size="42">Triplog.</text><text x="70" y="390" fill="#fff" font-family="sans-serif" font-size="64" textLength="1060" lengthAdjust="spacingAndGlyphs">${label}</text><text x="70" y="540" fill="#fff" font-family="sans-serif" font-size="28">${subtitle}</text></svg>`
+        `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630"><rect width="1200" height="630" fill="#000" opacity=".4"/><text x="70" y="110" fill="#f3f3ef" font-family="sans-serif" font-size="42">Triplog.</text><text x="70" y="540" fill="#fff" font-family="sans-serif" font-size="28">${subtitle}</text></svg>`
     )
+    const titleImage = await sharp({
+        text: {
+            text: `<span foreground="#ffffff">${label}</span>`,
+            font: 'Pretendard Variable 64',
+            fontfile: 'scripts/assets/PretendardVariable.ttf',
+            width: 1060,
+            height: 220,
+            rgba: true
+        }
+    })
+        .png()
+        .toBuffer()
     await sharp(background)
-        .composite([{ input: overlay }])
+        .composite([{ input: overlay }, { input: titleImage, left: 70, top: 250 }])
         .png()
         .toFile(`public/images/og/${item.id}.png`)
 }
