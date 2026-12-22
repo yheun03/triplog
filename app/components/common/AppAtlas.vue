@@ -24,7 +24,7 @@
             ><button :disabled="failed || !loaded" @click="reset">{{ t('reset') }}</button
             ><button :disabled="failed || !loaded" @click="fit">{{ english ? 'Fit' : '영역 맞춤' }}</button
             ><button :disabled="failed || !loaded" @click="toggleGlobe">{{ globe ? '2D' : 'Globe' }}</button
-            ><button @click="fullscreen">{{ english ? 'Full screen' : '전체 화면' }}</button>
+            ><button v-if="canFullscreen" @click="fullscreen">{{ english ? 'Full screen' : '전체 화면' }}</button>
         </div>
         <p class="atlas__legend">
             <span>━ {{ english ? 'Flight' : '항공편' }}</span
@@ -73,6 +73,7 @@ const { airports } = useArchive(),
 const shell = ref<HTMLElement>(),
     container = ref<HTMLElement>(),
     failed = ref(false),
+    canFullscreen = ref(false),
     globe = ref(false),
     loaded = ref(false)
 let map: LibreMap | undefined,
@@ -212,6 +213,7 @@ function moving() {
     })
 }
 onMounted(async () => {
+    canFullscreen.value = typeof document.documentElement.requestFullscreen === 'function' && document.fullscreenEnabled
     try {
         const { Map } = await import('maplibre-gl')
         await import('maplibre-gl/dist/maplibre-gl.css')

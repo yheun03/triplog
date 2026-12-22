@@ -56,10 +56,20 @@
                 }}
             </p>
             <div class="lightbox__tools">
-                <button :aria-label="english ? 'Previous photo' : '이전 사진'" @click="move(-1)">←</button
+                <button
+                    :disabled="filtered.length < 2"
+                    :aria-label="english ? 'Previous photo' : '이전 사진'"
+                    @click="move(-1)"
+                >
+                    ←</button
                 ><button :aria-label="english ? 'Toggle zoom' : '확대 전환'" @click="zoom = zoom === 1 ? 1.8 : 1">
                     {{ zoom === 1 ? '+' : '−' }}</button
-                ><button :aria-label="english ? 'Next photo' : '다음 사진'" @click="move(1)">→</button
+                ><button
+                    :disabled="filtered.length < 2"
+                    :aria-label="english ? 'Next photo' : '다음 사진'"
+                    @click="move(1)"
+                >
+                    →</button
                 ><NuxtLink :to="link(`/journeys/${active.tripId}/`)" @click="close">{{ t('journeys') }} ↗</NuxtLink>
             </div>
         </div>
