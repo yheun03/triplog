@@ -1065,3 +1065,36 @@ h2 {
     max-width: 700px;
     margin: 30px auto;
 }
+.story header {
+    padding: 48px 0;
+}
+.story h1 {
+    font-size: clamp(3rem, 7vw, 7rem);
+    margin: 24px 0;
+}
+.story .prose {
+    max-width: 850px;
+    margin: 40px auto;
+}
+.story-list > a {
+    display: block;
+    border-bottom: 1px solid var(--color-border);
+    padding: 40px 0;
+}
+.related-projects {
+    margin-top: 80px;
+    border-top: 1px solid var(--color-border);
+    padding-top: 32px;
+}
+.related-projects h2 {
+    font-size: 1.5rem;
+}
+.related-projects p {
+    color: var(--color-text-muted);
+    font-size: 0.875rem;
+}
+.related-projects > a {
+    display: inline-block;
+    margin: 24px 24px 0 0;
+    border-bottom: 1px solid currentColor;
+}

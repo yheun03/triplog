@@ -1,0 +1,10 @@
+{
+    "id":"goodbye-asiana",
+    "title":"Goodbye, Asiana.",
+    "description":"아시아나항공과 함께했던 여행과 웹 아카이브에 관한 개인 기록.",
+    "status":"draft",
+    "visibility":"private",
+    "airline":"OZ",
+    "trips":[],
+    "externalUrl":"https://yheun03.github.io/clone-asiana/"
+}

@@ -17,8 +17,10 @@
         ><button @click="reset">{{ t('reset') }}</button>
     </div>
     <div class="view-switch">
-        <button v-for="v in views" :key="v" :aria-pressed="view === v" @click="view = v">{{ t(v) }}</button
-        ><span aria-live="polite">{{ filtered.length }} {{ t('tripsCount') }}</span>
+        <button v-for="v in views" :key="v" :aria-pressed="view === v" @click="view = v">{{ t(v) }}</button><span
+            aria-live="polite"
+            >{{ filtered.length }} {{ t('tripsCount') }}</span
+        >
     </div>
     <AppEmpty v-if="!filtered.length" />
     <nav v-if="view === 'timeline'" class="journal__days" :aria-label="t('year')">
@@ -61,6 +63,8 @@
     </button>
 </template>
 <script setup lang="ts">
+import { storeToRefs } from 'pinia'
+import { useUiStore } from '~/store/ui'
 import type { Trip } from '~/types/archive'
 import { days } from '~/utils/statistics'
 const { trips, photos } = useArchive(),
@@ -73,7 +77,7 @@ const ready = ref(false),
     limit = ref(24),
     hoverImage = ref('')
 const views = ['grid', 'list', 'timeline'] as const
-const view = ref<(typeof views)[number]>('grid')
+const { journeyView: view } = storeToRefs(useUiStore())
 const filters = reactive<Record<string, string>>({
     year: '',
     countries: '',

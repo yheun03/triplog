@@ -38,12 +38,14 @@
     </footer>
 </template>
 <script setup lang="ts">
+import { storeToRefs } from 'pinia'
+import { useUiStore } from '~/store/ui'
 const { english, t, link } = useLanguage()
 const route = useRoute()
-const menu = ref(false)
+const { menu, theme } = storeToRefs(useUiStore())
 const themes = ['light', 'dark', 'system'] as const
 const items = ['home', 'atlas', 'journeys', 'flights', 'gallery', 'passport', 'wrapped', 'stories'] as const
-const theme = ref<string>('system')
+
 let media: MediaQueryList | undefined
 function applyTheme() {
     document.documentElement.dataset.theme =
