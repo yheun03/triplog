@@ -162,7 +162,7 @@ async function fullscreen() {
         /* 非対応環境では通常の地図を維持 */
     }
 }
-function focus() {
+function focusPlace() {
     if (props.focus && props.follow)
         map?.easeTo({ center: [props.focus.lng, props.focus.lat], zoom: 8, duration: reduced() ? 0 : 900 })
 }
@@ -296,7 +296,7 @@ onMounted(async () => {
             })
             update()
             if (props.flights.length === 1) fit()
-            focus()
+            focusPlace()
             moving()
         })
         map.on('dragstart', () => emit('manual'))
@@ -315,7 +315,7 @@ onMounted(async () => {
 watch(() => [props.flights, props.places, props.visitedCountries, props.showRoutes, props.showPoints], update, {
     deep: true
 })
-watch(() => props.focus, focus, { deep: true })
+watch(() => props.focus, focusPlace, { deep: true })
 watch(() => props.movingPoint, moving, { deep: true })
 onBeforeUnmount(() => {
     disposed = true

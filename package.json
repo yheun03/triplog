@@ -9,7 +9,7 @@
         "dev": "nuxt dev --host 127.0.0.1",
         "postinstall": "nuxt prepare",
         "build": "npm run content:check && nuxt build",
-        "generate": "npm run content:check && nuxt generate",
+        "generate": "npm run content:check && nuxt generate && node scripts/report.mjs",
         "preview": "nuxt preview",
         "typecheck": "nuxt typecheck",
         "lint": "eslint .",
@@ -21,7 +21,7 @@
         "trip:optimize": "node scripts/images.mjs",
         "trip:validate": "node scripts/content.mjs validate",
         "trip:stats": "node scripts/content.mjs stats",
-        "content:check": "node scripts/content.mjs validate",
+        "content:check": "node scripts/content.mjs validate && node scripts/og.mjs && node scripts/map-preview.mjs",
         "flight:import": "node scripts/flights.mjs",
         "deploy": "npm run check && npm test && npm run generate && gh-pages -d .output/public -b gh-pages --nojekyll"
     },

@@ -1098,3 +1098,29 @@ h2 {
     margin: 24px 24px 0 0;
     border-bottom: 1px solid currentColor;
 }
+
+.header .logo {
+    width: 125px;
+}
+.footer .logo {
+    width: 140px;
+}
+@media (max-width: 639px) {
+    .header .logo {
+        width: 104px;
+    }
+    .footer .logo {
+        width: 116px;
+    }
+}
+.home-photos {
+    display: grid;
+    grid-template-columns: 1.3fr 1fr 1fr;
+    gap: 24px;
+    align-items: center;
+}
+@media (max-width: 767px) {
+    .home-photos {
+        grid-template-columns: 1fr;
+    }
+}

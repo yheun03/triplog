@@ -3,6 +3,7 @@ const sections = ['', 'atlas', 'journeys', 'flights', 'gallery', 'passport', 'wr
 const routes = ['', '/en'].flatMap((prefix) => [
     ...[...new Set(archive.flights.map((f) => f.date.slice(0, 4)))].map((y) => `${prefix}/wrapped/${y}/`),
     ...sections.map((s) => `${prefix}/${s}/`.replace(/\/+/g, '/')),
+    ...archive.stories.map((story: { id: string }) => `${prefix}/stories/${story.id}/`),
     ...archive.trips.map((t: { id: string }) => `${prefix}/journeys/${t.id}/`),
     ...archive.flights.map((f) => `${prefix}/flights/${f.id}/`)
 ])
@@ -15,6 +16,8 @@ export default defineNuxtConfig({
         head: {
             htmlAttrs: { lang: 'ko' },
             link: [
+                { rel: 'stylesheet', href: '/triplog/fonts/pretendard.css' },
+                { rel: 'icon', sizes: 'any', href: '/triplog/icons/favicon.ico' },
                 { rel: 'icon', type: 'image/svg+xml', href: '/triplog/icons/favicon.svg' },
                 { rel: 'apple-touch-icon', href: '/triplog/icons/apple-touch-icon.png' }
             ],

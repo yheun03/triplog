@@ -36,7 +36,7 @@
     </div>
 </template>
 <script setup lang="ts">
-import { statistics, ranking, duration, flightKm, days } from '~/utils/statistics'
+import { statistics, ranking, duration, days } from '~/utils/statistics'
 const { flights, trips, airports, photos } = useArchive()
 const { t, english } = useLanguage()
 const props = defineProps<{ selectedYear?: string }>()
