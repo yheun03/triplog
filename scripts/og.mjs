@@ -1,5 +1,7 @@
+import { fileURLToPath } from 'node:url'
 import sharp from 'sharp'
 import { readFile, mkdir } from 'node:fs/promises'
+process.env.FONTCONFIG_FILE = fileURLToPath(new URL('./assets/fonts.conf', import.meta.url))
 const archive = JSON.parse(await readFile('data/archive.json', 'utf8'))
 await mkdir('public/images/og', { recursive: true })
 const escape = (value) =>
