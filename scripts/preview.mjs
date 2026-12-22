@@ -1,7 +1,7 @@
 import { createServer } from 'node:http'
 import { readFile, stat } from 'node:fs/promises'
 import { resolve, extname } from 'node:path'
-const root = resolve('.output/public')
+const root = resolve(process.env.PREVIEW_ROOT || '.output/public')
 const mime = {
     '.html': 'text/html',
     '.js': 'text/javascript',
@@ -32,4 +32,4 @@ createServer(async (req, res) => {
         res.writeHead(404, { 'Content-Type': 'text/html' })
         res.end(await readFile(resolve(root, '404.html')).catch(() => '404'))
     }
-}).listen(4173, '127.0.0.1', () => console.log('http://127.0.0.1:4173/triplog/'))
+}).listen(Number(process.env.PORT || 4173), '127.0.0.1', () => console.log('http://127.0.0.1:4173/triplog/'))

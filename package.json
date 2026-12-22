@@ -23,7 +23,8 @@
         "trip:stats": "node scripts/content.mjs stats",
         "content:check": "node scripts/content.mjs validate && node scripts/og.mjs && node scripts/map-preview.mjs",
         "flight:import": "node scripts/flights.mjs",
-        "deploy": "npm run check && npm test && npm run generate && gh-pages -d .output/public -b gh-pages --nojekyll"
+        "deploy": "npm run check && npm test && npm run generate && gh-pages -d .output/public -b gh-pages --nojekyll",
+        "test:fixtures": "node scripts/fixture.mjs && playwright test --config playwright-fixture.config.ts"
     },
     "dependencies": {
         "@pinia/nuxt": "^0.11.0",
