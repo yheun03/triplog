@@ -998,3 +998,46 @@ h2 {
         min-height: 75svh;
     }
 }
+.ranking-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;
+    margin: 40px 0;
+}
+.ranking-grid h3 {
+    font-size: 1rem;
+    font-weight: 500;
+}
+.ranking-grid ol {
+    padding: 0;
+    list-style: none;
+}
+.ranking-grid li {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    border-bottom: 1px solid var(--color-border);
+    padding: 12px 0;
+    font-size: 0.875rem;
+}
+.aircraft-grid details a {
+    display: block;
+    padding: 12px 0;
+    border-bottom: 1px solid var(--color-border);
+    font-size: 0.875rem;
+}
+.aircraft-grid summary {
+    cursor: pointer;
+    padding: 16px 0;
+}
+@media (max-width: 767px) {
+    .ranking-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 24px;
+    }
+}
+@media (max-width: 359px) {
+    .ranking-grid {
+        grid-template-columns: 1fr;
+    }
+}
