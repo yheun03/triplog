@@ -32,4 +32,6 @@ createServer(async (req, res) => {
         res.writeHead(404, { 'Content-Type': 'text/html' })
         res.end(await readFile(resolve(root, '404.html')).catch(() => '404'))
     }
-}).listen(Number(process.env.PORT || 4173), '127.0.0.1', () => console.log('http://127.0.0.1:4173/triplog/'))
+}).listen(Number(process.env.PORT || 4173), '127.0.0.1', () =>
+    console.log(`http://127.0.0.1:${process.env.PORT || 4173}/triplog/`)
+)
