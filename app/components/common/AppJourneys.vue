@@ -1,5 +1,5 @@
 <template>
-    <div class="filters">
+    <div v-if="trips.length" class="filters">
         <label>{{ t('search') }}<input v-model="query" :disabled="!ready" type="search" /></label
         ><label v-for="field in fields" :key="field.key"
             >{{ field.label
@@ -16,7 +16,7 @@
             </select></label
         ><button @click="reset">{{ t('reset') }}</button>
     </div>
-    <div class="view-switch">
+    <div v-if="trips.length" class="view-switch">
         <button v-for="v in views" :key="v" :aria-pressed="view === v" @click="view = v">{{ t(v) }}</button><span
             aria-live="polite"
             >{{ filtered.length }} {{ t('tripsCount') }}</span
@@ -48,7 +48,7 @@
                         >{{ String(i + 1).padStart(2, '0') }} /
                         {{ journey.countries.map(countryName).join(', ') }}</span
                     >
-                    <h3>{{ journey.title }}</h3>
+                    <component :is="view === 'timeline' ? 'h3' : 'h2'">{{ journey.title }}</component>
                     <p>{{ journey.cities.join(', ') }}</p>
                     <time>{{ journey.startDate }} — {{ journey.endDate }}</time>
                     <p>

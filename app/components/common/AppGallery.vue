@@ -1,5 +1,5 @@
 <template>
-    <div class="filters">
+    <div v-if="photos.length" class="filters">
         <label v-for="field in fields" :key="field.key"
             >{{ field.label
             }}<select v-model="filters[field.key]">

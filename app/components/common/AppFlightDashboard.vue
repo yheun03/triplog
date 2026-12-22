@@ -1,5 +1,6 @@
 <template>
     <section class="flight-dashboard">
+        <h2>{{ english ? 'Flights in numbers' : '숫자로 보는 비행 기록' }}</h2>
         <dl class="details">
             <div v-for="item in metrics" :key="item.label">
                 <dt>{{ item.label }}</dt>

@@ -128,6 +128,10 @@
                         <strong>{{ filteredStats.aircraft }}</strong><span>{{ t('aircraftCount') }}</span>
                     </div>
                 </div>
+                <p class="caption">
+                    {{ english ? 'Recorded actual time subtotal' : '실제 시각이 확인된 구간의 부분 합계' }}:
+                    {{ filteredStats.timedFlights }} / {{ filteredStats.flights }}
+                </p>
                 <p class="caption" aria-live="polite">{{ filtered.length }} {{ t('record') }}</p>
                 <AppFlightList :flights="filtered" /><AppEmpty v-if="!filtered.length" />
                 <AppFlightDashboard :flights="filtered" />
