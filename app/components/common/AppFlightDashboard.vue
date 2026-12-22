@@ -19,15 +19,18 @@
                 <h3>{{ group.title }}</h3>
                 <ol>
                     <li v-for="item in group.items.slice(0, 5)" :key="item.name">
-                        <span>{{ group.airlines ? airlineName(item.name) : item.name }}</span
-                        ><strong>{{ item.count }}</strong>
+                        <span>{{ group.airlines ? airlineName(item.name) : item.name }}</span><strong>{{
+                            item.count
+                        }}</strong>
                     </li>
                 </ol>
             </section>
         </div>
         <div class="view-switch">
-            <button :aria-pressed="tab === 'aircraft'" @click="tab = 'aircraft'">{{ t('collection') }}</button
-            ><button :aria-pressed="tab === 'airlines'" @click="tab = 'airlines'">
+            <button :aria-pressed="tab === 'aircraft'" @click="tab = 'aircraft'">{{ t('collection') }}</button><button
+                :aria-pressed="tab === 'airlines'"
+                @click="tab = 'airlines'"
+            >
                 {{ english ? 'Airline collection' : '항공사 컬렉션' }}
             </button>
         </div>

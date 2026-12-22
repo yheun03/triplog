@@ -4,7 +4,7 @@
             >{{ field.label
             }}<select v-model="filters[field.key]">
                 <option value="">{{ t('all') }}</option>
-                <option v-for="value in options(field.key)" :key="value">{{ value }}</option>
+                <option v-for="option in options(field.key)" :key="option">{{ option }}</option>
             </select></label
         >
         <label
@@ -38,7 +38,7 @@
         @touchstart="touch = $event.changedTouches[0]?.clientX || 0"
         @touchend="swipe"
     >
-        <div v-if="active" @click.stop>
+        <div v-if="active && opened" @click.stop>
             <button class="lightbox__close" @click="close">{{ t('close') }} ×</button>
             <div class="lightbox__image">
                 <img
@@ -103,14 +103,18 @@ const dialog = ref<HTMLDialogElement>(),
     index = ref(0),
     zoom = ref(1),
     touch = ref(0)
+const opened = ref(false)
 const active = computed(() => filtered.value[index.value])
-function open(i: number) {
+async function open(i: number) {
+    opened.value = true
+    await nextTick()
     index.value = i
     zoom.value = 1
     dialog.value?.showModal()
     document.body.style.overflow = 'hidden'
 }
 function closed() {
+    opened.value = false
     document.body.style.overflow = ''
 }
 function close() {

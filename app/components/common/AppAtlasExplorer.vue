@@ -27,12 +27,7 @@
         ><span>{{ filteredFlights.length }} {{ t('flightsCount') }}</span>
     </div>
     <aside v-if="selectedCountry || selectedPlace" class="atlas-panel">
-        <button
-            @click="
-                selectedCountry = ''
-                selectedPlace = ''
-            "
-        >
+        <button @click="closePanel">
             {{ t('close') }}
         </button>
         <h2>{{ place?.name || countryName(selectedCountry) }}</h2>
@@ -58,6 +53,7 @@
     </div>
 </template>
 <script setup lang="ts">
+import type { Photo } from '~/types/archive'
 const { flights, trips, photos } = useArchive(),
     { t, english, link } = useLanguage(),
     route = useRoute(),
@@ -135,7 +131,15 @@ const matchedTrips = computed(() =>
     )
 )
 const visited = computed(() => [...new Set(matchedTrips.value.flatMap((t) => t.countries))])
-const matchedPhotos = computed(() => photos.filter((p) => matchedTrips.value.some((t) => t.id === p.tripId)))
+const allPhotos = ref<Photo[]>(photos)
+watch(
+    mode,
+    async (value) => {
+        if (value === 'photos') allPhotos.value = (await import('../../../data/photos.json')).default as Photo[]
+    },
+    { immediate: true }
+)
+const matchedPhotos = computed(() => allPhotos.value.filter((p) => matchedTrips.value.some((t) => t.id === p.tripId)))
 const points = computed(() => {
     const values = matchedTrips.value.flatMap((t) => t.places || [])
     return mode.value === 'photos'
@@ -157,6 +161,10 @@ function countryName(code: string) {
 }
 function openFlight(id: string) {
     router.push(link(`/flights/${id}/`))
+}
+function closePanel() {
+    selectedCountry.value = ''
+    selectedPlace.value = ''
 }
 function reset() {
     Object.keys(filters).forEach((k) => (filters[k] = ''))

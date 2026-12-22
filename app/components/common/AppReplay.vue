@@ -4,8 +4,10 @@
         <AppEmpty v-if="!records.length" /><template v-else
             ><div class="replay__controls">
                 <button @click="playing = !playing">
-                    {{ playing ? (english ? 'Pause' : '일시정지') : english ? 'Play' : '재생' }}</button
-                ><button @click="restart">{{ t('reset') }}</button
+                    {{ playing ? (english ? 'Pause' : '일시정지') : english ? 'Play' : '재생' }}</button><button
+                    @click="restart"
+                >
+                    {{ t('reset') }}</button
                 ><button
                     :disabled="index === 0"
                     :aria-label="english ? 'Previous journey' : '이전 여행'"

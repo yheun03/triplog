@@ -72,16 +72,15 @@
                     >
                         <time v-if="day.date">{{ day.date }}</time><!-- eslint-disable-next-line vue/no-v-html -->
                         <div class="prose" v-html="day.html" />
-                        <AppContentBlocks v-if="day.blocks?.length" :blocks="day.blocks" :places="trip.places || []" />
+                        <AppContentBlocks
+                            v-if="day.blocks?.length"
+                            :blocks="day.blocks"
+                            :photo-records="tripPhotos"
+                            :places="trip.places || []"
+                        />
                         <ol v-if="trip.places?.some((p) => p.day === day.id)" class="journal__places">
                             <li v-for="p in trip.places.filter((p) => p.day === day.id)" :key="p.id">
-                                <button
-                                    @click="
-                                        selectedPlace = p.id
-                                        follow = true
-                                        mobileMap = true
-                                    "
-                                >
+                                <button @click="selectPlace(p.id)">
                                     {{ p.name }}
                                 </button>
                             </li>
@@ -116,7 +115,7 @@ import { days, offsetAt, flightKm } from '~/utils/statistics'
 const props = defineProps<{ trip: Trip }>(),
     { flights, photos, trips, airports } = useArchive(),
     { t, link, english } = useLanguage()
-const tripPhotos = computed(() => photos.filter((p) => p.tripId === props.trip.id)),
+const tripPhotos = computed(() => props.trip.photos || photos.filter((p) => p.tripId === props.trip.id)),
     cover = computed(
         () =>
             tripPhotos.value.find((p) => p.id === props.trip.cover || p.src === props.trip.cover) ||
@@ -179,6 +178,11 @@ const related = trips
     )
     .slice(0, 3)
 let observer: IntersectionObserver | undefined
+function selectPlace(id: string) {
+    selectedPlace.value = id
+    follow.value = true
+    mobileMap.value = true
+}
 function jumpToPlace(id: string) {
     const p = props.trip.places?.find((p) => p.id === id)
     if (p)

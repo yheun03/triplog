@@ -47,7 +47,15 @@ const props = withDefaults(
         connectPlaces?: boolean
         follow?: boolean
     }>(),
-    { places: () => [], visitedCountries: () => [], showRoutes: true, showPoints: true, follow: true }
+    {
+        places: () => [],
+        visitedCountries: () => [],
+        showRoutes: true,
+        showPoints: true,
+        follow: true,
+        focus: undefined,
+        movingPoint: undefined
+    }
 )
 const emit = defineEmits<{ select: [id: string]; place: [id: string]; country: [code: string]; manual: [] }>()
 const { airports } = useArchive(),
@@ -159,7 +167,7 @@ async function fullscreen() {
         if (document.fullscreenElement) await document.exitFullscreen()
         else await shell.value?.requestFullscreen()
     } catch {
-        /* 非対応環境では通常の地図を維持 */
+        /* 전체 화면 미지원 환경에서는 일반 지도를 유지 */
     }
 }
 function focusPlace() {
