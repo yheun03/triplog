@@ -1,0 +1,11 @@
+# 배포
+
+저장소: yheun03/triplog, 소스 main, 산출물 gh-pages입니다. Nuxt baseURL은 /triplog/이며 정적 출력은 .output/public입니다. 기본 배포는 수동 npm run deploy 한 가지입니다. CI는 main push에 검사, 테스트와 정적 생성만 수행합니다.
+
+```sh
+npm run deploy
+```
+
+GitHub Pages 설정은 gh-pages 브랜치의 / 루트를 사용합니다. 첫 배포 뒤 해당 신규 저장소만 설정합니다. 다른 저장소와 기존 사이트 설정을 바꾸지 않습니다. 배포 전 git diff와 git ls-files로 원본 사진, 비공개 데이터와 인증값을 검사하세요.
+
+배포 후 실제 URL의 홈, 영어 페이지, 항공편 상세 직접 접근과 새로고침, GeoJSON, 아이콘, sitemap.xml, robots.txt, 알 수 없는 URL의 404를 검사합니다. 정적 호스팅 특성상 알 수 없는 URL은 404.html에서 처리합니다.
