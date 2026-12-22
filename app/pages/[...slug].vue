@@ -23,7 +23,9 @@
                     <NuxtLink :to="link('/atlas/')" :aria-label="t('viewAtlas')"
                         ><img
                             class="hero__preview"
-                            :src="'/triplog/maps/preview.svg'"
+                            :src="'/triplog/maps/preview-1440.webp'"
+                            :srcset="'/triplog/maps/preview-768.webp 768w, /triplog/maps/preview-1440.webp 1440w'"
+                            sizes="90vw"
                             :alt="
                                 english
                                     ? 'World map with recorded airports'
