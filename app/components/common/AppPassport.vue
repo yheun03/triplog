@@ -88,7 +88,7 @@
                 →
             </button>
         </div>
-        <dialog ref="dialog" class="stamp-dialog">
+        <dialog ref="dialog" class="stamp-dialog" :aria-label="selected?.city">
             <div ref="stampImage">
                 <h3>{{ selected?.city }}</h3>
                 <p>{{ selected?.country }} / TRIPLOG SOUVENIR</p>

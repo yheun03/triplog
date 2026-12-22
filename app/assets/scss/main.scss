@@ -1188,3 +1188,14 @@ h2 {
         bottom: 24px;
     }
 }
+:root[data-theme='dark'] {
+    --color-action: #91b3ff;
+}
+.header nav .router-link-exact-active,
+.journal__days [aria-current] {
+    color: var(--color-action);
+}
+button:hover,
+a:hover {
+    color: var(--color-action);
+}
