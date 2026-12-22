@@ -4,6 +4,8 @@
 
 [서비스](https://yheun03.github.io/triplog/) | [GitHub](https://github.com/yheun03/triplog)
 
+![Triplog 홈 화면](docs/images/home.webp)
+
 ## 적용 기준
 
 Nuxt 4, Vue 3, TypeScript, SCSS, MapLibre로 정적 HTML을 생성합니다. 이 저장소 루트가 앱 루트이며 client 폴더를 중복 생성하지 않습니다. 서버, 데이터베이스, 로그인과 콘텐츠 저장 API는 없습니다. 공통 지침은 CLAUDE.md 한 곳에서 관리합니다. 정적 콘텐츠에는 API 계층을 만들지 않습니다.
