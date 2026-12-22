@@ -366,7 +366,7 @@ onMounted(async () => {
 watch(() => [props.flights, props.places, props.visitedCountries, props.showRoutes, props.showPoints], update, {
     deep: true
 })
-watch(() => props.focus, focusPlace, { deep: true })
+watch(() => [props.focus, props.follow], focusPlace, { deep: true })
 watch(() => props.movingPoint, moving, { deep: true })
 onBeforeUnmount(() => {
     disposed = true
