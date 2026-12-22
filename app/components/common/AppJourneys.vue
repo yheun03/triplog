@@ -44,7 +44,10 @@
                 @focus="preview(journey)"
                 ><AppPhoto v-if="cover(journey)" :image="cover(journey)!" />
                 <div>
-                    <span>{{ String(i + 1).padStart(2, '0') }} / {{ journey.countries.join(', ') }}</span>
+                    <span
+                        >{{ String(i + 1).padStart(2, '0') }} /
+                        {{ journey.countries.map(countryName).join(', ') }}</span
+                    >
                     <h3>{{ journey.title }}</h3>
                     <p>{{ journey.cities.join(', ') }}</p>
                     <time>{{ journey.startDate }} — {{ journey.endDate }}</time>
@@ -68,7 +71,7 @@ import { useUiStore } from '~/store/ui'
 import type { Trip } from '~/types/archive'
 import { days } from '~/utils/statistics'
 const { trips, photos } = useArchive(),
-    { t, english, link } = useLanguage(),
+    { t, english, link, countryName } = useLanguage(),
     route = useRoute(),
     router = useRouter()
 const ready = ref(false),

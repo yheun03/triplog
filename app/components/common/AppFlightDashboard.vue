@@ -66,25 +66,13 @@
 </template>
 <script setup lang="ts">
 import type { Flight } from '~/types/archive'
-import airlineData from '../../../data/airlines.json'
 import { statistics, ranking, duration, flightKm } from '~/utils/statistics'
 const props = defineProps<{ flights: Flight[] }>(),
     { airports, trips } = useArchive(),
-    { t, english, link } = useLanguage()
+    { t, english, link, airlineName } = useLanguage()
 const records = computed(() => props.flights.filter((f) => f.status === 'completed')),
     stats = computed(() => statistics(records.value, [], airports)),
     tab = ref('aircraft')
-const names: Record<string, { name: string }> = airlineData
-const korean: Record<string, string> = {
-    KE: '대한항공',
-    OZ: '아시아나항공',
-    '7C': '제주항공',
-    AS: '알래스카항공',
-    AY: '핀에어',
-    KL: 'KLM 네덜란드항공',
-    MU: '중국동방항공'
-}
-const airlineName = (code: string) => (!english.value && korean[code] ? korean[code] : names[code]?.name || code)
 const km = (list: Flight[]) => list.reduce((sum, f) => sum + (flightKm(f, airports) || 0), 0)
 const time = (list: Flight[]) => list.reduce((sum, f) => sum + (duration(f) || 0), 0)
 const dates = (list: Flight[]) => list.map((f) => f.date).sort()

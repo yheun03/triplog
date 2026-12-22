@@ -6,7 +6,7 @@
             ><time :datetime="flight.date">{{ date(flight.date) }}</time>
         </div>
         <h1 class="flight-detail__route">{{ flight.departure.airport }}<span>→</span>{{ flight.arrival.airport }}</h1>
-        <p>{{ airports[flight.departure.airport]?.fullName }} → {{ airports[flight.arrival.airport]?.fullName }}</p>
+        <p>{{ airportName(flight.departure.airport) }} → {{ airportName(flight.arrival.airport) }}</p>
         <AppAtlas :flights="[flight]" />
         <dl class="details">
             <div v-for="endpoint in ['departure', 'arrival'] as const" :key="endpoint">
@@ -24,7 +24,7 @@
                 <dd>{{ flight.aircraft.type || t('missing') }}</dd>
                 <dd>{{ flight.aircraft.registration || t('missing') }}</dd>
                 <dt>{{ english ? 'Seat / cabin' : '좌석과 등급' }}</dt>
-                <dd>{{ flight.seat || t('missing') }} / {{ flight.cabin || t('missing') }}</dd>
+                <dd>{{ flight.seat || t('missing') }} / {{ flight.cabin ? cabinName(flight.cabin) : t('missing') }}</dd>
                 <dt>{{ t('duration') }}</dt>
                 <dd>{{ duration(flight) === null ? t('missing') : `${duration(flight)} min` }}</dd>
                 <dt>
@@ -58,7 +58,7 @@ import type { Flight } from '~/types/archive'
 import { duration, flightKm } from '~/utils/statistics'
 const props = defineProps<{ flight: Flight }>(),
     { flights, trips, airports } = useArchive(),
-    { t, english, link } = useLanguage()
+    { t, english, link, airportName, cabinName } = useLanguage()
 const linkedTrips = computed(() => trips.filter((t) => t.flights.includes(props.flight.id)))
 const sameAircraft = computed(() =>
     flights.filter(
