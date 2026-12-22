@@ -36,7 +36,7 @@
     </div>
 </template>
 <script setup lang="ts">
-import { statistics, ranking, duration, days, flightKm } from '~/utils/statistics'
+import { statistics, ranking, duration, days, flightKm, daysInYear } from '~/utils/statistics'
 const { flights, trips, airports, photos } = useArchive()
 const { t, english } = useLanguage()
 const props = defineProps<{ selectedYear?: string }>()
@@ -46,13 +46,14 @@ const years = [...new Set([...flights.map((f) => f.date.slice(0, 4)), ...trips.m
 const year = ref(props.selectedYear || years[0] || String(new Date().getFullYear()))
 const step = ref(0),
     message = ref('')
-const result = computed(() =>
-    statistics(
+const result = computed(() => ({
+    ...statistics(
         flights.filter((f) => f.date.startsWith(year.value)),
         trips.filter((t) => t.startDate.startsWith(year.value)),
         airports
-    )
-)
+    ),
+    days: trips.reduce((sum, trip) => sum + daysInYear(trip.startDate, trip.endDate, year.value), 0)
+}))
 const annualFlights = computed(() => flights.filter((f) => f.date.startsWith(year.value)))
 const annualTrips = computed(() =>
     trips.filter((t) => t.startDate.startsWith(year.value)).sort((a, b) => a.startDate.localeCompare(b.startDate))

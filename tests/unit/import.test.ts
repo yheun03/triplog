@@ -29,3 +29,12 @@ describe('현지 시각과 데이터 가져오기', () => {
                 expect(Math.abs(segment[i]![0] - segment[i - 1]![0])).toBeLessThanOrEqual(180)
     })
 })
+
+describe('달력 경계', () => {
+    it('연말을 넘는 여행은 해당 연도의 일수만 센다', async () => {
+        const { daysInYear, days } = await import('../../app/utils/statistics')
+        expect(daysInYear('2026-12-30', '2027-01-02', '2026')).toBe(2)
+        expect(daysInYear('2026-12-30', '2027-01-02', '2027')).toBe(2)
+        expect(() => days('2026-02-30', '2026-03-03')).toThrow()
+    })
+})

@@ -17,7 +17,7 @@ async function walk(dir) {
     return (
         await Promise.all(
             (await readdir(dir, { withFileTypes: true })).map((e) =>
-                e.isDirectory() ? walk(join(dir, e.name)) : [join(dir, e.name)]
+                e.isDirectory() ? walk(join(dir, e.name)) : e.isFile() ? [join(dir, e.name)] : []
             )
         )
     ).flat()
@@ -71,8 +71,10 @@ for (const { file, exif } of entries) {
         localDate && localDate >= trip.startDate && localDate <= trip.endDate
             ? `day-${String(Math.round((Date.parse(localDate) - Date.parse(trip.startDate)) / 86400000) + 1).padStart(2, '0')}`
             : 'unclassified'
-    const sizes = [320, 768, 1440, 1920].filter((w) => w < (meta.width || 0))
-    sizes.push(meta.width > 1920 ? 1920 : meta.width)
+    const originalWidth = [5, 6, 7, 8].includes(meta.orientation) ? meta.height : meta.width
+    const max = args.includes('--hero') ? 2560 : 1920
+    const sizes = [320, 768, 1440, max].filter((w) => w < (originalWidth || 0))
+    sizes.push(Math.min(originalWidth, max))
     before += bytes.length
     const variants = []
     if (!dry)
@@ -102,13 +104,30 @@ for (const { file, exif } of entries) {
         alt: existing?.alt || '',
         variants,
         classification: day,
+        captureDate: localDate,
         capturedAt
     }
     if (existing) Object.assign(existing, record)
     else photos.push(record)
     console.log(`${dry ? '미리보기' : approved ? '공개 승인됨' : '비공개 처리'}: ${hash} ${extname(file)}`)
 }
-if (!dry) await writeFile(metadata, JSON.stringify(photos, null, 4))
+if (!dry) {
+    await writeFile(metadata, JSON.stringify(photos, null, 4))
+    await mkdir(join(root, '.worklog'), { recursive: true })
+    await writeFile(
+        join(root, '.worklog/image-import.json'),
+        JSON.stringify(
+            {
+                originalBytes: before,
+                outputBytes: after,
+                savedBytes: before - after,
+                unclassified: photos.filter((p) => p.classification === 'unclassified').map((p) => p.id)
+            },
+            null,
+            4
+        )
+    )
+}
 console.log(
     `원본 ${before} bytes, 출력 ${after} bytes. EXIF는 출력 파일에 포함하지 않습니다. 날짜 시간대가 불명확하면 미분류합니다.`
 )

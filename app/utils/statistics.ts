@@ -2,7 +2,14 @@ import type { Flight, Trip, Airport } from '~/types/archive'
 export function days(start: string, end: string) {
     const a = Date.parse(`${start}T00:00:00Z`),
         b = Date.parse(`${end}T00:00:00Z`)
-    if (!Number.isFinite(a) || !Number.isFinite(b) || b < a) throw new Error('잘못된 여행 기간')
+    if (
+        !Number.isFinite(a) ||
+        !Number.isFinite(b) ||
+        b < a ||
+        new Date(a).toISOString().slice(0, 10) !== start ||
+        new Date(b).toISOString().slice(0, 10) !== end
+    )
+        throw new Error('잘못된 여행 기간')
     return Math.round((b - a) / 86400000) + 1
 }
 export function distance(a: Pick<Airport, 'lat' | 'lng'>, b: Pick<Airport, 'lat' | 'lng'>) {
@@ -59,4 +66,11 @@ export function offsetAt(zone: string, date: string) {
             .formatToParts(new Date(`${date}T12:00:00Z`))
             .find((part) => part.type === 'timeZoneName')?.value || ''
     )
+}
+
+export function daysInYear(start: string, end: string, year: string) {
+    const first = `${year}-01-01`,
+        last = `${year}-12-31`
+    if (end < first || start > last) return 0
+    return days(start > first ? start : first, end < last ? end : last)
 }

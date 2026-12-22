@@ -49,7 +49,11 @@
             </div>
             <p>{{ active.alt }}</p>
             <p class="caption">
-                {{ [active.city, active.capturedAt?.slice(0, 10), active.camera].filter(Boolean).join(' / ') }}
+                {{
+                    [active.city, active.captureDate || active.capturedAt?.slice(0, 10), active.camera]
+                        .filter(Boolean)
+                        .join(' / ')
+                }}
             </p>
             <div class="lightbox__tools">
                 <button :aria-label="english ? 'Previous photo' : '이전 사진'" @click="move(-1)">←</button
@@ -75,7 +79,7 @@ const fields = computed(() =>
     ].filter((f) => options(f.key).length)
 )
 const value = (p: Photo, key: string) =>
-    key === 'year' ? p.capturedAt?.slice(0, 4) || '' : String(p[key as keyof Photo] || '')
+    key === 'year' ? (p.captureDate || p.capturedAt)?.slice(0, 4) || '' : String(p[key as keyof Photo] || '')
 const options = (key: string) => [...new Set(props.photos.map((p) => value(p, key)).filter(Boolean))].sort()
 const filters = reactive<Record<string, string>>({ year: '', country: '', city: '', tripId: '', category: '' })
 const order = ref('new'),

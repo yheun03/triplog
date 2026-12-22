@@ -68,6 +68,7 @@ export interface Photo {
     city?: string
     category?: string
     featured?: boolean
+    captureDate?: string | null
     capturedAt?: string | null
     camera?: string
 }
