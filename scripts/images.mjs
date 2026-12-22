@@ -1,6 +1,7 @@
 import { readdir, readFile, writeFile, mkdir, stat } from 'node:fs/promises'
 import { resolve, join, extname } from 'node:path'
 import { createHash } from 'node:crypto'
+import { localToInstant } from './time.mjs'
 import sharp from 'sharp'
 import exifr from 'exifr'
 const args = process.argv.slice(2),
@@ -25,14 +26,51 @@ const index = (await walk(join(root, 'content/trips'))).find((p) => p.endsWith(`
 if (!index) throw new Error('여행을 찾을 수 없습니다')
 const metadata = join(resolve(index, '..'), 'photos.json'),
     photos = JSON.parse(await readFile(metadata, 'utf8'))
+const trip = JSON.parse(await readFile(index, 'utf8'))
+const zone = args.includes('--timezone') ? flag('--timezone') : trip.timeZone
+if (zone) new Intl.DateTimeFormat('en', { timeZone: zone })
+const files = await walk(source)
+const entries = await Promise.all(
+    files
+        .filter((p) => /\.(jpe?g|png|webp|heic)$/i.test(p))
+        .map(async (file) => ({
+            file,
+            exif: await exifr
+                .parse(await readFile(file), { pick: ['DateTimeOriginal', 'OffsetTimeOriginal'], reviveValues: false })
+                .catch(() => null)
+        }))
+)
+entries.sort((a, b) => String(a.exif?.DateTimeOriginal || '').localeCompare(String(b.exif?.DateTimeOriginal || '')))
 let before = 0,
     after = 0
-for (const file of (await walk(source)).filter((p) => /\.(jpe?g|png|webp|heic)$/i.test(p))) {
+for (const { file, exif } of entries) {
     const bytes = await readFile(file),
         hash = createHash('sha256').update(bytes).digest('hex').slice(0, 20)
-    if (photos.some((p) => p.id === hash)) continue
+    const existing = photos.find((p) => p.id === hash)
+    if (existing && (!approved || existing.approved)) continue
     const meta = await sharp(bytes).metadata()
-    const exif = await exifr.parse(bytes, ['DateTimeOriginal', 'OffsetTimeOriginal']).catch(() => null)
+    const rawDate = String(exif?.DateTimeOriginal || '')
+        .replace(/^(\d{4}):(\d{2}):(\d{2})/, '$1-$2-$3')
+        .replace(' ', 'T')
+    const capturedAt =
+        rawDate && (exif?.OffsetTimeOriginal || zone)
+            ? localToInstant(rawDate + String(exif?.OffsetTimeOriginal || ''), zone)
+            : null
+    const localDate =
+        capturedAt && zone
+            ? new Intl.DateTimeFormat('en-CA', {
+                  timeZone: zone,
+                  year: 'numeric',
+                  month: '2-digit',
+                  day: '2-digit'
+              }).format(new Date(capturedAt))
+            : capturedAt
+              ? rawDate.slice(0, 10)
+              : null
+    const day =
+        localDate && localDate >= trip.startDate && localDate <= trip.endDate
+            ? `day-${String(Math.round((Date.parse(localDate) - Date.parse(trip.startDate)) / 86400000) + 1).padStart(2, '0')}`
+            : 'unclassified'
     const sizes = [320, 768, 1440, 1920].filter((w) => w < (meta.width || 0))
     sizes.push(meta.width > 1920 ? 1920 : meta.width)
     before += bytes.length
@@ -54,18 +92,20 @@ for (const file of (await walk(source)).filter((p) => /\.(jpe?g|png|webp|heic)$/
             })
         }
     const image = variants.at(-1)
-    photos.push({
+    const record = {
         id: hash,
         tripId: id,
         approved,
         src: image?.src || '',
         width: image?.width || meta.width,
         height: image?.height || meta.height,
-        alt: '',
+        alt: existing?.alt || '',
         variants,
-        classification: 'unclassified',
-        capturedAt: exif?.OffsetTimeOriginal ? exif.DateTimeOriginal?.toISOString() : null
-    })
+        classification: day,
+        capturedAt
+    }
+    if (existing) Object.assign(existing, record)
+    else photos.push(record)
     console.log(`${dry ? '미리보기' : approved ? '공개 승인됨' : '비공개 처리'}: ${hash} ${extname(file)}`)
 }
 if (!dry) await writeFile(metadata, JSON.stringify(photos, null, 4))
