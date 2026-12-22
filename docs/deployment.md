@@ -11,3 +11,7 @@ GitHub Pages 설정은 gh-pages 브랜치의 / 루트를 사용합니다. 첫 �
 배포 후 실제 URL의 홈, 영어 페이지, 항공편 상세 직접 접근과 새로고침, GeoJSON, 아이콘, sitemap.xml, robots.txt, 알 수 없는 URL의 404를 검사합니다. 정적 호스팅 특성상 알 수 없는 URL은 404.html에서 처리합니다.
 
 공식 GitHub Pages 제한 문서에서 게시 사이트 최대 1GB, 소스 저장소 권장 1GB, 월 대역폭 소프트 한도 100GB를 확인했습니다. 사진 추가 후 .output/public과 저장소 용량을 다시 확인하세요. [공식 제한](https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits)
+
+## 최초 배포 확인
+
+2026-12-22에 main 푸시, npm run deploy, 실제 Pages 공개와 운영 URL 검증을 완료했습니다. Pages의 실제 source는 gh-pages / 입니다. 검증 workflow와 GitHub Pages 배포 workflow 모두 success를 확인했습니다. 자세한 항목은 verification.md를 참고하세요.
