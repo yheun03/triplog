@@ -166,6 +166,15 @@ function closePanel() {
     selectedCountry.value = ''
     selectedPlace.value = ''
 }
+watch(
+    () => route.query,
+    (query) => {
+        const requested = String(query.mode || 'flights')
+        if (modes.value.some((m) => m.key === requested)) mode.value = requested
+        for (const key of Object.keys(filters)) filters[key] = String(query[key] || '')
+    },
+    { immediate: true }
+)
 function reset() {
     Object.keys(filters).forEach((k) => (filters[k] = ''))
     selectedCountry.value = ''

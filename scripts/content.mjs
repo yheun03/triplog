@@ -5,6 +5,13 @@ import { createInterface } from 'node:readline/promises'
 const root = process.env.TRIPLOG_CONTENT_ROOT
     ? resolve(process.env.TRIPLOG_CONTENT_ROOT)
     : resolve(import.meta.dirname, '..')
+function createMarkdown() {
+    const md = new MarkdownIt({ html: false, linkify: false })
+    md.core.ruler.push('section-headings', (state) => {
+        for (const token of state.tokens) if (token.tag === 'h1') token.tag = 'h2'
+    })
+    return md
+}
 const json = async (p) => JSON.parse(await readFile(p, 'utf8'))
 async function discover(dir) {
     const entries = await readdir(dir, { withFileTypes: true }).catch((error) => {
@@ -126,7 +133,7 @@ if (command === 'add') {
                 Math.abs(place.lng) > 180
             )
                 throw new Error(`${path}: places 좌표 오류`)
-        const md = new MarkdownIt({ html: false, linkify: false })
+        const md = createMarkdown()
         t.days = await Promise.all(
             (await readdir(resolve(path, '..')))
                 .filter((n) => /^day-.*\.md$/.test(n))
@@ -171,9 +178,7 @@ if (command === 'add') {
         )
             throw new Error(`${path}: 스토리 필수 값 오류`)
         if (story.externalUrl && !/^https:\/\//.test(story.externalUrl)) throw new Error(`${path}: externalUrl 오류`)
-        const html = new MarkdownIt({ html: false }).render(
-            await readFile(join(resolve(path, '..'), 'body.md'), 'utf8')
-        )
+        const html = createMarkdown().render(await readFile(join(resolve(path, '..'), 'body.md'), 'utf8'))
         stories.push({
             id: story.id,
             title: story.title,

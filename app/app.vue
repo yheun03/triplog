@@ -29,7 +29,7 @@
             >
         </div>
     </header>
-    <main id="main" tabindex="-1"><NuxtPage :page-key="route.path" /></main>
+    <main id="main" tabindex="-1"><NuxtPage :page-key="(pageRoute) => pageRoute.path" /></main>
     <footer class="footer">
         <AppLogo />
         <p>Places I've been, moments I've kept.</p>

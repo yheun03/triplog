@@ -138,7 +138,7 @@
             <section v-else class="section section--compact">
                 <AppAtlasExplorer v-if="section === 'atlas'" />
                 <AppJourneys v-else-if="section === 'journeys'" />
-                <AppGallery v-else-if="section === 'gallery'" :photos="galleryPhotos" />
+                <AppGallery v-else-if="section === 'gallery'" :photos="galleryPhotos || []" />
                 <AppStories v-else-if="section === 'stories'" />
             </section>
         </template>
@@ -168,9 +168,17 @@ const flight = computed(() =>
 )
 const trip = computed(() => (section.value === 'journeys' ? trips.find((t) => t.id === parts.value[1]) : undefined))
 const detailLoaders = import.meta.glob<{ default: Trip }>('../../data/details/*.json')
-const detail = trip.value ? (await detailLoaders[`../../data/details/${trip.value.id}.json`]?.())?.default : undefined
-const galleryPhotos: Photo[] =
-    section.value === 'gallery' ? ((await import('../../data/photos.json')).default as Photo[]) : []
+const { data: detail } = await useAsyncData(
+    () => `trip-detail-${trip.value?.id || 'none'}`,
+    async () =>
+        trip.value ? (await detailLoaders[`../../data/details/${trip.value.id}.json`]?.())?.default || null : null,
+    { watch: [trip] }
+)
+const { data: galleryPhotos } = await useAsyncData(
+    'gallery-photo-list',
+    async () => (section.value === 'gallery' ? ((await import('../../data/photos.json')).default as Photo[]) : []),
+    { watch: [section] }
+)
 const story = computed(() => (section.value === 'stories' ? stories.find((s) => s.id === parts.value[1]) : undefined))
 if (
     !sections.includes(section.value as (typeof sections)[number]) ||
