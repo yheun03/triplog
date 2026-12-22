@@ -35,7 +35,7 @@
             </button>
         </div>
         <div class="aircraft-grid">
-            <article v-for="item in collection" :key="item.name">
+            <article v-for="item in collection.slice(0, collectionLimit)" :key="item.name">
                 <span>{{ tab === 'aircraft' ? item.records[0]?.aircraft.type : item.name }}</span>
                 <h3>{{ tab === 'airlines' ? airlineName(item.name) : item.name }}</h3>
                 <p>{{ dates(item.records)[0] }} → {{ dates(item.records).at(-1) }}</p>
@@ -62,6 +62,9 @@
                 </details>
             </article>
         </div>
+        <button v-if="collectionLimit < collection.length" @click="collectionLimit += 12">
+            {{ english ? 'Load more' : '더 보기' }} ({{ collectionLimit }} / {{ collection.length }})
+        </button>
     </section>
 </template>
 <script setup lang="ts">
@@ -128,6 +131,8 @@ const rankings = computed(() => [
         items: ranking(records.value, (f) => (f.seatPositionSource ? f.seatPosition || t('missing') : t('missing')))
     }
 ])
+const collectionLimit = ref(12)
+watch([records, tab], () => (collectionLimit.value = 12))
 const collection = computed(() =>
     ranking(records.value, (f) => (tab.value === 'aircraft' ? f.aircraft.registration : f.airline))
 )
