@@ -11,12 +11,23 @@
             ><button :disabled="step === slides.length - 1" aria-label="Next" @click="step++">→</button
             ><button @click="step = 0">{{ t('reset') }}</button>
         </div>
+        <progress
+            :value="step + 1"
+            :max="slides.length"
+            :aria-label="english ? 'Story progress' : '결산 진행률'"
+        /><button @click="autoplay = !autoplay">
+            {{ autoplay ? (english ? 'Pause' : '일시정지') : english ? 'Auto play' : '자동 재생' }}
+        </button>
         <section class="wrapped__slide">
             <span>{{ year }} / YOUR YEAR IN TRAVEL</span>
             <h2>{{ slides[step]?.label }}</h2>
             <strong>{{ slides[step]?.value }}</strong>
             <p>{{ slides[step]?.note }}</p>
         </section>
+        <AppPhoto v-if="featuredPhoto" :image="featuredPhoto" /><AppAtlas
+            v-if="annualFlights.length"
+            :flights="annualFlights"
+        />
         <div class="wrapped__toolbar">
             <button @click="save(1080)">PNG 1080 × 1080 ↓</button><button @click="save(1920)">PNG 1080 × 1920 ↓</button
             ><button @click="share">{{ t('share') }}</button>
@@ -25,8 +36,8 @@
     </div>
 </template>
 <script setup lang="ts">
-import { statistics } from '~/utils/statistics'
-const { flights, trips, airports } = useArchive()
+import { statistics, ranking, duration, flightKm, days } from '~/utils/statistics'
+const { flights, trips, airports, photos } = useArchive()
 const { t, english } = useLanguage()
 const props = defineProps<{ selectedYear?: string }>()
 const years = [...new Set([...flights.map((f) => f.date.slice(0, 4)), ...trips.map((t) => t.startDate.slice(0, 4))])]
@@ -42,7 +53,57 @@ const result = computed(() =>
         airports
     )
 )
+const annualFlights = computed(() => flights.filter((f) => f.date.startsWith(year.value)))
+const annualTrips = computed(() =>
+    trips.filter((t) => t.startDate.startsWith(year.value)).sort((a, b) => a.startDate.localeCompare(b.startDate))
+)
+const annualPhotos = computed(() => photos.filter((p) => annualTrips.value.some((t) => t.id === p.tripId)))
+const featuredPhoto = computed(() => annualPhotos.value.find((p) => p.featured))
+const autoplay = ref(false)
+let timer: ReturnType<typeof setInterval> | undefined
+onMounted(() => {
+    timer = setInterval(() => {
+        if (autoplay.value && !document.hidden) {
+            if (step.value < slides.value.length - 1) step.value++
+            else autoplay.value = false
+        }
+    }, 8000)
+})
+onBeforeUnmount(() => clearInterval(timer))
 const slides = computed(() => [
+    ...(annualTrips.value[0]
+        ? [
+              {
+                  label: english.value ? 'First journey' : '올해의 첫 여행',
+                  value: annualTrips.value[0].title,
+                  note: annualTrips.value[0].startDate
+              }
+          ]
+        : []),
+    ...(annualTrips.value.length
+        ? [
+              {
+                  label: t('citiesCount'),
+                  value: [...new Set(annualTrips.value.flatMap((t) => t.cities))].join(', '),
+                  note: `${result.value.days} ${english.value ? 'travel days' : '여행 일수'}`
+              }
+          ]
+        : []),
+    ...(() => {
+        const before = new Set(trips.filter((t) => t.startDate.slice(0, 4) < year.value).flatMap((t) => t.countries))
+        const fresh = [...new Set(annualTrips.value.flatMap((t) => t.countries))].filter((c) => !before.has(c))
+        return fresh.length
+            ? [
+                  {
+                      label: english.value ? 'First-time countries' : '처음 방문한 국가',
+                      value: fresh
+                          .map((c) => new Intl.DisplayNames([english.value ? 'en' : 'ko'], { type: 'region' }).of(c))
+                          .join(', '),
+                      note: ''
+                  }
+              ]
+            : []
+    })(),
     {
         label: t('flightsCount'),
         value: String(result.value.flights),
@@ -53,6 +114,69 @@ const slides = computed(() => [
         value: `${Math.round(result.value.km).toLocaleString()} km`,
         note: english.value ? 'Great-circle estimate, not actual flown distance' : '실제 궤적이 아닌 대권거리 추정값'
     },
+    ...(() => {
+        const top = ranking(annualFlights.value, (f) => f.airline)[0]
+        return top
+            ? [
+                  {
+                      label: english.value ? 'Most flown airline' : '가장 많이 이용한 항공사',
+                      value: top.name,
+                      note: `${top.count} ${t('flightsCount')}`
+                  }
+              ]
+            : []
+    })(),
+    ...(() => {
+        const top = ranking(annualFlights.value, (f) => f.aircraft.type)[0]
+        return top
+            ? [
+                  {
+                      label: english.value ? 'Most flown aircraft type' : '가장 많이 탑승한 기종',
+                      value: top.name,
+                      note: `${top.count} ${t('flightsCount')}`
+                  }
+              ]
+            : []
+    })(),
+    ...(() => {
+        const list = annualFlights.value.filter((f) => duration(f) !== null).sort((a, b) => duration(a)! - duration(b)!)
+        return list.length
+            ? [
+                  {
+                      label: english.value ? 'Longest flight' : '가장 긴 실제 비행',
+                      value: `${list.at(-1)!.airline}${list.at(-1)!.number}`,
+                      note: `${duration(list.at(-1)!)} min`
+                  },
+                  {
+                      label: english.value ? 'Shortest flight' : '가장 짧은 실제 비행',
+                      value: `${list[0]!.airline}${list[0]!.number}`,
+                      note: `${duration(list[0]!)} min`
+                  }
+              ]
+            : []
+    })(),
+    ...(() => {
+        const list = [...annualTrips.value].sort((a, b) => days(b.startDate, b.endDate) - days(a.startDate, a.endDate))
+        return list[0]
+            ? [
+                  {
+                      label: english.value ? 'Longest journey' : '가장 오래 머문 여행',
+                      value: list[0].title,
+                      note: `${days(list[0].startDate, list[0].endDate)} days`
+                  }
+              ]
+            : []
+    })(),
+    ...annualTrips.value
+        .filter((t) => t.memorable)
+        .map((t) => ({
+            label: english.value ? 'A memorable journey' : '기억에 남는 여행',
+            value: t.title,
+            note: t.description
+        })),
+    ...(annualPhotos.value.length
+        ? [{ label: t('photosCount'), value: String(annualPhotos.value.length), note: '' }]
+        : []),
     { label: t('aircraftCount'), value: String(result.value.aircraft), note: '' },
     ...(result.value.trips
         ? [
@@ -66,6 +190,7 @@ const slides = computed(() => [
 ])
 watch(year, () => {
     step.value = 0
+    autoplay.value = false
 })
 async function save(height: number) {
     await document.fonts.ready
@@ -91,6 +216,17 @@ async function save(height: number) {
         `${t('tripsCount')}: ${result.value.trips}`
     ]
     lines.forEach((text, i) => ctx.fillText(text, 80, 380 + i * 110, 920))
+    if (featuredPhoto.value && height > 1080) {
+        const image = new Image()
+        image.src = `/triplog/${featuredPhoto.value.src}`
+        try {
+            await image.decode()
+            const ratio = Math.min(920 / image.width, 700 / image.height)
+            ctx.drawImage(image, 80 + (920 - image.width * ratio) / 2, 900, image.width * ratio, image.height * ratio)
+        } catch {
+            /* 사진 실패 시 통계 이미지를 유지 */
+        }
+    }
     ctx.font = '24px sans-serif'
     ctx.fillStyle = '#bdc6d1'
     ctx.fillText('YOUNGHWAN EUN / PERSONAL TRAVEL ARCHIVE', 80, height - 70)

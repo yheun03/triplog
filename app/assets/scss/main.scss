@@ -1041,3 +1041,27 @@ h2 {
         grid-template-columns: 1fr;
     }
 }
+.stamp-dialog {
+    background: var(--color-bg);
+    color: var(--color-text);
+    border: 1px solid var(--color-border);
+    max-width: min(90vw, 600px);
+    padding: 32px;
+}
+.stamp-dialog h3 {
+    font-size: 2rem;
+}
+.stamp-dialog p {
+    margin: 16px 0;
+}
+.stamp-dialog::backdrop {
+    background: #0009;
+}
+.wrapped progress {
+    width: 100%;
+    margin: 12px 0;
+}
+.wrapped > .archive-photo {
+    max-width: 700px;
+    margin: 30px auto;
+}
