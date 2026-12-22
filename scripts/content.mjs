@@ -30,7 +30,13 @@ const command = process.argv[2]
 if (command === 'add') {
     const rl = createInterface({ input: process.stdin, output: process.stdout })
     const title = await rl.question('여행 제목: ')
-    const suggested = `${new Date().getFullYear()}-journey`
+    const stem = title
+        .normalize('NFKD')
+        .toLowerCase()
+        .replace(/[^a-z0-9\s-]/g, '')
+        .trim()
+        .replace(/[\s-]+/g, '-')
+    const suggested = `${new Date().getFullYear()}-${stem || 'journey-' + Date.now().toString(36)}`
     const id = (await rl.question(`영문 slug (${suggested}): `)) || suggested
     if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(id)) throw new Error('slug는 영문 소문자, 숫자, 하이픈만 허용')
     const countries = (await rl.question('국가 코드 (쉼표 구분): '))
@@ -54,6 +60,18 @@ if (command === 'add') {
         photoSource = await rl.question('원본 사진 폴더 (선택): ')
     const visibility = (await rl.question('공개 여부 public/private (private): ')) || 'private'
     rl.close()
+    const first = Date.parse(startDate + 'T00:00:00Z'),
+        last = Date.parse(endDate + 'T00:00:00Z')
+    if (
+        !Number.isFinite(first) ||
+        !Number.isFinite(last) ||
+        last < first ||
+        new Date(first).toISOString().slice(0, 10) !== startDate ||
+        new Date(last).toISOString().slice(0, 10) !== endDate
+    )
+        throw new Error('Invalid calendar dates')
+    const length = Math.round((last - first) / 86400000) + 1
+    if (length > 366) throw new Error('Maximum journey length is 366 days')
     const dir = join(root, 'content/trips', startDate.slice(0, 4), id)
     await mkdir(dir, { recursive: true })
     await writeFile(
@@ -79,8 +97,7 @@ if (command === 'add') {
         ),
         { flag: 'wx' }
     )
-    const length =
-        Math.round((Date.parse(endDate + 'T00:00:00Z') - Date.parse(startDate + 'T00:00:00Z')) / 86400000) + 1
+
     if (!Number.isInteger(length) || length < 1 || length > 366)
         throw new Error('여행 기간을 확인하세요. 최대 366일입니다.')
     for (let day = 1; day <= length; day++)

@@ -8,9 +8,12 @@ const args = process.argv.slice(2),
     flag = (key) => args[args.indexOf(key) + 1]
 const id = args.includes('--trip') ? flag('--trip') : null,
     source = args.includes('--source') ? resolve(flag('--source')) : null
-if (!id || !source || !/^[a-z0-9-]+$/.test(id))
+const markdown = args.includes('--markdown') ? resolve(flag('--markdown')) : null
+if (!id || (!source && !markdown) || !/^[a-z0-9-]+$/.test(id))
     throw new Error('사용법: npm run trip:import -- --trip ID --source /path [--dry-run] [--approved]')
-const root = resolve(import.meta.dirname, '..'),
+const root = process.env.TRIPLOG_CONTENT_ROOT
+        ? resolve(process.env.TRIPLOG_CONTENT_ROOT)
+        : resolve(import.meta.dirname, '..'),
     dry = args.includes('--dry-run'),
     approved = args.includes('--approved')
 async function walk(dir) {
@@ -24,6 +27,16 @@ async function walk(dir) {
 }
 const index = (await walk(join(root, 'content/trips'))).find((p) => p.endsWith(`/${id}/index.json`))
 if (!index) throw new Error('여행을 찾을 수 없습니다')
+if (markdown) {
+    const day = args.includes('--day') ? flag('--day') : 'day-01'
+    if (!/^day-[0-9]{2,3}$/.test(day)) throw new Error('Invalid day ID')
+    if (!dry)
+        await writeFile(join(resolve(index, '..'), day + '.md'), await readFile(markdown, 'utf8'), {
+            flag: args.includes('--replace') ? 'w' : 'wx'
+        })
+    console.log('Markdown import ' + (dry ? 'preview' : 'saved'))
+    if (!source) process.exit(0)
+}
 const metadata = join(resolve(index, '..'), 'photos.json'),
     photos = JSON.parse(await readFile(metadata, 'utf8'))
 const trip = JSON.parse(await readFile(index, 'utf8'))
