@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /triplog/
+Sitemap: https://yheun03.github.io/triplog/sitemap.xml
