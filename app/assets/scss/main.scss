@@ -826,3 +826,76 @@ h2 {
         display: none;
     }
 }
+.atlas__static img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+.atlas__static p {
+    padding: 24px;
+}
+.atlas__legend {
+    padding: 10px 16px;
+    display: flex;
+    gap: 24px;
+    font-size: 12px;
+}
+.atlas-summary {
+    display: flex;
+    gap: 24px;
+    margin: 24px 0;
+}
+.atlas-panel {
+    padding: 30px;
+    border: 1px solid var(--color-border);
+    margin: 24px 0;
+}
+.atlas-panel a,
+.atlas-results a {
+    display: block;
+    padding: 16px 0;
+    border-bottom: 1px solid var(--color-border);
+}
+.atlas-panel .archive-photo {
+    max-width: 500px;
+    margin-top: 24px;
+}
+.replay {
+    margin-top: 50px;
+}
+.replay__controls {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    align-items: center;
+}
+.replay progress {
+    width: 100%;
+    margin: 24px 0;
+}
+.replay .archive-photo {
+    max-width: 500px;
+    margin: 24px 0;
+}
+.atlas:fullscreen {
+    overflow: auto;
+}
+.atlas:fullscreen .atlas__canvas {
+    height: 90svh;
+    max-height: none;
+}
+@media (max-width: 639px) {
+    .atlas__controls {
+        flex-wrap: wrap;
+        left: 12px;
+        right: 12px;
+        gap: 4px;
+    }
+    .atlas__controls button {
+        font-size: 11px;
+        padding: 6px 8px;
+    }
+    .atlas__canvas {
+        height: 430px;
+    }
+}

@@ -1,11 +1,15 @@
 <template>
-    <div class="atlas">
+    <div ref="shell" class="atlas">
         <div
+            v-show="!failed"
             ref="container"
             class="atlas__canvas"
             :aria-label="english ? 'Interactive world map' : '인터랙티브 세계지도'"
         />
-        <p v-if="failed" class="atlas__fallback">{{ t('mapFallback') }}</p>
+        <div v-if="failed" class="atlas__static">
+            <img :src="'/triplog/maps/preview.svg'" :alt="t('mapFallback')" width="1200" height="600" />
+            <p>{{ t('mapFallback') }}</p>
+        </div>
         <p class="atlas__credit">
             Natural Earth public domain.
             {{
@@ -13,25 +17,47 @@
             }}
         </p>
         <div class="atlas__controls">
-            <button aria-label="Zoom in" @click="map?.zoomIn()">+</button
-            ><button aria-label="Zoom out" @click="map?.zoomOut()">−</button
-            ><button @click="map?.flyTo({ center: [70, 25], zoom: 1.3, essential: false })">{{ t('reset') }}</button
-            ><button @click="toggleGlobe">{{ globe ? '2D' : 'Globe' }}</button>
+            <button :disabled="failed" :aria-label="english ? 'Zoom in' : '확대'" @click="map?.zoomIn()">+</button
+            ><button :disabled="failed" :aria-label="english ? 'Zoom out' : '축소'" @click="map?.zoomOut()">−</button
+            ><button :disabled="failed" @click="reset">{{ t('reset') }}</button
+            ><button :disabled="failed" @click="fit">{{ english ? 'Fit' : '영역 맞춤' }}</button
+            ><button :disabled="failed" @click="toggleGlobe">{{ globe ? '2D' : 'Globe' }}</button
+            ><button @click="fullscreen">{{ english ? 'Full screen' : '전체 화면' }}</button>
         </div>
+        <p class="atlas__legend">
+            <span>━ {{ english ? 'Flight' : '항공편' }}</span
+            ><span>● {{ english ? 'Public place' : '공개 장소' }}</span>
+        </p>
     </div>
 </template>
 <script setup lang="ts">
-import type { Map as LibreMap, GeoJSONSource } from 'maplibre-gl'
-import type { Flight } from '~/types/archive'
-const props = defineProps<{ flights: Flight[] }>()
-const emit = defineEmits<{ select: [id: string] }>()
-const { airports } = useArchive()
-const { t, english } = useLanguage()
-const container = ref<HTMLElement>()
-const failed = ref(false)
-const globe = ref(false)
-let map: LibreMap | undefined
-let disposed = false
+import type { Map as LibreMap, GeoJSONSource, LngLatLike } from 'maplibre-gl'
+import type { Flight, Place } from '~/types/archive'
+import { greatCircle, splitDateline } from '~/utils/geo'
+const props = withDefaults(
+    defineProps<{
+        flights: Flight[]
+        places?: Place[]
+        visitedCountries?: string[]
+        focus?: { lat: number; lng: number; id?: string }
+        movingPoint?: [number, number]
+        showRoutes?: boolean
+        showPoints?: boolean
+        follow?: boolean
+    }>(),
+    { places: () => [], visitedCountries: () => [], showRoutes: true, showPoints: true, follow: true }
+)
+const emit = defineEmits<{ select: [id: string]; place: [id: string]; country: [code: string]; manual: [] }>()
+const { airports } = useArchive(),
+    { t, english } = useLanguage()
+const shell = ref<HTMLElement>(),
+    container = ref<HTMLElement>(),
+    failed = ref(false),
+    globe = ref(false)
+let map: LibreMap | undefined,
+    disposed = false,
+    observer: ResizeObserver | undefined
+const reduced = () => matchMedia('(prefers-reduced-motion: reduce)').matches
 function routes() {
     return {
         type: 'FeatureCollection' as const,
@@ -39,52 +65,99 @@ function routes() {
             const a = airports[f.departure.airport],
                 b = airports[f.arrival.airport]
             if (!a || !b) return []
-            const rad = Math.PI / 180
-            const vector = (lat: number, lon: number) => [
-                Math.cos(lat * rad) * Math.cos(lon * rad),
-                Math.cos(lat * rad) * Math.sin(lon * rad),
-                Math.sin(lat * rad)
-            ]
-            const u = vector(a.lat, a.lng),
-                v = vector(b.lat, b.lng)
-            const angle = Math.acos(
-                Math.min(
-                    1,
-                    Math.max(
-                        -1,
-                        u.reduce((s, n, i) => s + n * v[i]!, 0)
-                    )
-                )
-            )
-            const segments: number[][][] = [[]]
-            for (let i = 0; i <= 80; i++) {
-                const t = i / 80,
-                    sin = Math.sin(angle)
-                const w = u.map((n, j) =>
-                    Math.abs(sin) < 1e-8 ? n : (Math.sin((1 - t) * angle) * n + Math.sin(t * angle) * v[j]!) / sin
-                )
-                const point = [Math.atan2(w[1]!, w[0]!) / rad, Math.atan2(w[2]!, Math.hypot(w[0]!, w[1]!)) / rad]
-                const current = segments[segments.length - 1]!
-                if (current.length && Math.abs(point[0]! - current[current.length - 1]![0]!) > 180) segments.push([])
-                segments[segments.length - 1]!.push(point)
-            }
             return [
                 {
                     type: 'Feature' as const,
                     properties: { id: f.id },
-                    geometry: { type: 'MultiLineString' as const, coordinates: segments.filter((s) => s.length > 1) }
+                    geometry: {
+                        type: 'MultiLineString' as const,
+                        coordinates: splitDateline(greatCircle([a.lng, a.lat], [b.lng, b.lat]))
+                    }
                 }
             ]
         })
     }
 }
+function points() {
+    return {
+        type: 'FeatureCollection' as const,
+        features: props.places.map((p) => ({
+            type: 'Feature' as const,
+            properties: { id: p.id, name: p.name },
+            geometry: { type: 'Point' as const, coordinates: [p.lng, p.lat] }
+        }))
+    }
+}
+function source(id: string, data: ReturnType<typeof routes> | ReturnType<typeof points>) {
+    const s = map?.getSource(id)
+    if (s?.type === 'geojson') (s as GeoJSONSource).setData(data)
+}
 function update() {
-    const source = map?.getSource('routes')
-    if (source && source.type === 'geojson') (source as GeoJSONSource).setData(routes())
+    if (!map?.isStyleLoaded()) return
+    source('routes', routes())
+    source('places', points())
+    map.setLayoutProperty('routes', 'visibility', props.showRoutes ? 'visible' : 'none')
+    for (const id of ['places', 'clusters'])
+        map.setLayoutProperty(id, 'visibility', props.showPoints ? 'visible' : 'none')
+    map.setPaintProperty('land', 'fill-color', [
+        'case',
+        ['in', ['get', 'ISO_A2'], ['literal', props.visitedCountries]],
+        '#5e5540',
+        '#343d40'
+    ])
+}
+function reset() {
+    map?.flyTo({
+        center: [20, 20],
+        zoom: Math.max(-1, Math.log2((container.value?.clientWidth || 800) / 512)),
+        duration: reduced() ? 0 : 700
+    })
+}
+function fit() {
+    if (!map) return
+    const coords = [
+        ...props.places.map((p) => [p.lng, p.lat]),
+        ...props.flights.flatMap((f) =>
+            [airports[f.departure.airport], airports[f.arrival.airport]].filter(Boolean).map((a) => [a!.lng, a!.lat])
+        )
+    ]
+    if (!coords.length) {
+        reset()
+        return
+    }
+    const longs = coords.map((p) => p[0]!),
+        lats = coords.map((p) => p[1]!)
+    map.fitBounds(
+        [
+            [Math.min(...longs), Math.min(...lats)],
+            [Math.max(...longs), Math.max(...lats)]
+        ],
+        { padding: 50, maxZoom: 9, duration: reduced() ? 0 : 700 }
+    )
 }
 function toggleGlobe() {
     globe.value = !globe.value
     map?.setProjection({ type: globe.value ? 'globe' : 'mercator' })
+}
+async function fullscreen() {
+    try {
+        if (document.fullscreenElement) await document.exitFullscreen()
+        else await shell.value?.requestFullscreen()
+    } catch {
+        /* 非対応環境では通常の地図を維持 */
+    }
+}
+function focus() {
+    if (props.focus && props.follow)
+        map?.easeTo({ center: [props.focus.lng, props.focus.lat], zoom: 8, duration: reduced() ? 0 : 900 })
+}
+function moving() {
+    if (!map?.isStyleLoaded()) return
+    const coordinates = props.movingPoint
+    source('moving', {
+        type: 'FeatureCollection',
+        features: coordinates ? [{ type: 'Feature', properties: {}, geometry: { type: 'Point', coordinates } }] : []
+    })
 }
 onMounted(async () => {
     try {
@@ -93,10 +166,12 @@ onMounted(async () => {
         if (disposed || !container.value) return
         map = new Map({
             container: container.value,
-            center: [70, 25],
-            zoom: 1.3,
+            center: [20, 20],
+            zoom: Math.max(-1, Math.log2(container.value.clientWidth / 512)),
+            minZoom: -2,
             attributionControl: false,
             scrollZoom: false,
+            cooperativeGestures: true,
             style: {
                 version: 8,
                 sources: { land: { type: 'geojson', data: '/triplog/maps/countries.geojson' } },
@@ -107,6 +182,13 @@ onMounted(async () => {
                         type: 'fill',
                         source: 'land',
                         paint: { 'fill-color': '#343d40', 'fill-outline-color': '#687170' }
+                    },
+                    {
+                        id: 'hover-country',
+                        type: 'fill',
+                        source: 'land',
+                        filter: ['==', 'ISO_A2', ''],
+                        paint: { 'fill-color': '#ad8157', 'fill-opacity': 0.6 }
                     }
                 ]
             }
@@ -118,26 +200,105 @@ onMounted(async () => {
                 id: 'routes',
                 type: 'line',
                 source: 'routes',
-                paint: { 'line-color': '#ff784e', 'line-width': 1.5, 'line-opacity': 0.8 }
+                paint: { 'line-color': '#ff784e', 'line-width': 1.8, 'line-opacity': 0.85 }
+            })
+            map.addSource('places', {
+                type: 'geojson',
+                data: points(),
+                cluster: true,
+                clusterMaxZoom: 9,
+                clusterRadius: 42
+            })
+            map.addLayer({
+                id: 'clusters',
+                type: 'circle',
+                source: 'places',
+                filter: ['has', 'point_count'],
+                paint: {
+                    'circle-radius': 14,
+                    'circle-color': '#ff784e',
+                    'circle-stroke-width': 2,
+                    'circle-stroke-color': '#151a1d'
+                }
+            })
+            map.addLayer({
+                id: 'places',
+                type: 'circle',
+                source: 'places',
+                filter: ['!', ['has', 'point_count']],
+                paint: {
+                    'circle-radius': 6,
+                    'circle-color': '#f3f3ef',
+                    'circle-stroke-width': 2,
+                    'circle-stroke-color': '#ff784e'
+                }
+            })
+            map.addSource('moving', { type: 'geojson', data: { type: 'FeatureCollection', features: [] } })
+            map.addLayer({
+                id: 'moving',
+                type: 'circle',
+                source: 'moving',
+                paint: {
+                    'circle-radius': 7,
+                    'circle-color': '#ff4500',
+                    'circle-stroke-color': '#fff',
+                    'circle-stroke-width': 2
+                }
             })
             map.on('click', 'routes', (e) => {
                 const id = e.features?.[0]?.properties?.id
                 if (id) emit('select', String(id))
             })
-            map.on('click', 'land', (e) => {
-                if (e.lngLat) map?.flyTo({ center: e.lngLat, zoom: 3, essential: false })
+            map.on('click', 'places', (e) => {
+                const id = e.features?.[0]?.properties?.id
+                if (id) emit('place', String(id))
             })
+            map.on('click', 'clusters', async (e) => {
+                const feature = e.features?.[0]
+                if (!feature || feature.geometry.type !== 'Point') return
+                const s = map?.getSource('places') as GeoJSONSource
+                const zoom = await s.getClusterExpansionZoom(Number(feature.properties?.cluster_id))
+                map?.easeTo({
+                    center: feature.geometry.coordinates as [number, number],
+                    zoom,
+                    duration: reduced() ? 0 : 500
+                })
+            })
+            map.on('mousemove', 'land', (e) => {
+                map?.setFilter('hover-country', ['==', 'ISO_A2', e.features?.[0]?.properties?.ISO_A2 || ''])
+            })
+            map.on('click', 'land', (e) => {
+                const code = e.features?.[0]?.properties?.ISO_A2
+                if (code && code !== '-99') emit('country', String(code))
+                map?.easeTo({ center: e.lngLat as LngLatLike, zoom: 3, duration: reduced() ? 0 : 700 })
+            })
+            update()
+            if (props.flights.length === 1) fit()
+            focus()
+            moving()
+        })
+        map.on('dragstart', () => emit('manual'))
+        map.on('zoomstart', (e) => {
+            if (e.originalEvent) emit('manual')
         })
         map.on('error', () => {
             failed.value = true
         })
+        observer = new ResizeObserver(() => map?.resize())
+        observer.observe(container.value)
     } catch {
         failed.value = true
     }
 })
-watch(() => props.flights, update)
+watch(() => [props.flights, props.places, props.visitedCountries, props.showRoutes, props.showPoints], update, {
+    deep: true
+})
+watch(() => props.focus, focus, { deep: true })
+watch(() => props.movingPoint, moving, { deep: true })
 onBeforeUnmount(() => {
     disposed = true
+    observer?.disconnect()
     map?.remove()
 })
+defineExpose({ fit, reset })
 </script>
