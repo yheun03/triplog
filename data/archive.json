@@ -1,6 +1,127 @@
 {
-    "trips": [],
-    "photos": [],
+    "trips": [
+        {
+            "id": "2026-sendai",
+            "title": "센다이, 아시아나와의 마지막 여행",
+            "status": "published",
+            "visibility": "public",
+            "startDate": "2026-12-03",
+            "endDate": "2026-12-06",
+            "countries": [
+                "JP"
+            ],
+            "cities": [
+                "센다이",
+                "시오가마"
+            ],
+            "description": "아시아나와의 마지막 여행을 위해 고른 센다이. 우연히 만난 빛의 점등식, 시오가마의 초밥과 사케, 마지막 탑승까지 담은 3박 4일의 기록.",
+            "flights": [],
+            "cover": "3a9028a5de6966e10f3a",
+            "days": [],
+            "places": [
+                {
+                    "id": "sendai-arrival",
+                    "name": "센다이 (도시 기준점)",
+                    "city": "센다이",
+                    "country": "JP",
+                    "lat": 38.27,
+                    "lng": 140.87,
+                    "day": "day-02",
+                    "order": 1,
+                    "public": true
+                },
+                {
+                    "id": "shiogama-daytrip",
+                    "name": "시오가마 (도시 기준점)",
+                    "city": "시오가마",
+                    "country": "JP",
+                    "lat": 38.31,
+                    "lng": 141.03,
+                    "day": "day-03",
+                    "order": 2,
+                    "public": true
+                },
+                {
+                    "id": "sendai-return",
+                    "name": "센다이로 돌아온 저녁 (도시 기준점)",
+                    "city": "센다이",
+                    "country": "JP",
+                    "lat": 38.27,
+                    "lng": 140.87,
+                    "day": "day-03",
+                    "order": 3,
+                    "public": true
+                },
+                {
+                    "id": "sendai-departure",
+                    "name": "센다이 출발 (도시 기준점)",
+                    "city": "센다이",
+                    "country": "JP",
+                    "lat": 38.27,
+                    "lng": 140.87,
+                    "day": "day-04",
+                    "order": 4,
+                    "public": true
+                }
+            ],
+            "type": "international",
+            "season": "winter",
+            "continent": "AS",
+            "tags": [
+                "아시아나 고별 여행",
+                "규탄",
+                "시오가마",
+                "겨울"
+            ],
+            "currency": "JPY",
+            "timeZone": "Asia/Tokyo",
+            "nativeName": "仙台・塩竈",
+            "featured": true,
+            "memorable": true,
+            "epilogue": "마지막 아시아나 탑승은 생각보다 뭉클했다. 센다이에서 먹고 걷고 구경한 시간에, 마지막 비행의 기억도 함께 남겨 둔다.",
+            "photoCount": 19
+        }
+    ],
+    "photos": [
+        {
+            "id": "3a9028a5de6966e10f3a",
+            "tripId": "2026-sendai",
+            "src": "images/trips/2026-sendai/3a9028a5de6966e10f3a-1920.webp",
+            "width": 1920,
+            "height": 2560,
+            "alt": "센다이공항에서 마지막 탑승을 기다리는 아시아나항공 비행기",
+            "approved": true,
+            "country": "JP",
+            "city": "센다이",
+            "category": "Aviation",
+            "featured": true,
+            "capturedAt": "2026-12-06T03:27:55.000Z",
+            "captureDate": "2026-12-06",
+            "classification": "day-04",
+            "variants": [
+                {
+                    "src": "images/trips/2026-sendai/3a9028a5de6966e10f3a-320.webp",
+                    "width": 320,
+                    "height": 427
+                },
+                {
+                    "src": "images/trips/2026-sendai/3a9028a5de6966e10f3a-768.webp",
+                    "width": 768,
+                    "height": 1024
+                },
+                {
+                    "src": "images/trips/2026-sendai/3a9028a5de6966e10f3a-1440.webp",
+                    "width": 1440,
+                    "height": 1920
+                },
+                {
+                    "src": "images/trips/2026-sendai/3a9028a5de6966e10f3a-1920.webp",
+                    "width": 1920,
+                    "height": 2560
+                }
+            ]
+        }
+    ],
     "stories": [],
     "flights": [
         {

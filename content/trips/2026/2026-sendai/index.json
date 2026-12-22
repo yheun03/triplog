@@ -1,0 +1,58 @@
+{
+    "id": "2026-sendai",
+    "title": "센다이, 아시아나와의 마지막 여행",
+    "nativeName": "仙台・塩竈",
+    "status": "published",
+    "visibility": "public",
+    "startDate": "2026-12-03",
+    "endDate": "2026-12-06",
+    "countries": [
+        "JP"
+    ],
+    "cities": [
+        "센다이",
+        "시오가마"
+    ],
+    "description": "아시아나와의 마지막 여행을 위해 고른 센다이. 우연히 만난 빛의 점등식, 시오가마의 초밥과 사케, 마지막 탑승까지 담은 3박 4일의 기록.",
+    "flights": [],
+    "timeZone": "Asia/Tokyo",
+    "currency": "JPY",
+    "season": "winter",
+    "type": "international",
+    "continent": "AS",
+    "featured": true,
+    "memorable": true,
+    "tags": [
+        "아시아나 고별 여행",
+        "규탄",
+        "시오가마",
+        "겨울"
+    ],
+    "days": [
+        {
+            "id": "day-01",
+            "date": "2026-12-03"
+        },
+        {
+            "id": "day-02",
+            "date": "2026-12-04",
+            "blocks": [
+                {
+                    "type": "tip",
+                    "title": "지도 위치 안내",
+                    "text": "지도에는 방문 도시의 대표 위치를 표시했습니다. 숙소의 정확한 위치나 실제 도로 이동 경로는 포함하지 않았습니다."
+                }
+            ]
+        },
+        {
+            "id": "day-03",
+            "date": "2026-12-05"
+        },
+        {
+            "id": "day-04",
+            "date": "2026-12-06"
+        }
+    ],
+    "epilogue": "마지막 아시아나 탑승은 생각보다 뭉클했다. 센다이에서 먹고 걷고 구경한 시간에, 마지막 비행의 기억도 함께 남겨 둔다.",
+    "cover": "3a9028a5de6966e10f3a"
+}

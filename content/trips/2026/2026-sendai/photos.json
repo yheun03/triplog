@@ -1,0 +1,724 @@
+[
+    {
+        "id": "589cd21047fee7e6289b",
+        "tripId": "2026-sendai",
+        "approved": true,
+        "src": "images/trips/2026-sendai/589cd21047fee7e6289b-1920.webp",
+        "width": 1920,
+        "height": 2560,
+        "alt": "영종도로 출발하기 전 먹은 파스타",
+        "variants": [
+            {
+                "src": "images/trips/2026-sendai/589cd21047fee7e6289b-320.webp",
+                "width": 320,
+                "height": 427
+            },
+            {
+                "src": "images/trips/2026-sendai/589cd21047fee7e6289b-768.webp",
+                "width": 768,
+                "height": 1024
+            },
+            {
+                "src": "images/trips/2026-sendai/589cd21047fee7e6289b-1440.webp",
+                "width": 1440,
+                "height": 1920
+            },
+            {
+                "src": "images/trips/2026-sendai/589cd21047fee7e6289b-1920.webp",
+                "width": 1920,
+                "height": 2560
+            }
+        ],
+        "classification": "day-01",
+        "captureDate": "2026-12-03",
+        "capturedAt": "2026-12-03T09:51:11.000Z",
+        "category": "Food",
+        "country": "KR",
+        "city": "영종도",
+        "featured": false
+    },
+    {
+        "id": "4f077598d8bf01a892dc",
+        "tripId": "2026-sendai",
+        "approved": true,
+        "src": "images/trips/2026-sendai/4f077598d8bf01a892dc-1920.webp",
+        "width": 1920,
+        "height": 2560,
+        "alt": "영종도에서 산책하며 본 밤바다와 건너편 불빛",
+        "variants": [
+            {
+                "src": "images/trips/2026-sendai/4f077598d8bf01a892dc-320.webp",
+                "width": 320,
+                "height": 427
+            },
+            {
+                "src": "images/trips/2026-sendai/4f077598d8bf01a892dc-768.webp",
+                "width": 768,
+                "height": 1024
+            },
+            {
+                "src": "images/trips/2026-sendai/4f077598d8bf01a892dc-1440.webp",
+                "width": 1440,
+                "height": 1920
+            },
+            {
+                "src": "images/trips/2026-sendai/4f077598d8bf01a892dc-1920.webp",
+                "width": 1920,
+                "height": 2560
+            }
+        ],
+        "classification": "day-01",
+        "captureDate": "2026-12-03",
+        "capturedAt": "2026-12-03T12:21:14.000Z",
+        "category": "Landscape",
+        "country": "KR",
+        "city": "영종도",
+        "featured": false
+    },
+    {
+        "id": "ef87b4161bbfcce1325b",
+        "tripId": "2026-sendai",
+        "approved": true,
+        "src": "images/trips/2026-sendai/ef87b4161bbfcce1325b-1920.webp",
+        "width": 1920,
+        "height": 2560,
+        "alt": "인천공항에서 출발을 기다리는 아시아나항공 비행기",
+        "variants": [
+            {
+                "src": "images/trips/2026-sendai/ef87b4161bbfcce1325b-320.webp",
+                "width": 320,
+                "height": 427
+            },
+            {
+                "src": "images/trips/2026-sendai/ef87b4161bbfcce1325b-768.webp",
+                "width": 768,
+                "height": 1024
+            },
+            {
+                "src": "images/trips/2026-sendai/ef87b4161bbfcce1325b-1440.webp",
+                "width": 1440,
+                "height": 1920
+            },
+            {
+                "src": "images/trips/2026-sendai/ef87b4161bbfcce1325b-1920.webp",
+                "width": 1920,
+                "height": 2560
+            }
+        ],
+        "classification": "day-02",
+        "captureDate": "2026-12-04",
+        "capturedAt": "2026-12-04T00:20:12.000Z",
+        "category": "Aviation",
+        "country": "JP",
+        "city": "센다이",
+        "featured": false
+    },
+    {
+        "id": "755fc2f21fc5bdd38fa6",
+        "tripId": "2026-sendai",
+        "approved": true,
+        "src": "images/trips/2026-sendai/755fc2f21fc5bdd38fa6-1920.webp",
+        "width": 1920,
+        "height": 1440,
+        "alt": "센다이로 향하는 비행기에서 받은 기내식",
+        "variants": [
+            {
+                "src": "images/trips/2026-sendai/755fc2f21fc5bdd38fa6-320.webp",
+                "width": 320,
+                "height": 240
+            },
+            {
+                "src": "images/trips/2026-sendai/755fc2f21fc5bdd38fa6-768.webp",
+                "width": 768,
+                "height": 576
+            },
+            {
+                "src": "images/trips/2026-sendai/755fc2f21fc5bdd38fa6-1440.webp",
+                "width": 1440,
+                "height": 1080
+            },
+            {
+                "src": "images/trips/2026-sendai/755fc2f21fc5bdd38fa6-1920.webp",
+                "width": 1920,
+                "height": 1440
+            }
+        ],
+        "classification": "day-02",
+        "captureDate": "2026-12-04",
+        "capturedAt": "2026-12-04T01:30:53.000Z",
+        "category": "Food",
+        "country": "JP",
+        "city": "센다이",
+        "featured": false
+    },
+    {
+        "id": "0d551678dd7700c1cdc7",
+        "tripId": "2026-sendai",
+        "approved": true,
+        "src": "images/trips/2026-sendai/0d551678dd7700c1cdc7-1920.webp",
+        "width": 1920,
+        "height": 2560,
+        "alt": "해가 진 뒤 바라본 센다이성의 기마상",
+        "variants": [
+            {
+                "src": "images/trips/2026-sendai/0d551678dd7700c1cdc7-320.webp",
+                "width": 320,
+                "height": 427
+            },
+            {
+                "src": "images/trips/2026-sendai/0d551678dd7700c1cdc7-768.webp",
+                "width": 768,
+                "height": 1024
+            },
+            {
+                "src": "images/trips/2026-sendai/0d551678dd7700c1cdc7-1440.webp",
+                "width": 1440,
+                "height": 1920
+            },
+            {
+                "src": "images/trips/2026-sendai/0d551678dd7700c1cdc7-1920.webp",
+                "width": 1920,
+                "height": 2560
+            }
+        ],
+        "classification": "day-02",
+        "captureDate": "2026-12-04",
+        "capturedAt": "2026-12-04T08:14:13.000Z",
+        "category": "Architecture",
+        "country": "JP",
+        "city": "센다이",
+        "featured": false
+    },
+    {
+        "id": "fdd24ac3b4c94a51b4d0",
+        "tripId": "2026-sendai",
+        "approved": true,
+        "src": "images/trips/2026-sendai/fdd24ac3b4c94a51b4d0-1920.webp",
+        "width": 1920,
+        "height": 2560,
+        "alt": "금빛 조명이 켜진 센다이의 가로수",
+        "variants": [
+            {
+                "src": "images/trips/2026-sendai/fdd24ac3b4c94a51b4d0-320.webp",
+                "width": 320,
+                "height": 427
+            },
+            {
+                "src": "images/trips/2026-sendai/fdd24ac3b4c94a51b4d0-768.webp",
+                "width": 768,
+                "height": 1024
+            },
+            {
+                "src": "images/trips/2026-sendai/fdd24ac3b4c94a51b4d0-1440.webp",
+                "width": 1440,
+                "height": 1920
+            },
+            {
+                "src": "images/trips/2026-sendai/fdd24ac3b4c94a51b4d0-1920.webp",
+                "width": 1920,
+                "height": 2560
+            }
+        ],
+        "classification": "day-02",
+        "captureDate": "2026-12-04",
+        "capturedAt": "2026-12-04T09:12:41.000Z",
+        "category": "City",
+        "country": "JP",
+        "city": "센다이",
+        "featured": false
+    },
+    {
+        "id": "652103308a60bc3ac0e2",
+        "tripId": "2026-sendai",
+        "approved": true,
+        "src": "images/trips/2026-sendai/652103308a60bc3ac0e2-1920.webp",
+        "width": 1920,
+        "height": 2560,
+        "alt": "밤하늘을 배경으로 올려다본 센다이 대관음상",
+        "variants": [
+            {
+                "src": "images/trips/2026-sendai/652103308a60bc3ac0e2-320.webp",
+                "width": 320,
+                "height": 427
+            },
+            {
+                "src": "images/trips/2026-sendai/652103308a60bc3ac0e2-768.webp",
+                "width": 768,
+                "height": 1024
+            },
+            {
+                "src": "images/trips/2026-sendai/652103308a60bc3ac0e2-1440.webp",
+                "width": 1440,
+                "height": 1920
+            },
+            {
+                "src": "images/trips/2026-sendai/652103308a60bc3ac0e2-1920.webp",
+                "width": 1920,
+                "height": 2560
+            }
+        ],
+        "classification": "day-02",
+        "captureDate": "2026-12-04",
+        "capturedAt": "2026-12-04T10:42:58.000Z",
+        "category": "Architecture",
+        "country": "JP",
+        "city": "센다이",
+        "featured": false
+    },
+    {
+        "id": "4978004ab67d74e52770",
+        "tripId": "2026-sendai",
+        "approved": true,
+        "src": "images/trips/2026-sendai/4978004ab67d74e52770-1920.webp",
+        "width": 1920,
+        "height": 2560,
+        "alt": "센다이 나카야마에서 먹은 돈가스 저녁 식사",
+        "variants": [
+            {
+                "src": "images/trips/2026-sendai/4978004ab67d74e52770-320.webp",
+                "width": 320,
+                "height": 427
+            },
+            {
+                "src": "images/trips/2026-sendai/4978004ab67d74e52770-768.webp",
+                "width": 768,
+                "height": 1024
+            },
+            {
+                "src": "images/trips/2026-sendai/4978004ab67d74e52770-1440.webp",
+                "width": 1440,
+                "height": 1920
+            },
+            {
+                "src": "images/trips/2026-sendai/4978004ab67d74e52770-1920.webp",
+                "width": 1920,
+                "height": 2560
+            }
+        ],
+        "classification": "day-02",
+        "captureDate": "2026-12-04",
+        "capturedAt": "2026-12-04T12:09:56.000Z",
+        "category": "Food",
+        "country": "JP",
+        "city": "센다이",
+        "featured": false
+    },
+    {
+        "id": "3d7590876c6d537d0e98",
+        "tripId": "2026-sendai",
+        "approved": true,
+        "src": "images/trips/2026-sendai/3d7590876c6d537d0e98-1920.webp",
+        "width": 1920,
+        "height": 2560,
+        "alt": "시오가마에서 먹은 초록색 즌다 모찌",
+        "variants": [
+            {
+                "src": "images/trips/2026-sendai/3d7590876c6d537d0e98-320.webp",
+                "width": 320,
+                "height": 427
+            },
+            {
+                "src": "images/trips/2026-sendai/3d7590876c6d537d0e98-768.webp",
+                "width": 768,
+                "height": 1024
+            },
+            {
+                "src": "images/trips/2026-sendai/3d7590876c6d537d0e98-1440.webp",
+                "width": 1440,
+                "height": 1920
+            },
+            {
+                "src": "images/trips/2026-sendai/3d7590876c6d537d0e98-1920.webp",
+                "width": 1920,
+                "height": 2560
+            }
+        ],
+        "classification": "day-03",
+        "captureDate": "2026-12-05",
+        "capturedAt": "2026-12-05T00:33:44.000Z",
+        "category": "Food",
+        "country": "JP",
+        "city": "시오가마",
+        "featured": false
+    },
+    {
+        "id": "b74c34fcd060112f5d19",
+        "tripId": "2026-sendai",
+        "approved": true,
+        "src": "images/trips/2026-sendai/b74c34fcd060112f5d19-1920.webp",
+        "width": 1920,
+        "height": 2560,
+        "alt": "우라카스미 양조장의 사케 진열대",
+        "variants": [
+            {
+                "src": "images/trips/2026-sendai/b74c34fcd060112f5d19-320.webp",
+                "width": 320,
+                "height": 427
+            },
+            {
+                "src": "images/trips/2026-sendai/b74c34fcd060112f5d19-768.webp",
+                "width": 768,
+                "height": 1024
+            },
+            {
+                "src": "images/trips/2026-sendai/b74c34fcd060112f5d19-1440.webp",
+                "width": 1440,
+                "height": 1920
+            },
+            {
+                "src": "images/trips/2026-sendai/b74c34fcd060112f5d19-1920.webp",
+                "width": 1920,
+                "height": 2560
+            }
+        ],
+        "classification": "day-03",
+        "captureDate": "2026-12-05",
+        "capturedAt": "2026-12-05T01:06:47.000Z",
+        "category": "Food",
+        "country": "JP",
+        "city": "시오가마",
+        "featured": false
+    },
+    {
+        "id": "b8df3a75d0f0dbe34865",
+        "tripId": "2026-sendai",
+        "approved": true,
+        "src": "images/trips/2026-sendai/b8df3a75d0f0dbe34865-1920.webp",
+        "width": 1920,
+        "height": 2560,
+        "alt": "단풍 사이로 보이는 시오가마 신사 건물",
+        "variants": [
+            {
+                "src": "images/trips/2026-sendai/b8df3a75d0f0dbe34865-320.webp",
+                "width": 320,
+                "height": 427
+            },
+            {
+                "src": "images/trips/2026-sendai/b8df3a75d0f0dbe34865-768.webp",
+                "width": 768,
+                "height": 1024
+            },
+            {
+                "src": "images/trips/2026-sendai/b8df3a75d0f0dbe34865-1440.webp",
+                "width": 1440,
+                "height": 1920
+            },
+            {
+                "src": "images/trips/2026-sendai/b8df3a75d0f0dbe34865-1920.webp",
+                "width": 1920,
+                "height": 2560
+            }
+        ],
+        "classification": "day-03",
+        "captureDate": "2026-12-05",
+        "capturedAt": "2026-12-05T02:09:31.000Z",
+        "category": "Architecture",
+        "country": "JP",
+        "city": "시오가마",
+        "featured": false
+    },
+    {
+        "id": "f613b7449c9e9324ff8d",
+        "tripId": "2026-sendai",
+        "approved": true,
+        "src": "images/trips/2026-sendai/f613b7449c9e9324ff8d-1920.webp",
+        "width": 1920,
+        "height": 2560,
+        "alt": "시오가마코 스시에서 주문한 참치 초밥",
+        "variants": [
+            {
+                "src": "images/trips/2026-sendai/f613b7449c9e9324ff8d-320.webp",
+                "width": 320,
+                "height": 427
+            },
+            {
+                "src": "images/trips/2026-sendai/f613b7449c9e9324ff8d-768.webp",
+                "width": 768,
+                "height": 1024
+            },
+            {
+                "src": "images/trips/2026-sendai/f613b7449c9e9324ff8d-1440.webp",
+                "width": 1440,
+                "height": 1920
+            },
+            {
+                "src": "images/trips/2026-sendai/f613b7449c9e9324ff8d-1920.webp",
+                "width": 1920,
+                "height": 2560
+            }
+        ],
+        "classification": "day-03",
+        "captureDate": "2026-12-05",
+        "capturedAt": "2026-12-05T05:15:42.000Z",
+        "category": "Food",
+        "country": "JP",
+        "city": "시오가마",
+        "featured": false
+    },
+    {
+        "id": "812d36a624e6f8b6ac74",
+        "tripId": "2026-sendai",
+        "approved": true,
+        "src": "images/trips/2026-sendai/812d36a624e6f8b6ac74-1920.webp",
+        "width": 1920,
+        "height": 1440,
+        "alt": "아지 타스케 본점에서 먹은 규탄과 밥",
+        "variants": [
+            {
+                "src": "images/trips/2026-sendai/812d36a624e6f8b6ac74-320.webp",
+                "width": 320,
+                "height": 240
+            },
+            {
+                "src": "images/trips/2026-sendai/812d36a624e6f8b6ac74-768.webp",
+                "width": 768,
+                "height": 576
+            },
+            {
+                "src": "images/trips/2026-sendai/812d36a624e6f8b6ac74-1440.webp",
+                "width": 1440,
+                "height": 1080
+            },
+            {
+                "src": "images/trips/2026-sendai/812d36a624e6f8b6ac74-1920.webp",
+                "width": 1920,
+                "height": 1440
+            }
+        ],
+        "classification": "day-03",
+        "captureDate": "2026-12-05",
+        "capturedAt": "2026-12-05T10:38:15.000Z",
+        "category": "Food",
+        "country": "JP",
+        "city": "센다이",
+        "featured": false
+    },
+    {
+        "id": "5290b2cfd92a83b073fb",
+        "tripId": "2026-sendai",
+        "approved": true,
+        "src": "images/trips/2026-sendai/5290b2cfd92a83b073fb-1920.webp",
+        "width": 1920,
+        "height": 2560,
+        "alt": "저녁 식사 뒤 추가로 먹은 라멘 한 그릇",
+        "variants": [
+            {
+                "src": "images/trips/2026-sendai/5290b2cfd92a83b073fb-320.webp",
+                "width": 320,
+                "height": 427
+            },
+            {
+                "src": "images/trips/2026-sendai/5290b2cfd92a83b073fb-768.webp",
+                "width": 768,
+                "height": 1024
+            },
+            {
+                "src": "images/trips/2026-sendai/5290b2cfd92a83b073fb-1440.webp",
+                "width": 1440,
+                "height": 1920
+            },
+            {
+                "src": "images/trips/2026-sendai/5290b2cfd92a83b073fb-1920.webp",
+                "width": 1920,
+                "height": 2560
+            }
+        ],
+        "classification": "day-03",
+        "captureDate": "2026-12-05",
+        "capturedAt": "2026-12-05T11:14:36.000Z",
+        "category": "Food",
+        "country": "JP",
+        "city": "센다이",
+        "featured": false
+    },
+    {
+        "id": "b7c599e488fadb37fab3",
+        "tripId": "2026-sendai",
+        "approved": true,
+        "src": "images/trips/2026-sendai/b7c599e488fadb37fab3-1920.webp",
+        "width": 1920,
+        "height": 1440,
+        "alt": "코메다커피에서 주문한 커피와 토스트 아침 식사",
+        "variants": [
+            {
+                "src": "images/trips/2026-sendai/b7c599e488fadb37fab3-320.webp",
+                "width": 320,
+                "height": 240
+            },
+            {
+                "src": "images/trips/2026-sendai/b7c599e488fadb37fab3-768.webp",
+                "width": 768,
+                "height": 576
+            },
+            {
+                "src": "images/trips/2026-sendai/b7c599e488fadb37fab3-1440.webp",
+                "width": 1440,
+                "height": 1080
+            },
+            {
+                "src": "images/trips/2026-sendai/b7c599e488fadb37fab3-1920.webp",
+                "width": 1920,
+                "height": 1440
+            }
+        ],
+        "classification": "day-04",
+        "captureDate": "2026-12-06",
+        "capturedAt": "2026-12-05T23:53:27.000Z",
+        "category": "Food",
+        "country": "JP",
+        "city": "센다이",
+        "featured": false
+    },
+    {
+        "id": "a4c7b4be9349cc33ddaa",
+        "tripId": "2026-sendai",
+        "approved": true,
+        "src": "images/trips/2026-sendai/a4c7b4be9349cc33ddaa-1920.webp",
+        "width": 1920,
+        "height": 2560,
+        "alt": "귀국하는 날 걸어간 센다이공항 내부",
+        "variants": [
+            {
+                "src": "images/trips/2026-sendai/a4c7b4be9349cc33ddaa-320.webp",
+                "width": 320,
+                "height": 427
+            },
+            {
+                "src": "images/trips/2026-sendai/a4c7b4be9349cc33ddaa-768.webp",
+                "width": 768,
+                "height": 1024
+            },
+            {
+                "src": "images/trips/2026-sendai/a4c7b4be9349cc33ddaa-1440.webp",
+                "width": 1440,
+                "height": 1920
+            },
+            {
+                "src": "images/trips/2026-sendai/a4c7b4be9349cc33ddaa-1920.webp",
+                "width": 1920,
+                "height": 2560
+            }
+        ],
+        "classification": "day-04",
+        "captureDate": "2026-12-06",
+        "capturedAt": "2026-12-06T01:51:00.000Z",
+        "category": "Architecture",
+        "country": "JP",
+        "city": "센다이",
+        "featured": false
+    },
+    {
+        "id": "3a9028a5de6966e10f3a",
+        "tripId": "2026-sendai",
+        "approved": true,
+        "src": "images/trips/2026-sendai/3a9028a5de6966e10f3a-1920.webp",
+        "width": 1920,
+        "height": 2560,
+        "alt": "센다이공항에서 마지막 탑승을 기다리는 아시아나항공 비행기",
+        "variants": [
+            {
+                "src": "images/trips/2026-sendai/3a9028a5de6966e10f3a-320.webp",
+                "width": 320,
+                "height": 427
+            },
+            {
+                "src": "images/trips/2026-sendai/3a9028a5de6966e10f3a-768.webp",
+                "width": 768,
+                "height": 1024
+            },
+            {
+                "src": "images/trips/2026-sendai/3a9028a5de6966e10f3a-1440.webp",
+                "width": 1440,
+                "height": 1920
+            },
+            {
+                "src": "images/trips/2026-sendai/3a9028a5de6966e10f3a-1920.webp",
+                "width": 1920,
+                "height": 2560
+            }
+        ],
+        "classification": "day-04",
+        "captureDate": "2026-12-06",
+        "capturedAt": "2026-12-06T03:27:55.000Z",
+        "category": "Aviation",
+        "country": "JP",
+        "city": "센다이",
+        "featured": true
+    },
+    {
+        "id": "700fb250acc846381edb",
+        "tripId": "2026-sendai",
+        "approved": true,
+        "src": "images/trips/2026-sendai/700fb250acc846381edb-1920.webp",
+        "width": 1920,
+        "height": 1440,
+        "alt": "인천으로 돌아오는 비행기에서 받은 기내식",
+        "variants": [
+            {
+                "src": "images/trips/2026-sendai/700fb250acc846381edb-320.webp",
+                "width": 320,
+                "height": 240
+            },
+            {
+                "src": "images/trips/2026-sendai/700fb250acc846381edb-768.webp",
+                "width": 768,
+                "height": 576
+            },
+            {
+                "src": "images/trips/2026-sendai/700fb250acc846381edb-1440.webp",
+                "width": 1440,
+                "height": 1080
+            },
+            {
+                "src": "images/trips/2026-sendai/700fb250acc846381edb-1920.webp",
+                "width": 1920,
+                "height": 1440
+            }
+        ],
+        "classification": "day-04",
+        "captureDate": "2026-12-06",
+        "capturedAt": "2026-12-06T05:02:44.000Z",
+        "category": "Food",
+        "country": "JP",
+        "city": "센다이",
+        "featured": false
+    },
+    {
+        "id": "0a918b03ac79132e2a10",
+        "tripId": "2026-sendai",
+        "approved": true,
+        "src": "images/trips/2026-sendai/0a918b03ac79132e2a10-1920.webp",
+        "width": 1920,
+        "height": 2560,
+        "alt": "센다이 첫날 점심으로 먹은 규탄 정식",
+        "variants": [
+            {
+                "src": "images/trips/2026-sendai/0a918b03ac79132e2a10-320.webp",
+                "width": 320,
+                "height": 427
+            },
+            {
+                "src": "images/trips/2026-sendai/0a918b03ac79132e2a10-768.webp",
+                "width": 768,
+                "height": 1024
+            },
+            {
+                "src": "images/trips/2026-sendai/0a918b03ac79132e2a10-1440.webp",
+                "width": 1440,
+                "height": 1920
+            },
+            {
+                "src": "images/trips/2026-sendai/0a918b03ac79132e2a10-1920.webp",
+                "width": 1920,
+                "height": 2560
+            }
+        ],
+        "classification": "day-02",
+        "captureDate": "2026-12-04",
+        "capturedAt": "2026-12-04T06:30:16.000Z",
+        "city": "센다이",
+        "country": "JP",
+        "category": "Food",
+        "featured": false
+    }
+]

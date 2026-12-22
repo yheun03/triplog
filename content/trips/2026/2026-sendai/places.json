@@ -1,0 +1,46 @@
+[
+    {
+        "id": "sendai-arrival",
+        "name": "센다이 (도시 기준점)",
+        "city": "센다이",
+        "country": "JP",
+        "lat": 38.27,
+        "lng": 140.87,
+        "day": "day-02",
+        "order": 1,
+        "public": true
+    },
+    {
+        "id": "shiogama-daytrip",
+        "name": "시오가마 (도시 기준점)",
+        "city": "시오가마",
+        "country": "JP",
+        "lat": 38.31,
+        "lng": 141.03,
+        "day": "day-03",
+        "order": 2,
+        "public": true
+    },
+    {
+        "id": "sendai-return",
+        "name": "센다이로 돌아온 저녁 (도시 기준점)",
+        "city": "센다이",
+        "country": "JP",
+        "lat": 38.27,
+        "lng": 140.87,
+        "day": "day-03",
+        "order": 3,
+        "public": true
+    },
+    {
+        "id": "sendai-departure",
+        "name": "센다이 출발 (도시 기준점)",
+        "city": "센다이",
+        "country": "JP",
+        "lat": 38.27,
+        "lng": 140.87,
+        "day": "day-04",
+        "order": 4,
+        "public": true
+    }
+]
