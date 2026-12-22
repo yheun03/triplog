@@ -50,9 +50,21 @@
                 <h2>{{ english ? 'Collected along the way.' : '여행의 장면을 모아.' }}</h2>
                 <AppEmpty v-if="!trips.length" />
                 <div v-else class="journey-grid">
-                    <NuxtLink v-for="journey in trips" :key="journey.id" :to="link(`/journeys/${journey.id}/`)">{{
-                        journey.title
-                    }}</NuxtLink>
+                    <NuxtLink
+                        v-for="journey in recentTrips"
+                        :key="journey.id"
+                        :to="link(`/journeys/${journey.id}/`)"
+                        class="journey-entry"
+                    >
+                        <AppPhoto
+                            v-if="tripCover(journey)"
+                            :image="tripCover(journey)!"
+                            sizes="(max-width:767px) 90vw,50vw"
+                        />
+                        <h3>{{ journey.title }}</h3>
+                        <p>{{ journey.cities.join(', ') }}</p>
+                        <time>{{ journey.startDate }} — {{ journey.endDate }}</time>
+                    </NuxtLink>
                 </div>
             </section>
             <section class="section">
@@ -162,6 +174,8 @@ onMounted(() => {
 const route = useRoute(),
     router = useRouter()
 const { flights, trips, photos, stories, airports, stats } = useArchive()
+const recentTrips = computed(() => [...trips].sort((a, b) => b.startDate.localeCompare(a.startDate)).slice(0, 4))
+const tripCover = (trip: Trip) => photos.find((photo) => photo.id === trip.cover || photo.src === trip.cover)
 const featuredCovers = computed(() => {
     const candidates = [...trips]
         .filter((t) => t.cover)
