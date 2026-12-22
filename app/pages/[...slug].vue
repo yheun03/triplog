@@ -185,7 +185,7 @@ const { data: detail } = await useAsyncData(
     { watch: [trip] }
 )
 const { data: galleryPhotos } = await useAsyncData(
-    'gallery-photo-list',
+    () => `gallery-photo-list-${section.value}`,
     async () => (section.value === 'gallery' ? ((await import('../../data/photos.json')).default as Photo[]) : []),
     { watch: [section] }
 )
