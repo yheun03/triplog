@@ -92,7 +92,8 @@ if (command === 'publish') {
     const length = Math.round((last - first) / 86400000) + 1
     if (length > 366) throw new Error('Maximum journey length is 366 days')
     const dir = join(root, 'content/trips', startDate.slice(0, 4), id)
-    await mkdir(dir, { recursive: true })
+    await mkdir(resolve(dir, '..'), { recursive: true })
+    await mkdir(dir)
     await writeFile(join(dir, '.gitignore'), '*\n', { flag: 'wx' })
     await writeFile(
         join(dir, 'index.json'),
@@ -154,6 +155,8 @@ if (command === 'publish') {
             if (new Date(`${date}T00:00:00Z`).toISOString().slice(0, 10) !== date)
                 throw new Error(`${path}: 유효하지 않은 달력 날짜`)
         if (t.blog && !/^https:\/\//.test(t.blog)) throw new Error(`${path}: blog는 HTTPS URL이어야 합니다`)
+        if (t.timeZone) new Intl.DateTimeFormat('en', { timeZone: t.timeZone })
+        if (t.currency && !/^[A-Z]{3}$/.test(t.currency)) throw new Error(`${path}: currency code`)
         const originalDays = t.days || []
         const places = await json(join(resolve(path, '..'), 'places.json')).catch((e) => {
             if (e.code === 'ENOENT') return []
@@ -201,7 +204,34 @@ if (command === 'publish') {
                     throw new Error('이미지 경로 오류')
                 await readFile(join(root, 'public', variant.src))
             }
-            photos.push(photo)
+            const fields = [
+                'id',
+                'tripId',
+                'src',
+                'width',
+                'height',
+                'alt',
+                'approved',
+                'fullSrc',
+                'country',
+                'city',
+                'category',
+                'featured',
+                'capturedAt',
+                'captureDate',
+                'camera',
+                'classification'
+            ]
+            const safePhoto = Object.fromEntries(
+                fields.filter((key) => photo[key] !== undefined).map((key) => [key, photo[key]])
+            )
+            safePhoto.variants = (photo.variants || []).map((v) => ({ src: v.src, width: v.width, height: v.height }))
+            if (photo.fullSrc) {
+                if (!photo.fullSrc.startsWith('images/trips/') || photo.fullSrc.includes('..'))
+                    throw new Error('Invalid fullSrc')
+                await readFile(join(root, 'public', photo.fullSrc))
+            }
+            photos.push(safePhoto)
         }
     }
     for (const path of await discover(join(root, 'content/stories'))) {
