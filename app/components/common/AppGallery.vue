@@ -79,6 +79,7 @@
 import type { Photo } from '~/types/archive'
 const props = defineProps<{ photos: Photo[] }>()
 const { t, link, english } = useLanguage()
+const { trips } = useArchive()
 const fields = computed(() =>
     [
         { key: 'year', label: t('year') },
@@ -89,7 +90,11 @@ const fields = computed(() =>
     ].filter((f) => options(f.key).length)
 )
 const value = (p: Photo, key: string) =>
-    key === 'year' ? (p.captureDate || p.capturedAt)?.slice(0, 4) || '' : String(p[key as keyof Photo] || '')
+    key === 'year'
+        ? (p.captureDate || p.capturedAt)?.slice(0, 4) ||
+          trips.find((trip) => trip.id === p.tripId)?.startDate.slice(0, 4) ||
+          ''
+        : String(p[key as keyof Photo] || '')
 const options = (key: string) => [...new Set(props.photos.map((p) => value(p, key)).filter(Boolean))].sort()
 const filters = reactive<Record<string, string>>({ year: '', country: '', city: '', tripId: '', category: '' })
 const order = ref('new'),

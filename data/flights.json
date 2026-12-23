@@ -3,52 +3,6 @@
     "referenceDate": "2026-10-22",
     "flights": [
         {
-            "id": "ke-1269-2017-05-31",
-            "date": "2017-05-31",
-            "airline": "KE",
-            "number": "1269",
-            "status": "completed",
-            "departure": {
-                "airport": "GMP",
-                "actualAt": "2017-05-31T11:57:00+09:00",
-                "scheduledAt": "2017-05-31T12:00:00+09:00"
-            },
-            "arrival": {
-                "airport": "CJU",
-                "actualAt": "2017-05-31T13:09:00+09:00",
-                "scheduledAt": "2017-05-31T13:10:00+09:00"
-            },
-            "aircraft": {
-                "registration": "HL7566",
-                "type": "Boeing 737-800"
-            },
-            "seat": null,
-            "cabin": "Economy"
-        },
-        {
-            "id": "ke-1238-2017-06-02",
-            "date": "2017-06-02",
-            "airline": "KE",
-            "number": "1238",
-            "status": "completed",
-            "departure": {
-                "airport": "CJU",
-                "actualAt": "2017-06-02T16:03:00+09:00",
-                "scheduledAt": "2017-06-02T16:00:00+09:00"
-            },
-            "arrival": {
-                "airport": "GMP",
-                "actualAt": "2017-06-02T17:19:00+09:00",
-                "scheduledAt": "2017-06-02T17:10:00+09:00"
-            },
-            "aircraft": {
-                "registration": "HL7765",
-                "type": "Boeing 777-200 ER"
-            },
-            "seat": null,
-            "cabin": "Economy"
-        },
-        {
             "id": "as-3329-2024-09-13",
             "date": "2024-09-13",
             "airline": "AS",
@@ -323,52 +277,6 @@
             },
             "seat": "8F",
             "cabin": "Economy"
-        },
-        {
-            "id": "ke-81-2026-10-15",
-            "date": "2026-10-15",
-            "airline": "KE",
-            "number": "81",
-            "status": "completed",
-            "departure": {
-                "airport": "ICN",
-                "actualAt": null,
-                "scheduledAt": "2026-10-15T10:00:00+09:00"
-            },
-            "arrival": {
-                "airport": "JFK",
-                "actualAt": null,
-                "scheduledAt": "2026-10-15T11:00:00-04:00"
-            },
-            "aircraft": {
-                "registration": "HL7621",
-                "type": "Airbus A380-800"
-            },
-            "seat": null,
-            "cabin": null
-        },
-        {
-            "id": "ke-86-2026-10-17",
-            "date": "2026-10-17",
-            "airline": "KE",
-            "number": "86",
-            "status": "completed",
-            "departure": {
-                "airport": "JFK",
-                "actualAt": null,
-                "scheduledAt": "2026-10-17T00:50:00-04:00"
-            },
-            "arrival": {
-                "airport": "ICN",
-                "actualAt": null,
-                "scheduledAt": "2026-10-18T05:10:00+09:00"
-            },
-            "aircraft": {
-                "registration": "HL8041",
-                "type": "Boeing 777-300ER"
-            },
-            "seat": null,
-            "cabin": null
         },
         {
             "id": "ke-703-2023-08-02",

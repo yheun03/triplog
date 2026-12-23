@@ -17,7 +17,7 @@ function createMarkdown(photoRecords = []) {
         if (!photo || !path.startsWith('images/trips/') || path.includes('..'))
             throw new Error(`Markdown image must reference an approved local photo: ${path}`)
         token.attrSet('src', '/triplog/' + path)
-        token.attrSet('alt', token.content || photo.alt)
+        token.attrSet('alt', self.renderInlineAsText(token.children || [], _options, _env) || photo.alt)
         token.attrSet('width', String(photo.width))
         token.attrSet('height', String(photo.height))
         token.attrSet('loading', 'lazy')

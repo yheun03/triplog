@@ -1,0 +1,830 @@
+{
+    "sourcePosts": 68,
+    "sourcePhotoOccurrences": 5928,
+    "importedUniquePhotos": 5870,
+    "sourceCoverageComplete": true,
+    "sendai": {
+        "blogWritten": false,
+        "photos": 19
+    },
+    "trips": [
+        {
+            "trip": "2023-europe",
+            "photos": 591,
+            "photoOccurrences": 598,
+            "dayCharacters": {
+                "day-01": 5036,
+                "day-02": 4008,
+                "day-03": 4973,
+                "day-04": 3700,
+                "day-05": 4342,
+                "day-06": 2427,
+                "day-07": 2387,
+                "day-08": 722
+            }
+        },
+        {
+            "trip": "2023-shanghai",
+            "photos": 287,
+            "photoOccurrences": 291,
+            "dayCharacters": {
+                "day-01": 6764,
+                "day-02": 3186,
+                "day-03": 3894,
+                "day-04": 2640
+            }
+        },
+        {
+            "trip": "2023-tokyo",
+            "photos": 473,
+            "photoOccurrences": 478,
+            "dayCharacters": {
+                "day-01": 10159,
+                "day-02": 6250,
+                "day-03": 7423,
+                "day-04": 5049,
+                "day-05": 961
+            }
+        },
+        {
+            "trip": "2024-us-west",
+            "photos": 779,
+            "photoOccurrences": 787,
+            "dayCharacters": {
+                "day-01": 13190,
+                "day-02": 6965,
+                "day-03": 5336,
+                "day-04": 5900,
+                "day-05": 7797,
+                "day-06": 6264,
+                "day-07": 3797,
+                "day-08": 3473,
+                "day-09": 1628
+            }
+        },
+        {
+            "trip": "2025-nordic",
+            "photos": 891,
+            "photoOccurrences": 898,
+            "dayCharacters": {
+                "day-01": 3603,
+                "day-02": 2848,
+                "day-03": 3158,
+                "day-04": 1362,
+                "day-05": 4966,
+                "day-06": 3244,
+                "day-07": 4096,
+                "day-08": 1256
+            }
+        },
+        {
+            "trip": "2025-singapore",
+            "photos": 680,
+            "photoOccurrences": 685,
+            "dayCharacters": {
+                "day-01": 5167,
+                "day-02": 7355,
+                "day-03": 7149,
+                "day-04": 4883,
+                "day-05": 5181,
+                "day-06": 1113
+            }
+        },
+        {
+            "trip": "2025-taiwan",
+            "photos": 566,
+            "photoOccurrences": 571,
+            "dayCharacters": {
+                "day-01": 9861,
+                "day-02": 9345,
+                "day-03": 6590,
+                "day-04": 9777,
+                "day-05": 4685
+            }
+        },
+        {
+            "trip": "2026-guam",
+            "photos": 374,
+            "photoOccurrences": 378,
+            "dayCharacters": {
+                "day-01": 5145,
+                "day-02": 2916,
+                "day-03": 3737,
+                "day-04": 2497,
+                "day-05": 807
+            }
+        },
+        {
+            "trip": "2026-matsuyama",
+            "photos": 462,
+            "photoOccurrences": 466,
+            "dayCharacters": {
+                "day-01": 1745,
+                "day-02": 5966,
+                "day-03": 7470,
+                "day-04": 2076
+            }
+        },
+        {
+            "trip": "2026-osaka",
+            "photos": 374,
+            "photoOccurrences": 378,
+            "dayCharacters": {
+                "day-01": 5070,
+                "day-02": 2999,
+                "day-03": 3631,
+                "day-04": 4524,
+                "day-05": 1093
+            }
+        },
+        {
+            "trip": "2026-yanbian",
+            "photos": 393,
+            "photoOccurrences": 398,
+            "dayCharacters": {
+                "day-01": 3536,
+                "day-02": 7300,
+                "day-03": 3284,
+                "day-04": 3732,
+                "day-05": 2234
+            }
+        }
+    ],
+    "sections": [
+        {
+            "post": "223311093560",
+            "trip": "2023-europe",
+            "day": "day-01",
+            "startEvent": 0,
+            "endEvent": 29,
+            "textCharacters": 1241,
+            "photoOccurrences": 1
+        },
+        {
+            "post": "223337655968",
+            "trip": "2023-europe",
+            "day": "day-01",
+            "startEvent": 0,
+            "endEvent": 290,
+            "textCharacters": 3665,
+            "photoOccurrences": 52
+        },
+        {
+            "post": "223340038157",
+            "trip": "2023-europe",
+            "day": "day-02",
+            "startEvent": 0,
+            "endEvent": 312,
+            "textCharacters": 3878,
+            "photoOccurrences": 91
+        },
+        {
+            "post": "223351237552",
+            "trip": "2023-europe",
+            "day": "day-03",
+            "startEvent": 0,
+            "endEvent": 404,
+            "textCharacters": 4832,
+            "photoOccurrences": 102
+        },
+        {
+            "post": "223377285243",
+            "trip": "2023-europe",
+            "day": "day-04",
+            "startEvent": 0,
+            "endEvent": 310,
+            "textCharacters": 3557,
+            "photoOccurrences": 97
+        },
+        {
+            "post": "223378014018",
+            "trip": "2023-europe",
+            "day": "day-05",
+            "startEvent": 0,
+            "endEvent": 397,
+            "textCharacters": 4245,
+            "photoOccurrences": 147
+        },
+        {
+            "post": "223385067714",
+            "trip": "2023-europe",
+            "day": "day-06",
+            "startEvent": 0,
+            "endEvent": 173,
+            "textCharacters": 2279,
+            "photoOccurrences": 42
+        },
+        {
+            "post": "223386147186",
+            "trip": "2023-europe",
+            "day": "day-07",
+            "startEvent": 0,
+            "endEvent": 191,
+            "textCharacters": 2217,
+            "photoOccurrences": 54
+        },
+        {
+            "post": "223386147186",
+            "trip": "2023-europe",
+            "day": "day-08",
+            "startEvent": 191,
+            "endEvent": 249,
+            "textCharacters": 645,
+            "photoOccurrences": 12
+        },
+        {
+            "post": "223394019144",
+            "trip": "2023-shanghai",
+            "day": "day-01",
+            "startEvent": 0,
+            "endEvent": 101,
+            "textCharacters": 1750,
+            "photoOccurrences": 13
+        },
+        {
+            "post": "223397583013",
+            "trip": "2023-shanghai",
+            "day": "day-01",
+            "startEvent": 0,
+            "endEvent": 373,
+            "textCharacters": 4842,
+            "photoOccurrences": 89
+        },
+        {
+            "post": "223398617583",
+            "trip": "2023-shanghai",
+            "day": "day-02",
+            "startEvent": 0,
+            "endEvent": 247,
+            "textCharacters": 3063,
+            "photoOccurrences": 67
+        },
+        {
+            "post": "223398658728",
+            "trip": "2023-shanghai",
+            "day": "day-03",
+            "startEvent": 0,
+            "endEvent": 283,
+            "textCharacters": 3740,
+            "photoOccurrences": 68
+        },
+        {
+            "post": "223400998867",
+            "trip": "2023-shanghai",
+            "day": "day-04",
+            "startEvent": 0,
+            "endEvent": 210,
+            "textCharacters": 2527,
+            "photoOccurrences": 54
+        },
+        {
+            "post": "223249893840",
+            "trip": "2023-tokyo",
+            "day": "day-01",
+            "startEvent": 0,
+            "endEvent": 152,
+            "textCharacters": 3069,
+            "photoOccurrences": 28
+        },
+        {
+            "post": "223257473724",
+            "trip": "2023-tokyo",
+            "day": "day-01",
+            "startEvent": 0,
+            "endEvent": 511,
+            "textCharacters": 6886,
+            "photoOccurrences": 74
+        },
+        {
+            "post": "223258842813",
+            "trip": "2023-tokyo",
+            "day": "day-02",
+            "startEvent": 0,
+            "endEvent": 510,
+            "textCharacters": 6140,
+            "photoOccurrences": 130
+        },
+        {
+            "post": "223258987427",
+            "trip": "2023-tokyo",
+            "day": "day-03",
+            "startEvent": 0,
+            "endEvent": 518,
+            "textCharacters": 7275,
+            "photoOccurrences": 110
+        },
+        {
+            "post": "223258992608",
+            "trip": "2023-tokyo",
+            "day": "day-04",
+            "startEvent": 0,
+            "endEvent": 416,
+            "textCharacters": 4868,
+            "photoOccurrences": 116
+        },
+        {
+            "post": "223258992608",
+            "trip": "2023-tokyo",
+            "day": "day-05",
+            "startEvent": 416,
+            "endEvent": 500,
+            "textCharacters": 844,
+            "photoOccurrences": 20
+        },
+        {
+            "post": "223643740718",
+            "trip": "2024-us-west",
+            "day": "day-01",
+            "startEvent": 0,
+            "endEvent": 394,
+            "textCharacters": 5289,
+            "photoOccurrences": 35
+        },
+        {
+            "post": "223651418326",
+            "trip": "2024-us-west",
+            "day": "day-01",
+            "startEvent": 0,
+            "endEvent": 645,
+            "textCharacters": 7674,
+            "photoOccurrences": 136
+        },
+        {
+            "post": "223653506284",
+            "trip": "2024-us-west",
+            "day": "day-02",
+            "startEvent": 0,
+            "endEvent": 541,
+            "textCharacters": 6822,
+            "photoOccurrences": 124
+        },
+        {
+            "post": "223657922274",
+            "trip": "2024-us-west",
+            "day": "day-03",
+            "startEvent": 0,
+            "endEvent": 409,
+            "textCharacters": 5206,
+            "photoOccurrences": 70
+        },
+        {
+            "post": "223660192084",
+            "trip": "2024-us-west",
+            "day": "day-04",
+            "startEvent": 0,
+            "endEvent": 472,
+            "textCharacters": 5743,
+            "photoOccurrences": 86
+        },
+        {
+            "post": "223662245694",
+            "trip": "2024-us-west",
+            "day": "day-05",
+            "startEvent": 0,
+            "endEvent": 585,
+            "textCharacters": 7674,
+            "photoOccurrences": 99
+        },
+        {
+            "post": "223663385793",
+            "trip": "2024-us-west",
+            "day": "day-06",
+            "startEvent": 0,
+            "endEvent": 476,
+            "textCharacters": 6128,
+            "photoOccurrences": 79
+        },
+        {
+            "post": "223663954709",
+            "trip": "2024-us-west",
+            "day": "day-07",
+            "startEvent": 0,
+            "endEvent": 315,
+            "textCharacters": 3662,
+            "photoOccurrences": 72
+        },
+        {
+            "post": "223664200940",
+            "trip": "2024-us-west",
+            "day": "day-08",
+            "startEvent": 0,
+            "endEvent": 287,
+            "textCharacters": 3345,
+            "photoOccurrences": 58
+        },
+        {
+            "post": "223664200940",
+            "trip": "2024-us-west",
+            "day": "day-09",
+            "startEvent": 287,
+            "endEvent": 423,
+            "textCharacters": 1496,
+            "photoOccurrences": 28
+        },
+        {
+            "post": "224152297566",
+            "trip": "2025-nordic",
+            "day": "day-01",
+            "startEvent": 0,
+            "endEvent": 105,
+            "textCharacters": 1477,
+            "photoOccurrences": 8
+        },
+        {
+            "post": "224152326415",
+            "trip": "2025-nordic",
+            "day": "day-01",
+            "startEvent": 0,
+            "endEvent": 219,
+            "textCharacters": 1990,
+            "photoOccurrences": 80
+        },
+        {
+            "post": "224152490416",
+            "trip": "2025-nordic",
+            "day": "day-02",
+            "startEvent": 0,
+            "endEvent": 275,
+            "textCharacters": 2700,
+            "photoOccurrences": 89
+        },
+        {
+            "post": "224152545395",
+            "trip": "2025-nordic",
+            "day": "day-03",
+            "startEvent": 0,
+            "endEvent": 336,
+            "textCharacters": 3015,
+            "photoOccurrences": 126
+        },
+        {
+            "post": "224153010393",
+            "trip": "2025-nordic",
+            "day": "day-04",
+            "startEvent": 0,
+            "endEvent": 138,
+            "textCharacters": 1236,
+            "photoOccurrences": 47
+        },
+        {
+            "post": "224153080587",
+            "trip": "2025-nordic",
+            "day": "day-05",
+            "startEvent": 0,
+            "endEvent": 591,
+            "textCharacters": 4826,
+            "photoOccurrences": 235
+        },
+        {
+            "post": "224153173575",
+            "trip": "2025-nordic",
+            "day": "day-06",
+            "startEvent": 0,
+            "endEvent": 372,
+            "textCharacters": 3123,
+            "photoOccurrences": 127
+        },
+        {
+            "post": "224153389478",
+            "trip": "2025-nordic",
+            "day": "day-07",
+            "startEvent": 0,
+            "endEvent": 444,
+            "textCharacters": 3936,
+            "photoOccurrences": 143
+        },
+        {
+            "post": "224153389478",
+            "trip": "2025-nordic",
+            "day": "day-08",
+            "startEvent": 444,
+            "endEvent": 571,
+            "textCharacters": 1156,
+            "photoOccurrences": 43
+        },
+        {
+            "post": "223999648331",
+            "trip": "2025-singapore",
+            "day": "day-01",
+            "startEvent": 0,
+            "endEvent": 149,
+            "textCharacters": 2320,
+            "photoOccurrences": 4
+        },
+        {
+            "post": "224001122838",
+            "trip": "2025-singapore",
+            "day": "day-01",
+            "startEvent": 0,
+            "endEvent": 266,
+            "textCharacters": 2717,
+            "photoOccurrences": 79
+        },
+        {
+            "post": "224003038712",
+            "trip": "2025-singapore",
+            "day": "day-02",
+            "startEvent": 0,
+            "endEvent": 593,
+            "textCharacters": 7211,
+            "photoOccurrences": 103
+        },
+        {
+            "post": "224005067273",
+            "trip": "2025-singapore",
+            "day": "day-03",
+            "startEvent": 0,
+            "endEvent": 658,
+            "textCharacters": 6924,
+            "photoOccurrences": 164
+        },
+        {
+            "post": "224005985700",
+            "trip": "2025-singapore",
+            "day": "day-04",
+            "startEvent": 0,
+            "endEvent": 474,
+            "textCharacters": 4685,
+            "photoOccurrences": 145
+        },
+        {
+            "post": "224010050308",
+            "trip": "2025-singapore",
+            "day": "day-05",
+            "startEvent": 0,
+            "endEvent": 456,
+            "textCharacters": 4955,
+            "photoOccurrences": 146
+        },
+        {
+            "post": "224010050308",
+            "trip": "2025-singapore",
+            "day": "day-06",
+            "startEvent": 456,
+            "endEvent": 573,
+            "textCharacters": 1000,
+            "photoOccurrences": 44
+        },
+        {
+            "post": "223799139110",
+            "trip": "2025-taiwan",
+            "day": "day-01",
+            "startEvent": 0,
+            "endEvent": 172,
+            "textCharacters": 2241,
+            "photoOccurrences": 15
+        },
+        {
+            "post": "223807054590",
+            "trip": "2025-taiwan",
+            "day": "day-01",
+            "startEvent": 0,
+            "endEvent": 601,
+            "textCharacters": 7439,
+            "photoOccurrences": 135
+        },
+        {
+            "post": "223807216067",
+            "trip": "2025-taiwan",
+            "day": "day-02",
+            "startEvent": 0,
+            "endEvent": 638,
+            "textCharacters": 9141,
+            "photoOccurrences": 102
+        },
+        {
+            "post": "223807778141",
+            "trip": "2025-taiwan",
+            "day": "day-03",
+            "startEvent": 0,
+            "endEvent": 482,
+            "textCharacters": 6414,
+            "photoOccurrences": 78
+        },
+        {
+            "post": "223812132163",
+            "trip": "2025-taiwan",
+            "day": "day-04",
+            "startEvent": 0,
+            "endEvent": 781,
+            "textCharacters": 9555,
+            "photoOccurrences": 150
+        },
+        {
+            "post": "223812196363",
+            "trip": "2025-taiwan",
+            "day": "day-05",
+            "startEvent": 0,
+            "endEvent": 397,
+            "textCharacters": 4549,
+            "photoOccurrences": 91
+        },
+        {
+            "post": "224217253989",
+            "trip": "2026-guam",
+            "day": "day-01",
+            "startEvent": 0,
+            "endEvent": 80,
+            "textCharacters": 992,
+            "photoOccurrences": 4
+        },
+        {
+            "post": "224217320624",
+            "trip": "2026-guam",
+            "day": "day-01",
+            "startEvent": 0,
+            "endEvent": 366,
+            "textCharacters": 3971,
+            "photoOccurrences": 85
+        },
+        {
+            "post": "224218897584",
+            "trip": "2026-guam",
+            "day": "day-02",
+            "startEvent": 0,
+            "endEvent": 247,
+            "textCharacters": 2726,
+            "photoOccurrences": 55
+        },
+        {
+            "post": "224218947598",
+            "trip": "2026-guam",
+            "day": "day-03",
+            "startEvent": 0,
+            "endEvent": 372,
+            "textCharacters": 3542,
+            "photoOccurrences": 110
+        },
+        {
+            "post": "224220170201",
+            "trip": "2026-guam",
+            "day": "day-04",
+            "startEvent": 0,
+            "endEvent": 287,
+            "textCharacters": 2339,
+            "photoOccurrences": 101
+        },
+        {
+            "post": "224220170201",
+            "trip": "2026-guam",
+            "day": "day-05",
+            "startEvent": 287,
+            "endEvent": 358,
+            "textCharacters": 683,
+            "photoOccurrences": 23
+        },
+        {
+            "post": "224375583712",
+            "trip": "2026-matsuyama",
+            "day": "day-01",
+            "startEvent": 0,
+            "endEvent": 80,
+            "textCharacters": 956,
+            "photoOccurrences": 14
+        },
+        {
+            "post": "224375596880",
+            "trip": "2026-matsuyama",
+            "day": "day-01",
+            "startEvent": 0,
+            "endEvent": 64,
+            "textCharacters": 648,
+            "photoOccurrences": 13
+        },
+        {
+            "post": "224376815703",
+            "trip": "2026-matsuyama",
+            "day": "day-02",
+            "startEvent": 0,
+            "endEvent": 622,
+            "textCharacters": 5708,
+            "photoOccurrences": 187
+        },
+        {
+            "post": "224377452661",
+            "trip": "2026-matsuyama",
+            "day": "day-03",
+            "startEvent": 0,
+            "endEvent": 783,
+            "textCharacters": 7199,
+            "photoOccurrences": 183
+        },
+        {
+            "post": "224377884393",
+            "trip": "2026-matsuyama",
+            "day": "day-04",
+            "startEvent": 0,
+            "endEvent": 220,
+            "textCharacters": 1899,
+            "photoOccurrences": 69
+        },
+        {
+            "post": "224492040595",
+            "trip": "2026-osaka",
+            "day": "day-01",
+            "startEvent": 0,
+            "endEvent": 78,
+            "textCharacters": 1099,
+            "photoOccurrences": 2
+        },
+        {
+            "post": "224492699880",
+            "trip": "2026-osaka",
+            "day": "day-01",
+            "startEvent": 0,
+            "endEvent": 341,
+            "textCharacters": 3578,
+            "photoOccurrences": 100
+        },
+        {
+            "post": "224509776529",
+            "trip": "2026-osaka",
+            "day": "day-02",
+            "startEvent": 0,
+            "endEvent": 240,
+            "textCharacters": 2519,
+            "photoOccurrences": 73
+        },
+        {
+            "post": "224509879491",
+            "trip": "2026-osaka",
+            "day": "day-03",
+            "startEvent": 0,
+            "endEvent": 280,
+            "textCharacters": 2990,
+            "photoOccurrences": 83
+        },
+        {
+            "post": "224510069650",
+            "trip": "2026-osaka",
+            "day": "day-04",
+            "startEvent": 0,
+            "endEvent": 348,
+            "textCharacters": 3961,
+            "photoOccurrences": 97
+        },
+        {
+            "post": "224510069650",
+            "trip": "2026-osaka",
+            "day": "day-05",
+            "startEvent": 348,
+            "endEvent": 432,
+            "textCharacters": 902,
+            "photoOccurrences": 23
+        },
+        {
+            "post": "224351889030",
+            "trip": "2026-yanbian",
+            "day": "day-01",
+            "startEvent": 0,
+            "endEvent": 50,
+            "textCharacters": 727,
+            "photoOccurrences": 2
+        },
+        {
+            "post": "224351936223",
+            "trip": "2026-yanbian",
+            "day": "day-01",
+            "startEvent": 0,
+            "endEvent": 259,
+            "textCharacters": 2663,
+            "photoOccurrences": 65
+        },
+        {
+            "post": "224353468352",
+            "trip": "2026-yanbian",
+            "day": "day-02",
+            "startEvent": 0,
+            "endEvent": 679,
+            "textCharacters": 7088,
+            "photoOccurrences": 88
+        },
+        {
+            "post": "224354457998",
+            "trip": "2026-yanbian",
+            "day": "day-03",
+            "startEvent": 0,
+            "endEvent": 355,
+            "textCharacters": 3130,
+            "photoOccurrences": 87
+        },
+        {
+            "post": "224354748134",
+            "trip": "2026-yanbian",
+            "day": "day-04",
+            "startEvent": 0,
+            "endEvent": 382,
+            "textCharacters": 3553,
+            "photoOccurrences": 89
+        },
+        {
+            "post": "224354767338",
+            "trip": "2026-yanbian",
+            "day": "day-05",
+            "startEvent": 0,
+            "endEvent": 233,
+            "textCharacters": 2092,
+            "photoOccurrences": 67
+        }
+    ]
+}
