@@ -3,9 +3,9 @@
         "id": "2023-shanghai-2bdc06e9c96500e02e98",
         "tripId": "2023-shanghai",
         "approved": true,
-        "src": "images/trips/2023-shanghai/2bdc06e9c96500e02e98-773.webp",
-        "width": 773,
-        "height": 1031,
+        "src": "images/trips/2023-shanghai/2bdc06e9c96500e02e98-1536.avif",
+        "width": 1536,
+        "height": 2048,
         "variants": [
             {
                 "src": "images/trips/2023-shanghai/2bdc06e9c96500e02e98-320.webp",
@@ -13,9 +13,9 @@
                 "height": 427
             },
             {
-                "src": "images/trips/2023-shanghai/2bdc06e9c96500e02e98-773.webp",
-                "width": 773,
-                "height": 1031
+                "src": "images/trips/2023-shanghai/2bdc06e9c96500e02e98-1536.avif",
+                "width": 1536,
+                "height": 2048
             }
         ],
         "capturedAt": null,
@@ -30,9 +30,9 @@
         "id": "2023-shanghai-7cee91885d0eb18c1bf8",
         "tripId": "2023-shanghai",
         "approved": true,
-        "src": "images/trips/2023-shanghai/7cee91885d0eb18c1bf8-386.webp",
-        "width": 386,
-        "height": 837,
+        "src": "images/trips/2023-shanghai/7cee91885d0eb18c1bf8-602.avif",
+        "width": 602,
+        "height": 1306,
         "variants": [
             {
                 "src": "images/trips/2023-shanghai/7cee91885d0eb18c1bf8-320.webp",
@@ -40,9 +40,9 @@
                 "height": 694
             },
             {
-                "src": "images/trips/2023-shanghai/7cee91885d0eb18c1bf8-386.webp",
-                "width": 386,
-                "height": 837
+                "src": "images/trips/2023-shanghai/7cee91885d0eb18c1bf8-602.avif",
+                "width": 602,
+                "height": 1306
             }
         ],
         "capturedAt": null,
@@ -57,9 +57,9 @@
         "id": "2023-shanghai-5c36711788f2f1b96707",
         "tripId": "2023-shanghai",
         "approved": true,
-        "src": "images/trips/2023-shanghai/5c36711788f2f1b96707-386.webp",
-        "width": 386,
-        "height": 837,
+        "src": "images/trips/2023-shanghai/5c36711788f2f1b96707-602.avif",
+        "width": 602,
+        "height": 1306,
         "variants": [
             {
                 "src": "images/trips/2023-shanghai/5c36711788f2f1b96707-320.webp",
@@ -67,9 +67,9 @@
                 "height": 694
             },
             {
-                "src": "images/trips/2023-shanghai/5c36711788f2f1b96707-386.webp",
-                "width": 386,
-                "height": 837
+                "src": "images/trips/2023-shanghai/5c36711788f2f1b96707-602.avif",
+                "width": 602,
+                "height": 1306
             }
         ],
         "capturedAt": null,
@@ -84,9 +84,9 @@
         "id": "2023-shanghai-a2bce1261cb228ae800e",
         "tripId": "2023-shanghai",
         "approved": true,
-        "src": "images/trips/2023-shanghai/a2bce1261cb228ae800e-386.webp",
-        "width": 386,
-        "height": 1754,
+        "src": "images/trips/2023-shanghai/a2bce1261cb228ae800e-832.avif",
+        "width": 832,
+        "height": 3780,
         "variants": [
             {
                 "src": "images/trips/2023-shanghai/a2bce1261cb228ae800e-320.webp",
@@ -94,9 +94,9 @@
                 "height": 1454
             },
             {
-                "src": "images/trips/2023-shanghai/a2bce1261cb228ae800e-386.webp",
-                "width": 386,
-                "height": 1754
+                "src": "images/trips/2023-shanghai/a2bce1261cb228ae800e-832.avif",
+                "width": 832,
+                "height": 3780
             }
         ],
         "capturedAt": null,
@@ -111,9 +111,9 @@
         "id": "2023-shanghai-d60dcc08615b17409fcc",
         "tripId": "2023-shanghai",
         "approved": true,
-        "src": "images/trips/2023-shanghai/d60dcc08615b17409fcc-386.webp",
-        "width": 386,
-        "height": 967,
+        "src": "images/trips/2023-shanghai/d60dcc08615b17409fcc-1179.avif",
+        "width": 1179,
+        "height": 2955,
         "variants": [
             {
                 "src": "images/trips/2023-shanghai/d60dcc08615b17409fcc-320.webp",
@@ -121,9 +121,9 @@
                 "height": 802
             },
             {
-                "src": "images/trips/2023-shanghai/d60dcc08615b17409fcc-386.webp",
-                "width": 386,
-                "height": 967
+                "src": "images/trips/2023-shanghai/d60dcc08615b17409fcc-1179.avif",
+                "width": 1179,
+                "height": 2955
             }
         ],
         "capturedAt": null,
@@ -138,9 +138,9 @@
         "id": "2023-shanghai-8d44c3ce8de8b0563e9f",
         "tripId": "2023-shanghai",
         "approved": true,
-        "src": "images/trips/2023-shanghai/8d44c3ce8de8b0563e9f-386.webp",
-        "width": 386,
-        "height": 1222,
+        "src": "images/trips/2023-shanghai/8d44c3ce8de8b0563e9f-948.avif",
+        "width": 948,
+        "height": 3000,
         "variants": [
             {
                 "src": "images/trips/2023-shanghai/8d44c3ce8de8b0563e9f-320.webp",
@@ -148,9 +148,9 @@
                 "height": 1013
             },
             {
-                "src": "images/trips/2023-shanghai/8d44c3ce8de8b0563e9f-386.webp",
-                "width": 386,
-                "height": 1222
+                "src": "images/trips/2023-shanghai/8d44c3ce8de8b0563e9f-948.avif",
+                "width": 948,
+                "height": 3000
             }
         ],
         "capturedAt": null,
@@ -165,9 +165,9 @@
         "id": "2023-shanghai-39b23fd986c9c39c3b78",
         "tripId": "2023-shanghai",
         "approved": true,
-        "src": "images/trips/2023-shanghai/39b23fd986c9c39c3b78-773.webp",
-        "width": 773,
-        "height": 2794,
+        "src": "images/trips/2023-shanghai/39b23fd986c9c39c3b78-830.avif",
+        "width": 830,
+        "height": 3000,
         "variants": [
             {
                 "src": "images/trips/2023-shanghai/39b23fd986c9c39c3b78-320.webp",
@@ -175,9 +175,9 @@
                 "height": 1157
             },
             {
-                "src": "images/trips/2023-shanghai/39b23fd986c9c39c3b78-773.webp",
-                "width": 773,
-                "height": 2794
+                "src": "images/trips/2023-shanghai/39b23fd986c9c39c3b78-830.avif",
+                "width": 830,
+                "height": 3000
             }
         ],
         "capturedAt": null,
@@ -219,9 +219,9 @@
         "id": "2023-shanghai-c51c5099d1833fb428a6",
         "tripId": "2023-shanghai",
         "approved": true,
-        "src": "images/trips/2023-shanghai/c51c5099d1833fb428a6-773.webp",
-        "width": 773,
-        "height": 404,
+        "src": "images/trips/2023-shanghai/c51c5099d1833fb428a6-1920.avif",
+        "width": 1920,
+        "height": 1004,
         "variants": [
             {
                 "src": "images/trips/2023-shanghai/c51c5099d1833fb428a6-320.webp",
@@ -229,9 +229,9 @@
                 "height": 167
             },
             {
-                "src": "images/trips/2023-shanghai/c51c5099d1833fb428a6-773.webp",
-                "width": 773,
-                "height": 404
+                "src": "images/trips/2023-shanghai/c51c5099d1833fb428a6-1920.avif",
+                "width": 1920,
+                "height": 1004
             }
         ],
         "capturedAt": null,
@@ -268,9 +268,9 @@
         "id": "2023-shanghai-a5693b2a4d3b16c68e8b",
         "tripId": "2023-shanghai",
         "approved": true,
-        "src": "images/trips/2023-shanghai/a5693b2a4d3b16c68e8b-386.webp",
-        "width": 386,
-        "height": 1164,
+        "src": "images/trips/2023-shanghai/a5693b2a4d3b16c68e8b-995.avif",
+        "width": 995,
+        "height": 3000,
         "variants": [
             {
                 "src": "images/trips/2023-shanghai/a5693b2a4d3b16c68e8b-320.webp",
@@ -278,9 +278,9 @@
                 "height": 965
             },
             {
-                "src": "images/trips/2023-shanghai/a5693b2a4d3b16c68e8b-386.webp",
-                "width": 386,
-                "height": 1164
+                "src": "images/trips/2023-shanghai/a5693b2a4d3b16c68e8b-995.avif",
+                "width": 995,
+                "height": 3000
             }
         ],
         "capturedAt": null,
@@ -295,9 +295,9 @@
         "id": "2023-shanghai-f28c8324ecc6b2bbfcb8",
         "tripId": "2023-shanghai",
         "approved": true,
-        "src": "images/trips/2023-shanghai/f28c8324ecc6b2bbfcb8-386.webp",
-        "width": 386,
-        "height": 1067,
+        "src": "images/trips/2023-shanghai/f28c8324ecc6b2bbfcb8-1179.avif",
+        "width": 1179,
+        "height": 3258,
         "variants": [
             {
                 "src": "images/trips/2023-shanghai/f28c8324ecc6b2bbfcb8-320.webp",
@@ -305,9 +305,9 @@
                 "height": 885
             },
             {
-                "src": "images/trips/2023-shanghai/f28c8324ecc6b2bbfcb8-386.webp",
-                "width": 386,
-                "height": 1067
+                "src": "images/trips/2023-shanghai/f28c8324ecc6b2bbfcb8-1179.avif",
+                "width": 1179,
+                "height": 3258
             }
         ],
         "capturedAt": null,
@@ -322,9 +322,9 @@
         "id": "2023-shanghai-6cf2f9c540a9295f3349",
         "tripId": "2023-shanghai",
         "approved": true,
-        "src": "images/trips/2023-shanghai/6cf2f9c540a9295f3349-773.webp",
-        "width": 773,
-        "height": 1250,
+        "src": "images/trips/2023-shanghai/6cf2f9c540a9295f3349-1116.avif",
+        "width": 1116,
+        "height": 1804,
         "variants": [
             {
                 "src": "images/trips/2023-shanghai/6cf2f9c540a9295f3349-320.webp",
@@ -332,9 +332,9 @@
                 "height": 517
             },
             {
-                "src": "images/trips/2023-shanghai/6cf2f9c540a9295f3349-773.webp",
-                "width": 773,
-                "height": 1250
+                "src": "images/trips/2023-shanghai/6cf2f9c540a9295f3349-1116.avif",
+                "width": 1116,
+                "height": 1804
             }
         ],
         "capturedAt": null,
@@ -457,9 +457,9 @@
         "id": "2023-shanghai-d617d26e21eb9d3fa9eb",
         "tripId": "2023-shanghai",
         "approved": true,
-        "src": "images/trips/2023-shanghai/d617d26e21eb9d3fa9eb-386.webp",
-        "width": 386,
-        "height": 290,
+        "src": "images/trips/2023-shanghai/d617d26e21eb9d3fa9eb-1024.avif",
+        "width": 1024,
+        "height": 768,
         "variants": [
             {
                 "src": "images/trips/2023-shanghai/d617d26e21eb9d3fa9eb-320.webp",
@@ -467,9 +467,9 @@
                 "height": 240
             },
             {
-                "src": "images/trips/2023-shanghai/d617d26e21eb9d3fa9eb-386.webp",
-                "width": 386,
-                "height": 290
+                "src": "images/trips/2023-shanghai/d617d26e21eb9d3fa9eb-1024.avif",
+                "width": 1024,
+                "height": 768
             }
         ],
         "capturedAt": null,
@@ -484,9 +484,9 @@
         "id": "2023-shanghai-988496e9d30c36a281c7",
         "tripId": "2023-shanghai",
         "approved": true,
-        "src": "images/trips/2023-shanghai/988496e9d30c36a281c7-386.webp",
-        "width": 386,
-        "height": 290,
+        "src": "images/trips/2023-shanghai/988496e9d30c36a281c7-1024.avif",
+        "width": 1024,
+        "height": 768,
         "variants": [
             {
                 "src": "images/trips/2023-shanghai/988496e9d30c36a281c7-320.webp",
@@ -494,9 +494,9 @@
                 "height": 240
             },
             {
-                "src": "images/trips/2023-shanghai/988496e9d30c36a281c7-386.webp",
-                "width": 386,
-                "height": 290
+                "src": "images/trips/2023-shanghai/988496e9d30c36a281c7-1024.avif",
+                "width": 1024,
+                "height": 768
             }
         ],
         "capturedAt": null,
@@ -538,9 +538,9 @@
         "id": "2023-shanghai-601ee6abba33a78dad72",
         "tripId": "2023-shanghai",
         "approved": true,
-        "src": "images/trips/2023-shanghai/601ee6abba33a78dad72-773.webp",
-        "width": 773,
-        "height": 580,
+        "src": "images/trips/2023-shanghai/601ee6abba33a78dad72-1024.avif",
+        "width": 1024,
+        "height": 768,
         "variants": [
             {
                 "src": "images/trips/2023-shanghai/601ee6abba33a78dad72-320.webp",
@@ -548,9 +548,9 @@
                 "height": 240
             },
             {
-                "src": "images/trips/2023-shanghai/601ee6abba33a78dad72-773.webp",
-                "width": 773,
-                "height": 580
+                "src": "images/trips/2023-shanghai/601ee6abba33a78dad72-1024.avif",
+                "width": 1024,
+                "height": 768
             }
         ],
         "capturedAt": null,
@@ -646,9 +646,9 @@
         "id": "2023-shanghai-4764e7c143f2456824c5",
         "tripId": "2023-shanghai",
         "approved": true,
-        "src": "images/trips/2023-shanghai/4764e7c143f2456824c5-773.webp",
-        "width": 773,
-        "height": 580,
+        "src": "images/trips/2023-shanghai/4764e7c143f2456824c5-1024.avif",
+        "width": 1024,
+        "height": 768,
         "variants": [
             {
                 "src": "images/trips/2023-shanghai/4764e7c143f2456824c5-320.webp",
@@ -656,9 +656,9 @@
                 "height": 240
             },
             {
-                "src": "images/trips/2023-shanghai/4764e7c143f2456824c5-773.webp",
-                "width": 773,
-                "height": 580
+                "src": "images/trips/2023-shanghai/4764e7c143f2456824c5-1024.avif",
+                "width": 1024,
+                "height": 768
             }
         ],
         "capturedAt": null,
@@ -997,9 +997,9 @@
         "id": "2023-shanghai-ba85bf20cc760aa3ab4b",
         "tripId": "2023-shanghai",
         "approved": true,
-        "src": "images/trips/2023-shanghai/ba85bf20cc760aa3ab4b-386.webp",
-        "width": 386,
-        "height": 515,
+        "src": "images/trips/2023-shanghai/ba85bf20cc760aa3ab4b-768.avif",
+        "width": 768,
+        "height": 1024,
         "variants": [
             {
                 "src": "images/trips/2023-shanghai/ba85bf20cc760aa3ab4b-320.webp",
@@ -1007,9 +1007,9 @@
                 "height": 427
             },
             {
-                "src": "images/trips/2023-shanghai/ba85bf20cc760aa3ab4b-386.webp",
-                "width": 386,
-                "height": 515
+                "src": "images/trips/2023-shanghai/ba85bf20cc760aa3ab4b-768.avif",
+                "width": 768,
+                "height": 1024
             }
         ],
         "capturedAt": null,
@@ -1024,9 +1024,9 @@
         "id": "2023-shanghai-f973d27b1baec5a7f743",
         "tripId": "2023-shanghai",
         "approved": true,
-        "src": "images/trips/2023-shanghai/f973d27b1baec5a7f743-386.webp",
-        "width": 386,
-        "height": 515,
+        "src": "images/trips/2023-shanghai/f973d27b1baec5a7f743-768.avif",
+        "width": 768,
+        "height": 1024,
         "variants": [
             {
                 "src": "images/trips/2023-shanghai/f973d27b1baec5a7f743-320.webp",
@@ -1034,9 +1034,9 @@
                 "height": 427
             },
             {
-                "src": "images/trips/2023-shanghai/f973d27b1baec5a7f743-386.webp",
-                "width": 386,
-                "height": 515
+                "src": "images/trips/2023-shanghai/f973d27b1baec5a7f743-768.avif",
+                "width": 768,
+                "height": 1024
             }
         ],
         "capturedAt": null,
@@ -1051,9 +1051,9 @@
         "id": "2023-shanghai-1e317b0e0802173353d6",
         "tripId": "2023-shanghai",
         "approved": true,
-        "src": "images/trips/2023-shanghai/1e317b0e0802173353d6-386.webp",
-        "width": 386,
-        "height": 515,
+        "src": "images/trips/2023-shanghai/1e317b0e0802173353d6-768.avif",
+        "width": 768,
+        "height": 1024,
         "variants": [
             {
                 "src": "images/trips/2023-shanghai/1e317b0e0802173353d6-320.webp",
@@ -1061,9 +1061,9 @@
                 "height": 427
             },
             {
-                "src": "images/trips/2023-shanghai/1e317b0e0802173353d6-386.webp",
-                "width": 386,
-                "height": 515
+                "src": "images/trips/2023-shanghai/1e317b0e0802173353d6-768.avif",
+                "width": 768,
+                "height": 1024
             }
         ],
         "capturedAt": null,
@@ -1078,9 +1078,9 @@
         "id": "2023-shanghai-230cbb312cd3a577a8fc",
         "tripId": "2023-shanghai",
         "approved": true,
-        "src": "images/trips/2023-shanghai/230cbb312cd3a577a8fc-386.webp",
-        "width": 386,
-        "height": 515,
+        "src": "images/trips/2023-shanghai/230cbb312cd3a577a8fc-768.avif",
+        "width": 768,
+        "height": 1024,
         "variants": [
             {
                 "src": "images/trips/2023-shanghai/230cbb312cd3a577a8fc-320.webp",
@@ -1088,9 +1088,9 @@
                 "height": 427
             },
             {
-                "src": "images/trips/2023-shanghai/230cbb312cd3a577a8fc-386.webp",
-                "width": 386,
-                "height": 515
+                "src": "images/trips/2023-shanghai/230cbb312cd3a577a8fc-768.avif",
+                "width": 768,
+                "height": 1024
             }
         ],
         "capturedAt": null,
@@ -1105,9 +1105,9 @@
         "id": "2023-shanghai-26fca28a393d6cfed5ad",
         "tripId": "2023-shanghai",
         "approved": true,
-        "src": "images/trips/2023-shanghai/26fca28a393d6cfed5ad-386.webp",
-        "width": 386,
-        "height": 515,
+        "src": "images/trips/2023-shanghai/26fca28a393d6cfed5ad-768.avif",
+        "width": 768,
+        "height": 1024,
         "variants": [
             {
                 "src": "images/trips/2023-shanghai/26fca28a393d6cfed5ad-320.webp",
@@ -1115,9 +1115,9 @@
                 "height": 427
             },
             {
-                "src": "images/trips/2023-shanghai/26fca28a393d6cfed5ad-386.webp",
-                "width": 386,
-                "height": 515
+                "src": "images/trips/2023-shanghai/26fca28a393d6cfed5ad-768.avif",
+                "width": 768,
+                "height": 1024
             }
         ],
         "capturedAt": null,
@@ -1132,9 +1132,9 @@
         "id": "2023-shanghai-59c1aaba66e359a5bfe6",
         "tripId": "2023-shanghai",
         "approved": true,
-        "src": "images/trips/2023-shanghai/59c1aaba66e359a5bfe6-386.webp",
-        "width": 386,
-        "height": 515,
+        "src": "images/trips/2023-shanghai/59c1aaba66e359a5bfe6-768.avif",
+        "width": 768,
+        "height": 1024,
         "variants": [
             {
                 "src": "images/trips/2023-shanghai/59c1aaba66e359a5bfe6-320.webp",
@@ -1142,9 +1142,9 @@
                 "height": 427
             },
             {
-                "src": "images/trips/2023-shanghai/59c1aaba66e359a5bfe6-386.webp",
-                "width": 386,
-                "height": 515
+                "src": "images/trips/2023-shanghai/59c1aaba66e359a5bfe6-768.avif",
+                "width": 768,
+                "height": 1024
             }
         ],
         "capturedAt": null,
@@ -1159,9 +1159,9 @@
         "id": "2023-shanghai-34dd7182d00d75335b75",
         "tripId": "2023-shanghai",
         "approved": true,
-        "src": "images/trips/2023-shanghai/34dd7182d00d75335b75-386.webp",
-        "width": 386,
-        "height": 515,
+        "src": "images/trips/2023-shanghai/34dd7182d00d75335b75-768.avif",
+        "width": 768,
+        "height": 1024,
         "variants": [
             {
                 "src": "images/trips/2023-shanghai/34dd7182d00d75335b75-320.webp",
@@ -1169,9 +1169,9 @@
                 "height": 427
             },
             {
-                "src": "images/trips/2023-shanghai/34dd7182d00d75335b75-386.webp",
-                "width": 386,
-                "height": 515
+                "src": "images/trips/2023-shanghai/34dd7182d00d75335b75-768.avif",
+                "width": 768,
+                "height": 1024
             }
         ],
         "capturedAt": null,
@@ -1213,9 +1213,9 @@
         "id": "2023-shanghai-24b17ad9644b5e9adc1a",
         "tripId": "2023-shanghai",
         "approved": true,
-        "src": "images/trips/2023-shanghai/24b17ad9644b5e9adc1a-386.webp",
-        "width": 386,
-        "height": 515,
+        "src": "images/trips/2023-shanghai/24b17ad9644b5e9adc1a-768.avif",
+        "width": 768,
+        "height": 1024,
         "variants": [
             {
                 "src": "images/trips/2023-shanghai/24b17ad9644b5e9adc1a-320.webp",
@@ -1223,9 +1223,9 @@
                 "height": 427
             },
             {
-                "src": "images/trips/2023-shanghai/24b17ad9644b5e9adc1a-386.webp",
-                "width": 386,
-                "height": 515
+                "src": "images/trips/2023-shanghai/24b17ad9644b5e9adc1a-768.avif",
+                "width": 768,
+                "height": 1024
             }
         ],
         "capturedAt": null,
@@ -1240,9 +1240,9 @@
         "id": "2023-shanghai-c56282b67ef676e2b484",
         "tripId": "2023-shanghai",
         "approved": true,
-        "src": "images/trips/2023-shanghai/c56282b67ef676e2b484-386.webp",
-        "width": 386,
-        "height": 515,
+        "src": "images/trips/2023-shanghai/c56282b67ef676e2b484-768.avif",
+        "width": 768,
+        "height": 1024,
         "variants": [
             {
                 "src": "images/trips/2023-shanghai/c56282b67ef676e2b484-320.webp",
@@ -1250,9 +1250,9 @@
                 "height": 427
             },
             {
-                "src": "images/trips/2023-shanghai/c56282b67ef676e2b484-386.webp",
-                "width": 386,
-                "height": 515
+                "src": "images/trips/2023-shanghai/c56282b67ef676e2b484-768.avif",
+                "width": 768,
+                "height": 1024
             }
         ],
         "capturedAt": null,
@@ -1267,9 +1267,9 @@
         "id": "2023-shanghai-000ec7f1127c5aa85bef",
         "tripId": "2023-shanghai",
         "approved": true,
-        "src": "images/trips/2023-shanghai/000ec7f1127c5aa85bef-773.webp",
-        "width": 773,
-        "height": 1760,
+        "src": "images/trips/2023-shanghai/000ec7f1127c5aa85bef-788.avif",
+        "width": 788,
+        "height": 1794,
         "variants": [
             {
                 "src": "images/trips/2023-shanghai/000ec7f1127c5aa85bef-320.webp",
@@ -1277,9 +1277,9 @@
                 "height": 729
             },
             {
-                "src": "images/trips/2023-shanghai/000ec7f1127c5aa85bef-773.webp",
-                "width": 773,
-                "height": 1760
+                "src": "images/trips/2023-shanghai/000ec7f1127c5aa85bef-788.avif",
+                "width": 788,
+                "height": 1794
             }
         ],
         "capturedAt": null,
@@ -1294,9 +1294,9 @@
         "id": "2023-shanghai-b3b90a8c3a0a7c2f282b",
         "tripId": "2023-shanghai",
         "approved": true,
-        "src": "images/trips/2023-shanghai/b3b90a8c3a0a7c2f282b-386.webp",
-        "width": 386,
-        "height": 515,
+        "src": "images/trips/2023-shanghai/b3b90a8c3a0a7c2f282b-768.avif",
+        "width": 768,
+        "height": 1024,
         "variants": [
             {
                 "src": "images/trips/2023-shanghai/b3b90a8c3a0a7c2f282b-320.webp",
@@ -1304,9 +1304,9 @@
                 "height": 427
             },
             {
-                "src": "images/trips/2023-shanghai/b3b90a8c3a0a7c2f282b-386.webp",
-                "width": 386,
-                "height": 515
+                "src": "images/trips/2023-shanghai/b3b90a8c3a0a7c2f282b-768.avif",
+                "width": 768,
+                "height": 1024
             }
         ],
         "capturedAt": null,
@@ -1321,9 +1321,9 @@
         "id": "2023-shanghai-6f9ebbe386d748022ef2",
         "tripId": "2023-shanghai",
         "approved": true,
-        "src": "images/trips/2023-shanghai/6f9ebbe386d748022ef2-386.webp",
-        "width": 386,
-        "height": 515,
+        "src": "images/trips/2023-shanghai/6f9ebbe386d748022ef2-768.avif",
+        "width": 768,
+        "height": 1024,
         "variants": [
             {
                 "src": "images/trips/2023-shanghai/6f9ebbe386d748022ef2-320.webp",
@@ -1331,9 +1331,9 @@
                 "height": 427
             },
             {
-                "src": "images/trips/2023-shanghai/6f9ebbe386d748022ef2-386.webp",
-                "width": 386,
-                "height": 515
+                "src": "images/trips/2023-shanghai/6f9ebbe386d748022ef2-768.avif",
+                "width": 768,
+                "height": 1024
             }
         ],
         "capturedAt": null,
@@ -1429,9 +1429,9 @@
         "id": "2023-shanghai-d3d8a3dab8a76f73cd68",
         "tripId": "2023-shanghai",
         "approved": true,
-        "src": "images/trips/2023-shanghai/d3d8a3dab8a76f73cd68-386.webp",
-        "width": 386,
-        "height": 290,
+        "src": "images/trips/2023-shanghai/d3d8a3dab8a76f73cd68-1024.avif",
+        "width": 1024,
+        "height": 768,
         "variants": [
             {
                 "src": "images/trips/2023-shanghai/d3d8a3dab8a76f73cd68-320.webp",
@@ -1439,9 +1439,9 @@
                 "height": 240
             },
             {
-                "src": "images/trips/2023-shanghai/d3d8a3dab8a76f73cd68-386.webp",
-                "width": 386,
-                "height": 290
+                "src": "images/trips/2023-shanghai/d3d8a3dab8a76f73cd68-1024.avif",
+                "width": 1024,
+                "height": 768
             }
         ],
         "capturedAt": null,
@@ -1456,9 +1456,9 @@
         "id": "2023-shanghai-7c8c8635c82544bb0a05",
         "tripId": "2023-shanghai",
         "approved": true,
-        "src": "images/trips/2023-shanghai/7c8c8635c82544bb0a05-386.webp",
-        "width": 386,
-        "height": 290,
+        "src": "images/trips/2023-shanghai/7c8c8635c82544bb0a05-1024.avif",
+        "width": 1024,
+        "height": 768,
         "variants": [
             {
                 "src": "images/trips/2023-shanghai/7c8c8635c82544bb0a05-320.webp",
@@ -1466,9 +1466,9 @@
                 "height": 240
             },
             {
-                "src": "images/trips/2023-shanghai/7c8c8635c82544bb0a05-386.webp",
-                "width": 386,
-                "height": 290
+                "src": "images/trips/2023-shanghai/7c8c8635c82544bb0a05-1024.avif",
+                "width": 1024,
+                "height": 768
             }
         ],
         "capturedAt": null,
@@ -1483,9 +1483,9 @@
         "id": "2023-shanghai-9a2ea8ecc11eac581cd1",
         "tripId": "2023-shanghai",
         "approved": true,
-        "src": "images/trips/2023-shanghai/9a2ea8ecc11eac581cd1-386.webp",
-        "width": 386,
-        "height": 515,
+        "src": "images/trips/2023-shanghai/9a2ea8ecc11eac581cd1-768.avif",
+        "width": 768,
+        "height": 1024,
         "variants": [
             {
                 "src": "images/trips/2023-shanghai/9a2ea8ecc11eac581cd1-320.webp",
@@ -1493,9 +1493,9 @@
                 "height": 427
             },
             {
-                "src": "images/trips/2023-shanghai/9a2ea8ecc11eac581cd1-386.webp",
-                "width": 386,
-                "height": 515
+                "src": "images/trips/2023-shanghai/9a2ea8ecc11eac581cd1-768.avif",
+                "width": 768,
+                "height": 1024
             }
         ],
         "capturedAt": null,
@@ -1510,9 +1510,9 @@
         "id": "2023-shanghai-e0ddd9795f8281b43f18",
         "tripId": "2023-shanghai",
         "approved": true,
-        "src": "images/trips/2023-shanghai/e0ddd9795f8281b43f18-386.webp",
-        "width": 386,
-        "height": 515,
+        "src": "images/trips/2023-shanghai/e0ddd9795f8281b43f18-768.avif",
+        "width": 768,
+        "height": 1024,
         "variants": [
             {
                 "src": "images/trips/2023-shanghai/e0ddd9795f8281b43f18-320.webp",
@@ -1520,9 +1520,9 @@
                 "height": 427
             },
             {
-                "src": "images/trips/2023-shanghai/e0ddd9795f8281b43f18-386.webp",
-                "width": 386,
-                "height": 515
+                "src": "images/trips/2023-shanghai/e0ddd9795f8281b43f18-768.avif",
+                "width": 768,
+                "height": 1024
             }
         ],
         "capturedAt": null,
@@ -1564,9 +1564,9 @@
         "id": "2023-shanghai-78977692c40e6175e0b7",
         "tripId": "2023-shanghai",
         "approved": true,
-        "src": "images/trips/2023-shanghai/78977692c40e6175e0b7-386.webp",
-        "width": 386,
-        "height": 515,
+        "src": "images/trips/2023-shanghai/78977692c40e6175e0b7-768.avif",
+        "width": 768,
+        "height": 1024,
         "variants": [
             {
                 "src": "images/trips/2023-shanghai/78977692c40e6175e0b7-320.webp",
@@ -1574,9 +1574,9 @@
                 "height": 427
             },
             {
-                "src": "images/trips/2023-shanghai/78977692c40e6175e0b7-386.webp",
-                "width": 386,
-                "height": 515
+                "src": "images/trips/2023-shanghai/78977692c40e6175e0b7-768.avif",
+                "width": 768,
+                "height": 1024
             }
         ],
         "capturedAt": null,
@@ -1591,9 +1591,9 @@
         "id": "2023-shanghai-7a3d8a4990c02b598da0",
         "tripId": "2023-shanghai",
         "approved": true,
-        "src": "images/trips/2023-shanghai/7a3d8a4990c02b598da0-386.webp",
-        "width": 386,
-        "height": 515,
+        "src": "images/trips/2023-shanghai/7a3d8a4990c02b598da0-768.avif",
+        "width": 768,
+        "height": 1024,
         "variants": [
             {
                 "src": "images/trips/2023-shanghai/7a3d8a4990c02b598da0-320.webp",
@@ -1601,9 +1601,9 @@
                 "height": 427
             },
             {
-                "src": "images/trips/2023-shanghai/7a3d8a4990c02b598da0-386.webp",
-                "width": 386,
-                "height": 515
+                "src": "images/trips/2023-shanghai/7a3d8a4990c02b598da0-768.avif",
+                "width": 768,
+                "height": 1024
             }
         ],
         "capturedAt": null,
@@ -1618,9 +1618,9 @@
         "id": "2023-shanghai-e6c20dd1703ca135b39d",
         "tripId": "2023-shanghai",
         "approved": true,
-        "src": "images/trips/2023-shanghai/e6c20dd1703ca135b39d-386.webp",
-        "width": 386,
-        "height": 515,
+        "src": "images/trips/2023-shanghai/e6c20dd1703ca135b39d-768.avif",
+        "width": 768,
+        "height": 1024,
         "variants": [
             {
                 "src": "images/trips/2023-shanghai/e6c20dd1703ca135b39d-320.webp",
@@ -1628,9 +1628,9 @@
                 "height": 427
             },
             {
-                "src": "images/trips/2023-shanghai/e6c20dd1703ca135b39d-386.webp",
-                "width": 386,
-                "height": 515
+                "src": "images/trips/2023-shanghai/e6c20dd1703ca135b39d-768.avif",
+                "width": 768,
+                "height": 1024
             }
         ],
         "capturedAt": null,
@@ -1699,9 +1699,9 @@
         "id": "2023-shanghai-4027343fc1bee67f2c2e",
         "tripId": "2023-shanghai",
         "approved": true,
-        "src": "images/trips/2023-shanghai/4027343fc1bee67f2c2e-386.webp",
-        "width": 386,
-        "height": 515,
+        "src": "images/trips/2023-shanghai/4027343fc1bee67f2c2e-768.avif",
+        "width": 768,
+        "height": 1024,
         "variants": [
             {
                 "src": "images/trips/2023-shanghai/4027343fc1bee67f2c2e-320.webp",
@@ -1709,9 +1709,9 @@
                 "height": 427
             },
             {
-                "src": "images/trips/2023-shanghai/4027343fc1bee67f2c2e-386.webp",
-                "width": 386,
-                "height": 515
+                "src": "images/trips/2023-shanghai/4027343fc1bee67f2c2e-768.avif",
+                "width": 768,
+                "height": 1024
             }
         ],
         "capturedAt": null,
@@ -1726,9 +1726,9 @@
         "id": "2023-shanghai-b78553fa5ad2233666c3",
         "tripId": "2023-shanghai",
         "approved": true,
-        "src": "images/trips/2023-shanghai/b78553fa5ad2233666c3-386.webp",
-        "width": 386,
-        "height": 515,
+        "src": "images/trips/2023-shanghai/b78553fa5ad2233666c3-768.avif",
+        "width": 768,
+        "height": 1024,
         "variants": [
             {
                 "src": "images/trips/2023-shanghai/b78553fa5ad2233666c3-320.webp",
@@ -1736,9 +1736,9 @@
                 "height": 427
             },
             {
-                "src": "images/trips/2023-shanghai/b78553fa5ad2233666c3-386.webp",
-                "width": 386,
-                "height": 515
+                "src": "images/trips/2023-shanghai/b78553fa5ad2233666c3-768.avif",
+                "width": 768,
+                "height": 1024
             }
         ],
         "capturedAt": null,
@@ -1753,9 +1753,9 @@
         "id": "2023-shanghai-6bfee8723edda5dfefda",
         "tripId": "2023-shanghai",
         "approved": true,
-        "src": "images/trips/2023-shanghai/6bfee8723edda5dfefda-386.webp",
-        "width": 386,
-        "height": 515,
+        "src": "images/trips/2023-shanghai/6bfee8723edda5dfefda-768.avif",
+        "width": 768,
+        "height": 1024,
         "variants": [
             {
                 "src": "images/trips/2023-shanghai/6bfee8723edda5dfefda-320.webp",
@@ -1763,9 +1763,9 @@
                 "height": 427
             },
             {
-                "src": "images/trips/2023-shanghai/6bfee8723edda5dfefda-386.webp",
-                "width": 386,
-                "height": 515
+                "src": "images/trips/2023-shanghai/6bfee8723edda5dfefda-768.avif",
+                "width": 768,
+                "height": 1024
             }
         ],
         "capturedAt": null,
@@ -1915,9 +1915,9 @@
         "id": "2023-shanghai-813b044a51bdcebd01d8",
         "tripId": "2023-shanghai",
         "approved": true,
-        "src": "images/trips/2023-shanghai/813b044a51bdcebd01d8-773.webp",
-        "width": 773,
-        "height": 580,
+        "src": "images/trips/2023-shanghai/813b044a51bdcebd01d8-1024.avif",
+        "width": 1024,
+        "height": 768,
         "variants": [
             {
                 "src": "images/trips/2023-shanghai/813b044a51bdcebd01d8-320.webp",
@@ -1925,9 +1925,9 @@
                 "height": 240
             },
             {
-                "src": "images/trips/2023-shanghai/813b044a51bdcebd01d8-773.webp",
-                "width": 773,
-                "height": 580
+                "src": "images/trips/2023-shanghai/813b044a51bdcebd01d8-1024.avif",
+                "width": 1024,
+                "height": 768
             }
         ],
         "capturedAt": null,
@@ -1996,9 +1996,9 @@
         "id": "2023-shanghai-0f5a68cf5aa359848e36",
         "tripId": "2023-shanghai",
         "approved": true,
-        "src": "images/trips/2023-shanghai/0f5a68cf5aa359848e36-773.webp",
-        "width": 773,
-        "height": 580,
+        "src": "images/trips/2023-shanghai/0f5a68cf5aa359848e36-1024.avif",
+        "width": 1024,
+        "height": 768,
         "variants": [
             {
                 "src": "images/trips/2023-shanghai/0f5a68cf5aa359848e36-320.webp",
@@ -2006,9 +2006,9 @@
                 "height": 240
             },
             {
-                "src": "images/trips/2023-shanghai/0f5a68cf5aa359848e36-773.webp",
-                "width": 773,
-                "height": 580
+                "src": "images/trips/2023-shanghai/0f5a68cf5aa359848e36-1024.avif",
+                "width": 1024,
+                "height": 768
             }
         ],
         "capturedAt": null,
@@ -2050,9 +2050,9 @@
         "id": "2023-shanghai-689dfd3085ea2807480d",
         "tripId": "2023-shanghai",
         "approved": true,
-        "src": "images/trips/2023-shanghai/689dfd3085ea2807480d-386.webp",
-        "width": 386,
-        "height": 515,
+        "src": "images/trips/2023-shanghai/689dfd3085ea2807480d-768.avif",
+        "width": 768,
+        "height": 1024,
         "variants": [
             {
                 "src": "images/trips/2023-shanghai/689dfd3085ea2807480d-320.webp",
@@ -2060,9 +2060,9 @@
                 "height": 427
             },
             {
-                "src": "images/trips/2023-shanghai/689dfd3085ea2807480d-386.webp",
-                "width": 386,
-                "height": 515
+                "src": "images/trips/2023-shanghai/689dfd3085ea2807480d-768.avif",
+                "width": 768,
+                "height": 1024
             }
         ],
         "capturedAt": null,
@@ -2077,9 +2077,9 @@
         "id": "2023-shanghai-4bd3d301955048122290",
         "tripId": "2023-shanghai",
         "approved": true,
-        "src": "images/trips/2023-shanghai/4bd3d301955048122290-386.webp",
-        "width": 386,
-        "height": 515,
+        "src": "images/trips/2023-shanghai/4bd3d301955048122290-768.avif",
+        "width": 768,
+        "height": 1024,
         "variants": [
             {
                 "src": "images/trips/2023-shanghai/4bd3d301955048122290-320.webp",
@@ -2087,9 +2087,9 @@
                 "height": 427
             },
             {
-                "src": "images/trips/2023-shanghai/4bd3d301955048122290-386.webp",
-                "width": 386,
-                "height": 515
+                "src": "images/trips/2023-shanghai/4bd3d301955048122290-768.avif",
+                "width": 768,
+                "height": 1024
             }
         ],
         "capturedAt": null,
@@ -2212,9 +2212,9 @@
         "id": "2023-shanghai-0a40fe882a9ec014ff46",
         "tripId": "2023-shanghai",
         "approved": true,
-        "src": "images/trips/2023-shanghai/0a40fe882a9ec014ff46-773.webp",
-        "width": 773,
-        "height": 580,
+        "src": "images/trips/2023-shanghai/0a40fe882a9ec014ff46-1024.avif",
+        "width": 1024,
+        "height": 768,
         "variants": [
             {
                 "src": "images/trips/2023-shanghai/0a40fe882a9ec014ff46-320.webp",
@@ -2222,9 +2222,9 @@
                 "height": 240
             },
             {
-                "src": "images/trips/2023-shanghai/0a40fe882a9ec014ff46-773.webp",
-                "width": 773,
-                "height": 580
+                "src": "images/trips/2023-shanghai/0a40fe882a9ec014ff46-1024.avif",
+                "width": 1024,
+                "height": 768
             }
         ],
         "capturedAt": null,
@@ -2239,9 +2239,9 @@
         "id": "2023-shanghai-6b5e5f4f4bc84ce2dfa1",
         "tripId": "2023-shanghai",
         "approved": true,
-        "src": "images/trips/2023-shanghai/6b5e5f4f4bc84ce2dfa1-773.webp",
-        "width": 773,
-        "height": 580,
+        "src": "images/trips/2023-shanghai/6b5e5f4f4bc84ce2dfa1-1024.avif",
+        "width": 1024,
+        "height": 768,
         "variants": [
             {
                 "src": "images/trips/2023-shanghai/6b5e5f4f4bc84ce2dfa1-320.webp",
@@ -2249,9 +2249,9 @@
                 "height": 240
             },
             {
-                "src": "images/trips/2023-shanghai/6b5e5f4f4bc84ce2dfa1-773.webp",
-                "width": 773,
-                "height": 580
+                "src": "images/trips/2023-shanghai/6b5e5f4f4bc84ce2dfa1-1024.avif",
+                "width": 1024,
+                "height": 768
             }
         ],
         "capturedAt": null,
@@ -2266,9 +2266,9 @@
         "id": "2023-shanghai-fecb7c5e658b527fa5e5",
         "tripId": "2023-shanghai",
         "approved": true,
-        "src": "images/trips/2023-shanghai/fecb7c5e658b527fa5e5-386.webp",
-        "width": 386,
-        "height": 290,
+        "src": "images/trips/2023-shanghai/fecb7c5e658b527fa5e5-1024.avif",
+        "width": 1024,
+        "height": 768,
         "variants": [
             {
                 "src": "images/trips/2023-shanghai/fecb7c5e658b527fa5e5-320.webp",
@@ -2276,9 +2276,9 @@
                 "height": 240
             },
             {
-                "src": "images/trips/2023-shanghai/fecb7c5e658b527fa5e5-386.webp",
-                "width": 386,
-                "height": 290
+                "src": "images/trips/2023-shanghai/fecb7c5e658b527fa5e5-1024.avif",
+                "width": 1024,
+                "height": 768
             }
         ],
         "capturedAt": null,
@@ -2293,9 +2293,9 @@
         "id": "2023-shanghai-72525b3f641594e7a446",
         "tripId": "2023-shanghai",
         "approved": true,
-        "src": "images/trips/2023-shanghai/72525b3f641594e7a446-386.webp",
-        "width": 386,
-        "height": 290,
+        "src": "images/trips/2023-shanghai/72525b3f641594e7a446-1024.avif",
+        "width": 1024,
+        "height": 768,
         "variants": [
             {
                 "src": "images/trips/2023-shanghai/72525b3f641594e7a446-320.webp",
@@ -2303,9 +2303,9 @@
                 "height": 240
             },
             {
-                "src": "images/trips/2023-shanghai/72525b3f641594e7a446-386.webp",
-                "width": 386,
-                "height": 290
+                "src": "images/trips/2023-shanghai/72525b3f641594e7a446-1024.avif",
+                "width": 1024,
+                "height": 768
             }
         ],
         "capturedAt": null,
@@ -2347,9 +2347,9 @@
         "id": "2023-shanghai-a2c81e6a595d47d7d69b",
         "tripId": "2023-shanghai",
         "approved": true,
-        "src": "images/trips/2023-shanghai/a2c81e6a595d47d7d69b-386.webp",
-        "width": 386,
-        "height": 515,
+        "src": "images/trips/2023-shanghai/a2c81e6a595d47d7d69b-768.avif",
+        "width": 768,
+        "height": 1024,
         "variants": [
             {
                 "src": "images/trips/2023-shanghai/a2c81e6a595d47d7d69b-320.webp",
@@ -2357,9 +2357,9 @@
                 "height": 427
             },
             {
-                "src": "images/trips/2023-shanghai/a2c81e6a595d47d7d69b-386.webp",
-                "width": 386,
-                "height": 515
+                "src": "images/trips/2023-shanghai/a2c81e6a595d47d7d69b-768.avif",
+                "width": 768,
+                "height": 1024
             }
         ],
         "capturedAt": null,
@@ -2374,9 +2374,9 @@
         "id": "2023-shanghai-b1c09ed9ca930d44912d",
         "tripId": "2023-shanghai",
         "approved": true,
-        "src": "images/trips/2023-shanghai/b1c09ed9ca930d44912d-386.webp",
-        "width": 386,
-        "height": 515,
+        "src": "images/trips/2023-shanghai/b1c09ed9ca930d44912d-768.avif",
+        "width": 768,
+        "height": 1024,
         "variants": [
             {
                 "src": "images/trips/2023-shanghai/b1c09ed9ca930d44912d-320.webp",
@@ -2384,9 +2384,9 @@
                 "height": 427
             },
             {
-                "src": "images/trips/2023-shanghai/b1c09ed9ca930d44912d-386.webp",
-                "width": 386,
-                "height": 515
+                "src": "images/trips/2023-shanghai/b1c09ed9ca930d44912d-768.avif",
+                "width": 768,
+                "height": 1024
             }
         ],
         "capturedAt": null,
@@ -2509,9 +2509,9 @@
         "id": "2023-shanghai-de96c76582734f27d07c",
         "tripId": "2023-shanghai",
         "approved": true,
-        "src": "images/trips/2023-shanghai/de96c76582734f27d07c-386.webp",
-        "width": 386,
-        "height": 515,
+        "src": "images/trips/2023-shanghai/de96c76582734f27d07c-768.avif",
+        "width": 768,
+        "height": 1024,
         "variants": [
             {
                 "src": "images/trips/2023-shanghai/de96c76582734f27d07c-320.webp",
@@ -2519,9 +2519,9 @@
                 "height": 427
             },
             {
-                "src": "images/trips/2023-shanghai/de96c76582734f27d07c-386.webp",
-                "width": 386,
-                "height": 515
+                "src": "images/trips/2023-shanghai/de96c76582734f27d07c-768.avif",
+                "width": 768,
+                "height": 1024
             }
         ],
         "capturedAt": null,
@@ -2536,9 +2536,9 @@
         "id": "2023-shanghai-a4766473d9fc24161c49",
         "tripId": "2023-shanghai",
         "approved": true,
-        "src": "images/trips/2023-shanghai/a4766473d9fc24161c49-386.webp",
-        "width": 386,
-        "height": 515,
+        "src": "images/trips/2023-shanghai/a4766473d9fc24161c49-768.avif",
+        "width": 768,
+        "height": 1024,
         "variants": [
             {
                 "src": "images/trips/2023-shanghai/a4766473d9fc24161c49-320.webp",
@@ -2546,9 +2546,9 @@
                 "height": 427
             },
             {
-                "src": "images/trips/2023-shanghai/a4766473d9fc24161c49-386.webp",
-                "width": 386,
-                "height": 515
+                "src": "images/trips/2023-shanghai/a4766473d9fc24161c49-768.avif",
+                "width": 768,
+                "height": 1024
             }
         ],
         "capturedAt": null,
@@ -2671,9 +2671,9 @@
         "id": "2023-shanghai-9aa2b7e045b91240cd1a",
         "tripId": "2023-shanghai",
         "approved": true,
-        "src": "images/trips/2023-shanghai/9aa2b7e045b91240cd1a-773.webp",
-        "width": 773,
-        "height": 580,
+        "src": "images/trips/2023-shanghai/9aa2b7e045b91240cd1a-1024.avif",
+        "width": 1024,
+        "height": 768,
         "variants": [
             {
                 "src": "images/trips/2023-shanghai/9aa2b7e045b91240cd1a-320.webp",
@@ -2681,9 +2681,9 @@
                 "height": 240
             },
             {
-                "src": "images/trips/2023-shanghai/9aa2b7e045b91240cd1a-773.webp",
-                "width": 773,
-                "height": 580
+                "src": "images/trips/2023-shanghai/9aa2b7e045b91240cd1a-1024.avif",
+                "width": 1024,
+                "height": 768
             }
         ],
         "capturedAt": null,
@@ -2779,9 +2779,9 @@
         "id": "2023-shanghai-52f460e9fa123590dd8d",
         "tripId": "2023-shanghai",
         "approved": true,
-        "src": "images/trips/2023-shanghai/52f460e9fa123590dd8d-386.webp",
-        "width": 386,
-        "height": 515,
+        "src": "images/trips/2023-shanghai/52f460e9fa123590dd8d-768.avif",
+        "width": 768,
+        "height": 1024,
         "variants": [
             {
                 "src": "images/trips/2023-shanghai/52f460e9fa123590dd8d-320.webp",
@@ -2789,9 +2789,9 @@
                 "height": 427
             },
             {
-                "src": "images/trips/2023-shanghai/52f460e9fa123590dd8d-386.webp",
-                "width": 386,
-                "height": 515
+                "src": "images/trips/2023-shanghai/52f460e9fa123590dd8d-768.avif",
+                "width": 768,
+                "height": 1024
             }
         ],
         "capturedAt": null,
@@ -2806,9 +2806,9 @@
         "id": "2023-shanghai-6ce0f3a3a1d2225201e6",
         "tripId": "2023-shanghai",
         "approved": true,
-        "src": "images/trips/2023-shanghai/6ce0f3a3a1d2225201e6-386.webp",
-        "width": 386,
-        "height": 515,
+        "src": "images/trips/2023-shanghai/6ce0f3a3a1d2225201e6-768.avif",
+        "width": 768,
+        "height": 1024,
         "variants": [
             {
                 "src": "images/trips/2023-shanghai/6ce0f3a3a1d2225201e6-320.webp",
@@ -2816,9 +2816,9 @@
                 "height": 427
             },
             {
-                "src": "images/trips/2023-shanghai/6ce0f3a3a1d2225201e6-386.webp",
-                "width": 386,
-                "height": 515
+                "src": "images/trips/2023-shanghai/6ce0f3a3a1d2225201e6-768.avif",
+                "width": 768,
+                "height": 1024
             }
         ],
         "capturedAt": null,
@@ -2860,9 +2860,9 @@
         "id": "2023-shanghai-8d98159db007e8df7545",
         "tripId": "2023-shanghai",
         "approved": true,
-        "src": "images/trips/2023-shanghai/8d98159db007e8df7545-773.webp",
-        "width": 773,
-        "height": 580,
+        "src": "images/trips/2023-shanghai/8d98159db007e8df7545-1024.avif",
+        "width": 1024,
+        "height": 768,
         "variants": [
             {
                 "src": "images/trips/2023-shanghai/8d98159db007e8df7545-320.webp",
@@ -2870,9 +2870,9 @@
                 "height": 240
             },
             {
-                "src": "images/trips/2023-shanghai/8d98159db007e8df7545-773.webp",
-                "width": 773,
-                "height": 580
+                "src": "images/trips/2023-shanghai/8d98159db007e8df7545-1024.avif",
+                "width": 1024,
+                "height": 768
             }
         ],
         "capturedAt": null,
@@ -2887,9 +2887,9 @@
         "id": "2023-shanghai-61d6640b1f9cca64a86f",
         "tripId": "2023-shanghai",
         "approved": true,
-        "src": "images/trips/2023-shanghai/61d6640b1f9cca64a86f-386.webp",
-        "width": 386,
-        "height": 515,
+        "src": "images/trips/2023-shanghai/61d6640b1f9cca64a86f-768.avif",
+        "width": 768,
+        "height": 1024,
         "variants": [
             {
                 "src": "images/trips/2023-shanghai/61d6640b1f9cca64a86f-320.webp",
@@ -2897,9 +2897,9 @@
                 "height": 427
             },
             {
-                "src": "images/trips/2023-shanghai/61d6640b1f9cca64a86f-386.webp",
-                "width": 386,
-                "height": 515
+                "src": "images/trips/2023-shanghai/61d6640b1f9cca64a86f-768.avif",
+                "width": 768,
+                "height": 1024
             }
         ],
         "capturedAt": null,
@@ -2914,9 +2914,9 @@
         "id": "2023-shanghai-66f2042bf7ffa3b5098e",
         "tripId": "2023-shanghai",
         "approved": true,
-        "src": "images/trips/2023-shanghai/66f2042bf7ffa3b5098e-386.webp",
-        "width": 386,
-        "height": 515,
+        "src": "images/trips/2023-shanghai/66f2042bf7ffa3b5098e-1920.avif",
+        "width": 1920,
+        "height": 2560,
         "variants": [
             {
                 "src": "images/trips/2023-shanghai/66f2042bf7ffa3b5098e-320.webp",
@@ -2924,9 +2924,9 @@
                 "height": 427
             },
             {
-                "src": "images/trips/2023-shanghai/66f2042bf7ffa3b5098e-386.webp",
-                "width": 386,
-                "height": 515
+                "src": "images/trips/2023-shanghai/66f2042bf7ffa3b5098e-1920.avif",
+                "width": 1920,
+                "height": 2560
             }
         ],
         "capturedAt": null,
@@ -2941,9 +2941,9 @@
         "id": "2023-shanghai-a817fecb3451c336af04",
         "tripId": "2023-shanghai",
         "approved": true,
-        "src": "images/trips/2023-shanghai/a817fecb3451c336af04-386.webp",
-        "width": 386,
-        "height": 515,
+        "src": "images/trips/2023-shanghai/a817fecb3451c336af04-768.avif",
+        "width": 768,
+        "height": 1024,
         "variants": [
             {
                 "src": "images/trips/2023-shanghai/a817fecb3451c336af04-320.webp",
@@ -2951,9 +2951,9 @@
                 "height": 427
             },
             {
-                "src": "images/trips/2023-shanghai/a817fecb3451c336af04-386.webp",
-                "width": 386,
-                "height": 515
+                "src": "images/trips/2023-shanghai/a817fecb3451c336af04-768.avif",
+                "width": 768,
+                "height": 1024
             }
         ],
         "capturedAt": null,
@@ -2995,9 +2995,9 @@
         "id": "2023-shanghai-9b7e5d316f40cd51f774",
         "tripId": "2023-shanghai",
         "approved": true,
-        "src": "images/trips/2023-shanghai/9b7e5d316f40cd51f774-773.webp",
-        "width": 773,
-        "height": 796,
+        "src": "images/trips/2023-shanghai/9b7e5d316f40cd51f774-1748.avif",
+        "width": 1748,
+        "height": 1800,
         "variants": [
             {
                 "src": "images/trips/2023-shanghai/9b7e5d316f40cd51f774-320.webp",
@@ -3005,9 +3005,9 @@
                 "height": 330
             },
             {
-                "src": "images/trips/2023-shanghai/9b7e5d316f40cd51f774-773.webp",
-                "width": 773,
-                "height": 796
+                "src": "images/trips/2023-shanghai/9b7e5d316f40cd51f774-1748.avif",
+                "width": 1748,
+                "height": 1800
             }
         ],
         "capturedAt": null,
@@ -3022,9 +3022,9 @@
         "id": "2023-shanghai-1d9a19c458718fc3a26d",
         "tripId": "2023-shanghai",
         "approved": true,
-        "src": "images/trips/2023-shanghai/1d9a19c458718fc3a26d-386.webp",
-        "width": 386,
-        "height": 515,
+        "src": "images/trips/2023-shanghai/1d9a19c458718fc3a26d-768.avif",
+        "width": 768,
+        "height": 1024,
         "variants": [
             {
                 "src": "images/trips/2023-shanghai/1d9a19c458718fc3a26d-320.webp",
@@ -3032,9 +3032,9 @@
                 "height": 427
             },
             {
-                "src": "images/trips/2023-shanghai/1d9a19c458718fc3a26d-386.webp",
-                "width": 386,
-                "height": 515
+                "src": "images/trips/2023-shanghai/1d9a19c458718fc3a26d-768.avif",
+                "width": 768,
+                "height": 1024
             }
         ],
         "capturedAt": null,
@@ -3049,9 +3049,9 @@
         "id": "2023-shanghai-a6d67aaf31651da0b108",
         "tripId": "2023-shanghai",
         "approved": true,
-        "src": "images/trips/2023-shanghai/a6d67aaf31651da0b108-386.webp",
-        "width": 386,
-        "height": 515,
+        "src": "images/trips/2023-shanghai/a6d67aaf31651da0b108-768.avif",
+        "width": 768,
+        "height": 1024,
         "variants": [
             {
                 "src": "images/trips/2023-shanghai/a6d67aaf31651da0b108-320.webp",
@@ -3059,9 +3059,9 @@
                 "height": 427
             },
             {
-                "src": "images/trips/2023-shanghai/a6d67aaf31651da0b108-386.webp",
-                "width": 386,
-                "height": 515
+                "src": "images/trips/2023-shanghai/a6d67aaf31651da0b108-768.avif",
+                "width": 768,
+                "height": 1024
             }
         ],
         "capturedAt": null,
@@ -3076,9 +3076,9 @@
         "id": "2023-shanghai-d9464ac4bb2a4c546adc",
         "tripId": "2023-shanghai",
         "approved": true,
-        "src": "images/trips/2023-shanghai/d9464ac4bb2a4c546adc-386.webp",
-        "width": 386,
-        "height": 515,
+        "src": "images/trips/2023-shanghai/d9464ac4bb2a4c546adc-768.avif",
+        "width": 768,
+        "height": 1024,
         "variants": [
             {
                 "src": "images/trips/2023-shanghai/d9464ac4bb2a4c546adc-320.webp",
@@ -3086,9 +3086,9 @@
                 "height": 427
             },
             {
-                "src": "images/trips/2023-shanghai/d9464ac4bb2a4c546adc-386.webp",
-                "width": 386,
-                "height": 515
+                "src": "images/trips/2023-shanghai/d9464ac4bb2a4c546adc-768.avif",
+                "width": 768,
+                "height": 1024
             }
         ],
         "capturedAt": null,
@@ -3103,9 +3103,9 @@
         "id": "2023-shanghai-42401cee4555926bec5a",
         "tripId": "2023-shanghai",
         "approved": true,
-        "src": "images/trips/2023-shanghai/42401cee4555926bec5a-386.webp",
-        "width": 386,
-        "height": 515,
+        "src": "images/trips/2023-shanghai/42401cee4555926bec5a-768.avif",
+        "width": 768,
+        "height": 1024,
         "variants": [
             {
                 "src": "images/trips/2023-shanghai/42401cee4555926bec5a-320.webp",
@@ -3113,9 +3113,9 @@
                 "height": 427
             },
             {
-                "src": "images/trips/2023-shanghai/42401cee4555926bec5a-386.webp",
-                "width": 386,
-                "height": 515
+                "src": "images/trips/2023-shanghai/42401cee4555926bec5a-768.avif",
+                "width": 768,
+                "height": 1024
             }
         ],
         "capturedAt": null,
@@ -3157,9 +3157,9 @@
         "id": "2023-shanghai-d3cef88c593361bb4f2d",
         "tripId": "2023-shanghai",
         "approved": true,
-        "src": "images/trips/2023-shanghai/d3cef88c593361bb4f2d-773.webp",
-        "width": 773,
-        "height": 580,
+        "src": "images/trips/2023-shanghai/d3cef88c593361bb4f2d-1024.avif",
+        "width": 1024,
+        "height": 768,
         "variants": [
             {
                 "src": "images/trips/2023-shanghai/d3cef88c593361bb4f2d-320.webp",
@@ -3167,9 +3167,9 @@
                 "height": 240
             },
             {
-                "src": "images/trips/2023-shanghai/d3cef88c593361bb4f2d-773.webp",
-                "width": 773,
-                "height": 580
+                "src": "images/trips/2023-shanghai/d3cef88c593361bb4f2d-1024.avif",
+                "width": 1024,
+                "height": 768
             }
         ],
         "capturedAt": null,
@@ -3184,9 +3184,9 @@
         "id": "2023-shanghai-43727f6294659e1a65a6",
         "tripId": "2023-shanghai",
         "approved": true,
-        "src": "images/trips/2023-shanghai/43727f6294659e1a65a6-386.webp",
-        "width": 386,
-        "height": 515,
+        "src": "images/trips/2023-shanghai/43727f6294659e1a65a6-768.avif",
+        "width": 768,
+        "height": 1024,
         "variants": [
             {
                 "src": "images/trips/2023-shanghai/43727f6294659e1a65a6-320.webp",
@@ -3194,9 +3194,9 @@
                 "height": 427
             },
             {
-                "src": "images/trips/2023-shanghai/43727f6294659e1a65a6-386.webp",
-                "width": 386,
-                "height": 515
+                "src": "images/trips/2023-shanghai/43727f6294659e1a65a6-768.avif",
+                "width": 768,
+                "height": 1024
             }
         ],
         "capturedAt": null,
@@ -3211,9 +3211,9 @@
         "id": "2023-shanghai-9bbf6a586f377d99d9f8",
         "tripId": "2023-shanghai",
         "approved": true,
-        "src": "images/trips/2023-shanghai/9bbf6a586f377d99d9f8-386.webp",
-        "width": 386,
-        "height": 515,
+        "src": "images/trips/2023-shanghai/9bbf6a586f377d99d9f8-768.avif",
+        "width": 768,
+        "height": 1024,
         "variants": [
             {
                 "src": "images/trips/2023-shanghai/9bbf6a586f377d99d9f8-320.webp",
@@ -3221,9 +3221,9 @@
                 "height": 427
             },
             {
-                "src": "images/trips/2023-shanghai/9bbf6a586f377d99d9f8-386.webp",
-                "width": 386,
-                "height": 515
+                "src": "images/trips/2023-shanghai/9bbf6a586f377d99d9f8-768.avif",
+                "width": 768,
+                "height": 1024
             }
         ],
         "capturedAt": null,
@@ -3373,9 +3373,9 @@
         "id": "2023-shanghai-4a53f971e402432bee9c",
         "tripId": "2023-shanghai",
         "approved": true,
-        "src": "images/trips/2023-shanghai/4a53f971e402432bee9c-773.webp",
-        "width": 773,
-        "height": 1031,
+        "src": "images/trips/2023-shanghai/4a53f971e402432bee9c-1920.avif",
+        "width": 1920,
+        "height": 2560,
         "variants": [
             {
                 "src": "images/trips/2023-shanghai/4a53f971e402432bee9c-320.webp",
@@ -3383,9 +3383,9 @@
                 "height": 427
             },
             {
-                "src": "images/trips/2023-shanghai/4a53f971e402432bee9c-773.webp",
-                "width": 773,
-                "height": 1031
+                "src": "images/trips/2023-shanghai/4a53f971e402432bee9c-1920.avif",
+                "width": 1920,
+                "height": 2560
             }
         ],
         "capturedAt": null,
@@ -3400,9 +3400,9 @@
         "id": "2023-shanghai-86cee7fe004d27416d3e",
         "tripId": "2023-shanghai",
         "approved": true,
-        "src": "images/trips/2023-shanghai/86cee7fe004d27416d3e-773.webp",
-        "width": 773,
-        "height": 580,
+        "src": "images/trips/2023-shanghai/86cee7fe004d27416d3e-1024.avif",
+        "width": 1024,
+        "height": 768,
         "variants": [
             {
                 "src": "images/trips/2023-shanghai/86cee7fe004d27416d3e-320.webp",
@@ -3410,9 +3410,9 @@
                 "height": 240
             },
             {
-                "src": "images/trips/2023-shanghai/86cee7fe004d27416d3e-773.webp",
-                "width": 773,
-                "height": 580
+                "src": "images/trips/2023-shanghai/86cee7fe004d27416d3e-1024.avif",
+                "width": 1024,
+                "height": 768
             }
         ],
         "capturedAt": null,
@@ -3427,9 +3427,9 @@
         "id": "2023-shanghai-7bf1b618298ba48f7fef",
         "tripId": "2023-shanghai",
         "approved": true,
-        "src": "images/trips/2023-shanghai/7bf1b618298ba48f7fef-386.webp",
-        "width": 386,
-        "height": 515,
+        "src": "images/trips/2023-shanghai/7bf1b618298ba48f7fef-768.avif",
+        "width": 768,
+        "height": 1024,
         "variants": [
             {
                 "src": "images/trips/2023-shanghai/7bf1b618298ba48f7fef-320.webp",
@@ -3437,9 +3437,9 @@
                 "height": 427
             },
             {
-                "src": "images/trips/2023-shanghai/7bf1b618298ba48f7fef-386.webp",
-                "width": 386,
-                "height": 515
+                "src": "images/trips/2023-shanghai/7bf1b618298ba48f7fef-768.avif",
+                "width": 768,
+                "height": 1024
             }
         ],
         "capturedAt": null,
@@ -3454,9 +3454,9 @@
         "id": "2023-shanghai-bc942d59ffa3ec5a9b57",
         "tripId": "2023-shanghai",
         "approved": true,
-        "src": "images/trips/2023-shanghai/bc942d59ffa3ec5a9b57-386.webp",
-        "width": 386,
-        "height": 515,
+        "src": "images/trips/2023-shanghai/bc942d59ffa3ec5a9b57-768.avif",
+        "width": 768,
+        "height": 1024,
         "variants": [
             {
                 "src": "images/trips/2023-shanghai/bc942d59ffa3ec5a9b57-320.webp",
@@ -3464,9 +3464,9 @@
                 "height": 427
             },
             {
-                "src": "images/trips/2023-shanghai/bc942d59ffa3ec5a9b57-386.webp",
-                "width": 386,
-                "height": 515
+                "src": "images/trips/2023-shanghai/bc942d59ffa3ec5a9b57-768.avif",
+                "width": 768,
+                "height": 1024
             }
         ],
         "capturedAt": null,
@@ -3562,9 +3562,9 @@
         "id": "2023-shanghai-2a8f453184d0d663538a",
         "tripId": "2023-shanghai",
         "approved": true,
-        "src": "images/trips/2023-shanghai/2a8f453184d0d663538a-386.webp",
-        "width": 386,
-        "height": 515,
+        "src": "images/trips/2023-shanghai/2a8f453184d0d663538a-768.avif",
+        "width": 768,
+        "height": 1024,
         "variants": [
             {
                 "src": "images/trips/2023-shanghai/2a8f453184d0d663538a-320.webp",
@@ -3572,9 +3572,9 @@
                 "height": 427
             },
             {
-                "src": "images/trips/2023-shanghai/2a8f453184d0d663538a-386.webp",
-                "width": 386,
-                "height": 515
+                "src": "images/trips/2023-shanghai/2a8f453184d0d663538a-768.avif",
+                "width": 768,
+                "height": 1024
             }
         ],
         "capturedAt": null,
@@ -3589,9 +3589,9 @@
         "id": "2023-shanghai-7f474398125cd3790195",
         "tripId": "2023-shanghai",
         "approved": true,
-        "src": "images/trips/2023-shanghai/7f474398125cd3790195-386.webp",
-        "width": 386,
-        "height": 515,
+        "src": "images/trips/2023-shanghai/7f474398125cd3790195-768.avif",
+        "width": 768,
+        "height": 1024,
         "variants": [
             {
                 "src": "images/trips/2023-shanghai/7f474398125cd3790195-320.webp",
@@ -3599,9 +3599,9 @@
                 "height": 427
             },
             {
-                "src": "images/trips/2023-shanghai/7f474398125cd3790195-386.webp",
-                "width": 386,
-                "height": 515
+                "src": "images/trips/2023-shanghai/7f474398125cd3790195-768.avif",
+                "width": 768,
+                "height": 1024
             }
         ],
         "capturedAt": null,
@@ -3616,9 +3616,9 @@
         "id": "2023-shanghai-f32fdd197da24da2aede",
         "tripId": "2023-shanghai",
         "approved": true,
-        "src": "images/trips/2023-shanghai/f32fdd197da24da2aede-386.webp",
-        "width": 386,
-        "height": 515,
+        "src": "images/trips/2023-shanghai/f32fdd197da24da2aede-768.avif",
+        "width": 768,
+        "height": 1024,
         "variants": [
             {
                 "src": "images/trips/2023-shanghai/f32fdd197da24da2aede-320.webp",
@@ -3626,9 +3626,9 @@
                 "height": 427
             },
             {
-                "src": "images/trips/2023-shanghai/f32fdd197da24da2aede-386.webp",
-                "width": 386,
-                "height": 515
+                "src": "images/trips/2023-shanghai/f32fdd197da24da2aede-768.avif",
+                "width": 768,
+                "height": 1024
             }
         ],
         "capturedAt": null,
@@ -3643,9 +3643,9 @@
         "id": "2023-shanghai-003dfe5640b6c495e6ce",
         "tripId": "2023-shanghai",
         "approved": true,
-        "src": "images/trips/2023-shanghai/003dfe5640b6c495e6ce-386.webp",
-        "width": 386,
-        "height": 515,
+        "src": "images/trips/2023-shanghai/003dfe5640b6c495e6ce-768.avif",
+        "width": 768,
+        "height": 1024,
         "variants": [
             {
                 "src": "images/trips/2023-shanghai/003dfe5640b6c495e6ce-320.webp",
@@ -3653,9 +3653,9 @@
                 "height": 427
             },
             {
-                "src": "images/trips/2023-shanghai/003dfe5640b6c495e6ce-386.webp",
-                "width": 386,
-                "height": 515
+                "src": "images/trips/2023-shanghai/003dfe5640b6c495e6ce-768.avif",
+                "width": 768,
+                "height": 1024
             }
         ],
         "capturedAt": null,
@@ -3670,9 +3670,9 @@
         "id": "2023-shanghai-e7baeb5f8d53bcf980d4",
         "tripId": "2023-shanghai",
         "approved": true,
-        "src": "images/trips/2023-shanghai/e7baeb5f8d53bcf980d4-386.webp",
-        "width": 386,
-        "height": 515,
+        "src": "images/trips/2023-shanghai/e7baeb5f8d53bcf980d4-768.avif",
+        "width": 768,
+        "height": 1024,
         "variants": [
             {
                 "src": "images/trips/2023-shanghai/e7baeb5f8d53bcf980d4-320.webp",
@@ -3680,9 +3680,9 @@
                 "height": 427
             },
             {
-                "src": "images/trips/2023-shanghai/e7baeb5f8d53bcf980d4-386.webp",
-                "width": 386,
-                "height": 515
+                "src": "images/trips/2023-shanghai/e7baeb5f8d53bcf980d4-768.avif",
+                "width": 768,
+                "height": 1024
             }
         ],
         "capturedAt": null,
@@ -3697,9 +3697,9 @@
         "id": "2023-shanghai-6d6057529070c84f4a62",
         "tripId": "2023-shanghai",
         "approved": true,
-        "src": "images/trips/2023-shanghai/6d6057529070c84f4a62-386.webp",
-        "width": 386,
-        "height": 515,
+        "src": "images/trips/2023-shanghai/6d6057529070c84f4a62-768.avif",
+        "width": 768,
+        "height": 1024,
         "variants": [
             {
                 "src": "images/trips/2023-shanghai/6d6057529070c84f4a62-320.webp",
@@ -3707,9 +3707,9 @@
                 "height": 427
             },
             {
-                "src": "images/trips/2023-shanghai/6d6057529070c84f4a62-386.webp",
-                "width": 386,
-                "height": 515
+                "src": "images/trips/2023-shanghai/6d6057529070c84f4a62-768.avif",
+                "width": 768,
+                "height": 1024
             }
         ],
         "capturedAt": null,
@@ -3724,9 +3724,9 @@
         "id": "2023-shanghai-b5758df51c1b548d3c6c",
         "tripId": "2023-shanghai",
         "approved": true,
-        "src": "images/trips/2023-shanghai/b5758df51c1b548d3c6c-386.webp",
-        "width": 386,
-        "height": 515,
+        "src": "images/trips/2023-shanghai/b5758df51c1b548d3c6c-768.avif",
+        "width": 768,
+        "height": 1024,
         "variants": [
             {
                 "src": "images/trips/2023-shanghai/b5758df51c1b548d3c6c-320.webp",
@@ -3734,9 +3734,9 @@
                 "height": 427
             },
             {
-                "src": "images/trips/2023-shanghai/b5758df51c1b548d3c6c-386.webp",
-                "width": 386,
-                "height": 515
+                "src": "images/trips/2023-shanghai/b5758df51c1b548d3c6c-768.avif",
+                "width": 768,
+                "height": 1024
             }
         ],
         "capturedAt": null,
@@ -3805,9 +3805,9 @@
         "id": "2023-shanghai-d033fd97bcd560d9509f",
         "tripId": "2023-shanghai",
         "approved": true,
-        "src": "images/trips/2023-shanghai/d033fd97bcd560d9509f-773.webp",
-        "width": 773,
-        "height": 580,
+        "src": "images/trips/2023-shanghai/d033fd97bcd560d9509f-1024.avif",
+        "width": 1024,
+        "height": 768,
         "variants": [
             {
                 "src": "images/trips/2023-shanghai/d033fd97bcd560d9509f-320.webp",
@@ -3815,9 +3815,9 @@
                 "height": 240
             },
             {
-                "src": "images/trips/2023-shanghai/d033fd97bcd560d9509f-773.webp",
-                "width": 773,
-                "height": 580
+                "src": "images/trips/2023-shanghai/d033fd97bcd560d9509f-1024.avif",
+                "width": 1024,
+                "height": 768
             }
         ],
         "capturedAt": null,
@@ -3832,9 +3832,9 @@
         "id": "2023-shanghai-542fbeae9a3af39f3b1f",
         "tripId": "2023-shanghai",
         "approved": true,
-        "src": "images/trips/2023-shanghai/542fbeae9a3af39f3b1f-773.webp",
-        "width": 773,
-        "height": 580,
+        "src": "images/trips/2023-shanghai/542fbeae9a3af39f3b1f-1024.avif",
+        "width": 1024,
+        "height": 768,
         "variants": [
             {
                 "src": "images/trips/2023-shanghai/542fbeae9a3af39f3b1f-320.webp",
@@ -3842,9 +3842,9 @@
                 "height": 240
             },
             {
-                "src": "images/trips/2023-shanghai/542fbeae9a3af39f3b1f-773.webp",
-                "width": 773,
-                "height": 580
+                "src": "images/trips/2023-shanghai/542fbeae9a3af39f3b1f-1024.avif",
+                "width": 1024,
+                "height": 768
             }
         ],
         "capturedAt": null,
@@ -3859,9 +3859,9 @@
         "id": "2023-shanghai-5ca0ee8250b60d67d664",
         "tripId": "2023-shanghai",
         "approved": true,
-        "src": "images/trips/2023-shanghai/5ca0ee8250b60d67d664-773.webp",
-        "width": 773,
-        "height": 580,
+        "src": "images/trips/2023-shanghai/5ca0ee8250b60d67d664-1024.avif",
+        "width": 1024,
+        "height": 768,
         "variants": [
             {
                 "src": "images/trips/2023-shanghai/5ca0ee8250b60d67d664-320.webp",
@@ -3869,9 +3869,9 @@
                 "height": 240
             },
             {
-                "src": "images/trips/2023-shanghai/5ca0ee8250b60d67d664-773.webp",
-                "width": 773,
-                "height": 580
+                "src": "images/trips/2023-shanghai/5ca0ee8250b60d67d664-1024.avif",
+                "width": 1024,
+                "height": 768
             }
         ],
         "capturedAt": null,
@@ -3886,9 +3886,9 @@
         "id": "2023-shanghai-fd18e3f7984a9d19bcb0",
         "tripId": "2023-shanghai",
         "approved": true,
-        "src": "images/trips/2023-shanghai/fd18e3f7984a9d19bcb0-386.webp",
-        "width": 386,
-        "height": 290,
+        "src": "images/trips/2023-shanghai/fd18e3f7984a9d19bcb0-1024.avif",
+        "width": 1024,
+        "height": 768,
         "variants": [
             {
                 "src": "images/trips/2023-shanghai/fd18e3f7984a9d19bcb0-320.webp",
@@ -3896,9 +3896,9 @@
                 "height": 240
             },
             {
-                "src": "images/trips/2023-shanghai/fd18e3f7984a9d19bcb0-386.webp",
-                "width": 386,
-                "height": 290
+                "src": "images/trips/2023-shanghai/fd18e3f7984a9d19bcb0-1024.avif",
+                "width": 1024,
+                "height": 768
             }
         ],
         "capturedAt": null,
@@ -3913,9 +3913,9 @@
         "id": "2023-shanghai-7beccc06ec2147a6feb4",
         "tripId": "2023-shanghai",
         "approved": true,
-        "src": "images/trips/2023-shanghai/7beccc06ec2147a6feb4-386.webp",
-        "width": 386,
-        "height": 290,
+        "src": "images/trips/2023-shanghai/7beccc06ec2147a6feb4-1024.avif",
+        "width": 1024,
+        "height": 768,
         "variants": [
             {
                 "src": "images/trips/2023-shanghai/7beccc06ec2147a6feb4-320.webp",
@@ -3923,9 +3923,9 @@
                 "height": 240
             },
             {
-                "src": "images/trips/2023-shanghai/7beccc06ec2147a6feb4-386.webp",
-                "width": 386,
-                "height": 290
+                "src": "images/trips/2023-shanghai/7beccc06ec2147a6feb4-1024.avif",
+                "width": 1024,
+                "height": 768
             }
         ],
         "capturedAt": null,
@@ -3940,9 +3940,9 @@
         "id": "2023-shanghai-1b9c3eae41edac2af0cc",
         "tripId": "2023-shanghai",
         "approved": true,
-        "src": "images/trips/2023-shanghai/1b9c3eae41edac2af0cc-386.webp",
-        "width": 386,
-        "height": 290,
+        "src": "images/trips/2023-shanghai/1b9c3eae41edac2af0cc-1024.avif",
+        "width": 1024,
+        "height": 768,
         "variants": [
             {
                 "src": "images/trips/2023-shanghai/1b9c3eae41edac2af0cc-320.webp",
@@ -3950,9 +3950,9 @@
                 "height": 240
             },
             {
-                "src": "images/trips/2023-shanghai/1b9c3eae41edac2af0cc-386.webp",
-                "width": 386,
-                "height": 290
+                "src": "images/trips/2023-shanghai/1b9c3eae41edac2af0cc-1024.avif",
+                "width": 1024,
+                "height": 768
             }
         ],
         "capturedAt": null,
@@ -3967,9 +3967,9 @@
         "id": "2023-shanghai-1f5ea6de1acd1dbb1dac",
         "tripId": "2023-shanghai",
         "approved": true,
-        "src": "images/trips/2023-shanghai/1f5ea6de1acd1dbb1dac-386.webp",
-        "width": 386,
-        "height": 290,
+        "src": "images/trips/2023-shanghai/1f5ea6de1acd1dbb1dac-1024.avif",
+        "width": 1024,
+        "height": 768,
         "variants": [
             {
                 "src": "images/trips/2023-shanghai/1f5ea6de1acd1dbb1dac-320.webp",
@@ -3977,9 +3977,9 @@
                 "height": 240
             },
             {
-                "src": "images/trips/2023-shanghai/1f5ea6de1acd1dbb1dac-386.webp",
-                "width": 386,
-                "height": 290
+                "src": "images/trips/2023-shanghai/1f5ea6de1acd1dbb1dac-1024.avif",
+                "width": 1024,
+                "height": 768
             }
         ],
         "capturedAt": null,
@@ -3994,9 +3994,9 @@
         "id": "2023-shanghai-1f5fa7a14cee889f803d",
         "tripId": "2023-shanghai",
         "approved": true,
-        "src": "images/trips/2023-shanghai/1f5fa7a14cee889f803d-773.webp",
-        "width": 773,
-        "height": 580,
+        "src": "images/trips/2023-shanghai/1f5fa7a14cee889f803d-1024.avif",
+        "width": 1024,
+        "height": 768,
         "variants": [
             {
                 "src": "images/trips/2023-shanghai/1f5fa7a14cee889f803d-320.webp",
@@ -4004,9 +4004,9 @@
                 "height": 240
             },
             {
-                "src": "images/trips/2023-shanghai/1f5fa7a14cee889f803d-773.webp",
-                "width": 773,
-                "height": 580
+                "src": "images/trips/2023-shanghai/1f5fa7a14cee889f803d-1024.avif",
+                "width": 1024,
+                "height": 768
             }
         ],
         "capturedAt": null,
@@ -4075,9 +4075,9 @@
         "id": "2023-shanghai-aedfb54324df7181a8f3",
         "tripId": "2023-shanghai",
         "approved": true,
-        "src": "images/trips/2023-shanghai/aedfb54324df7181a8f3-773.webp",
-        "width": 773,
-        "height": 580,
+        "src": "images/trips/2023-shanghai/aedfb54324df7181a8f3-1024.avif",
+        "width": 1024,
+        "height": 768,
         "variants": [
             {
                 "src": "images/trips/2023-shanghai/aedfb54324df7181a8f3-320.webp",
@@ -4085,9 +4085,9 @@
                 "height": 240
             },
             {
-                "src": "images/trips/2023-shanghai/aedfb54324df7181a8f3-773.webp",
-                "width": 773,
-                "height": 580
+                "src": "images/trips/2023-shanghai/aedfb54324df7181a8f3-1024.avif",
+                "width": 1024,
+                "height": 768
             }
         ],
         "capturedAt": null,
@@ -4102,9 +4102,9 @@
         "id": "2023-shanghai-c6383578ca3589b91798",
         "tripId": "2023-shanghai",
         "approved": true,
-        "src": "images/trips/2023-shanghai/c6383578ca3589b91798-386.webp",
-        "width": 386,
-        "height": 515,
+        "src": "images/trips/2023-shanghai/c6383578ca3589b91798-768.avif",
+        "width": 768,
+        "height": 1024,
         "variants": [
             {
                 "src": "images/trips/2023-shanghai/c6383578ca3589b91798-320.webp",
@@ -4112,9 +4112,9 @@
                 "height": 427
             },
             {
-                "src": "images/trips/2023-shanghai/c6383578ca3589b91798-386.webp",
-                "width": 386,
-                "height": 515
+                "src": "images/trips/2023-shanghai/c6383578ca3589b91798-768.avif",
+                "width": 768,
+                "height": 1024
             }
         ],
         "capturedAt": null,
@@ -4129,9 +4129,9 @@
         "id": "2023-shanghai-f9b2987d2be716f7e286",
         "tripId": "2023-shanghai",
         "approved": true,
-        "src": "images/trips/2023-shanghai/f9b2987d2be716f7e286-386.webp",
-        "width": 386,
-        "height": 515,
+        "src": "images/trips/2023-shanghai/f9b2987d2be716f7e286-768.avif",
+        "width": 768,
+        "height": 1024,
         "variants": [
             {
                 "src": "images/trips/2023-shanghai/f9b2987d2be716f7e286-320.webp",
@@ -4139,9 +4139,9 @@
                 "height": 427
             },
             {
-                "src": "images/trips/2023-shanghai/f9b2987d2be716f7e286-386.webp",
-                "width": 386,
-                "height": 515
+                "src": "images/trips/2023-shanghai/f9b2987d2be716f7e286-768.avif",
+                "width": 768,
+                "height": 1024
             }
         ],
         "capturedAt": null,
@@ -4210,9 +4210,9 @@
         "id": "2023-shanghai-3199769bd07686462cc0",
         "tripId": "2023-shanghai",
         "approved": true,
-        "src": "images/trips/2023-shanghai/3199769bd07686462cc0-773.webp",
-        "width": 773,
-        "height": 580,
+        "src": "images/trips/2023-shanghai/3199769bd07686462cc0-1024.avif",
+        "width": 1024,
+        "height": 768,
         "variants": [
             {
                 "src": "images/trips/2023-shanghai/3199769bd07686462cc0-320.webp",
@@ -4220,9 +4220,9 @@
                 "height": 240
             },
             {
-                "src": "images/trips/2023-shanghai/3199769bd07686462cc0-773.webp",
-                "width": 773,
-                "height": 580
+                "src": "images/trips/2023-shanghai/3199769bd07686462cc0-1024.avif",
+                "width": 1024,
+                "height": 768
             }
         ],
         "capturedAt": null,
@@ -4264,9 +4264,9 @@
         "id": "2023-shanghai-86112827739de21994ad",
         "tripId": "2023-shanghai",
         "approved": true,
-        "src": "images/trips/2023-shanghai/86112827739de21994ad-386.webp",
-        "width": 386,
-        "height": 290,
+        "src": "images/trips/2023-shanghai/86112827739de21994ad-1024.avif",
+        "width": 1024,
+        "height": 768,
         "variants": [
             {
                 "src": "images/trips/2023-shanghai/86112827739de21994ad-320.webp",
@@ -4274,9 +4274,9 @@
                 "height": 240
             },
             {
-                "src": "images/trips/2023-shanghai/86112827739de21994ad-386.webp",
-                "width": 386,
-                "height": 290
+                "src": "images/trips/2023-shanghai/86112827739de21994ad-1024.avif",
+                "width": 1024,
+                "height": 768
             }
         ],
         "capturedAt": null,
@@ -4291,9 +4291,9 @@
         "id": "2023-shanghai-a62cd1ff07e613c1882e",
         "tripId": "2023-shanghai",
         "approved": true,
-        "src": "images/trips/2023-shanghai/a62cd1ff07e613c1882e-386.webp",
-        "width": 386,
-        "height": 290,
+        "src": "images/trips/2023-shanghai/a62cd1ff07e613c1882e-1024.avif",
+        "width": 1024,
+        "height": 768,
         "variants": [
             {
                 "src": "images/trips/2023-shanghai/a62cd1ff07e613c1882e-320.webp",
@@ -4301,9 +4301,9 @@
                 "height": 240
             },
             {
-                "src": "images/trips/2023-shanghai/a62cd1ff07e613c1882e-386.webp",
-                "width": 386,
-                "height": 290
+                "src": "images/trips/2023-shanghai/a62cd1ff07e613c1882e-1024.avif",
+                "width": 1024,
+                "height": 768
             }
         ],
         "capturedAt": null,
@@ -4318,9 +4318,9 @@
         "id": "2023-shanghai-475e75770c0fe6f08c28",
         "tripId": "2023-shanghai",
         "approved": true,
-        "src": "images/trips/2023-shanghai/475e75770c0fe6f08c28-386.webp",
-        "width": 386,
-        "height": 515,
+        "src": "images/trips/2023-shanghai/475e75770c0fe6f08c28-768.avif",
+        "width": 768,
+        "height": 1024,
         "variants": [
             {
                 "src": "images/trips/2023-shanghai/475e75770c0fe6f08c28-320.webp",
@@ -4328,9 +4328,9 @@
                 "height": 427
             },
             {
-                "src": "images/trips/2023-shanghai/475e75770c0fe6f08c28-386.webp",
-                "width": 386,
-                "height": 515
+                "src": "images/trips/2023-shanghai/475e75770c0fe6f08c28-768.avif",
+                "width": 768,
+                "height": 1024
             }
         ],
         "capturedAt": null,
@@ -4345,9 +4345,9 @@
         "id": "2023-shanghai-6ed73632cedc41683e29",
         "tripId": "2023-shanghai",
         "approved": true,
-        "src": "images/trips/2023-shanghai/6ed73632cedc41683e29-773.webp",
-        "width": 773,
-        "height": 580,
+        "src": "images/trips/2023-shanghai/6ed73632cedc41683e29-1024.avif",
+        "width": 1024,
+        "height": 768,
         "variants": [
             {
                 "src": "images/trips/2023-shanghai/6ed73632cedc41683e29-320.webp",
@@ -4355,9 +4355,9 @@
                 "height": 240
             },
             {
-                "src": "images/trips/2023-shanghai/6ed73632cedc41683e29-773.webp",
-                "width": 773,
-                "height": 580
+                "src": "images/trips/2023-shanghai/6ed73632cedc41683e29-1024.avif",
+                "width": 1024,
+                "height": 768
             }
         ],
         "capturedAt": null,
@@ -4372,9 +4372,9 @@
         "id": "2023-shanghai-5cf49eff03aa9781ec82",
         "tripId": "2023-shanghai",
         "approved": true,
-        "src": "images/trips/2023-shanghai/5cf49eff03aa9781ec82-773.webp",
-        "width": 773,
-        "height": 580,
+        "src": "images/trips/2023-shanghai/5cf49eff03aa9781ec82-1024.avif",
+        "width": 1024,
+        "height": 768,
         "variants": [
             {
                 "src": "images/trips/2023-shanghai/5cf49eff03aa9781ec82-320.webp",
@@ -4382,9 +4382,9 @@
                 "height": 240
             },
             {
-                "src": "images/trips/2023-shanghai/5cf49eff03aa9781ec82-773.webp",
-                "width": 773,
-                "height": 580
+                "src": "images/trips/2023-shanghai/5cf49eff03aa9781ec82-1024.avif",
+                "width": 1024,
+                "height": 768
             }
         ],
         "capturedAt": null,
@@ -4399,9 +4399,9 @@
         "id": "2023-shanghai-ad9cee0156576e9f5dcb",
         "tripId": "2023-shanghai",
         "approved": true,
-        "src": "images/trips/2023-shanghai/ad9cee0156576e9f5dcb-773.webp",
-        "width": 773,
-        "height": 580,
+        "src": "images/trips/2023-shanghai/ad9cee0156576e9f5dcb-1024.avif",
+        "width": 1024,
+        "height": 768,
         "variants": [
             {
                 "src": "images/trips/2023-shanghai/ad9cee0156576e9f5dcb-320.webp",
@@ -4409,9 +4409,9 @@
                 "height": 240
             },
             {
-                "src": "images/trips/2023-shanghai/ad9cee0156576e9f5dcb-773.webp",
-                "width": 773,
-                "height": 580
+                "src": "images/trips/2023-shanghai/ad9cee0156576e9f5dcb-1024.avif",
+                "width": 1024,
+                "height": 768
             }
         ],
         "capturedAt": null,
@@ -4426,9 +4426,9 @@
         "id": "2023-shanghai-d99c984c7ad84c407b40",
         "tripId": "2023-shanghai",
         "approved": true,
-        "src": "images/trips/2023-shanghai/d99c984c7ad84c407b40-386.webp",
-        "width": 386,
-        "height": 515,
+        "src": "images/trips/2023-shanghai/d99c984c7ad84c407b40-768.avif",
+        "width": 768,
+        "height": 1024,
         "variants": [
             {
                 "src": "images/trips/2023-shanghai/d99c984c7ad84c407b40-320.webp",
@@ -4436,9 +4436,9 @@
                 "height": 427
             },
             {
-                "src": "images/trips/2023-shanghai/d99c984c7ad84c407b40-386.webp",
-                "width": 386,
-                "height": 515
+                "src": "images/trips/2023-shanghai/d99c984c7ad84c407b40-768.avif",
+                "width": 768,
+                "height": 1024
             }
         ],
         "capturedAt": null,
@@ -4507,9 +4507,9 @@
         "id": "2023-shanghai-cb6fb4f651e68658f30d",
         "tripId": "2023-shanghai",
         "approved": true,
-        "src": "images/trips/2023-shanghai/cb6fb4f651e68658f30d-773.webp",
-        "width": 773,
-        "height": 580,
+        "src": "images/trips/2023-shanghai/cb6fb4f651e68658f30d-1024.avif",
+        "width": 1024,
+        "height": 768,
         "variants": [
             {
                 "src": "images/trips/2023-shanghai/cb6fb4f651e68658f30d-320.webp",
@@ -4517,9 +4517,9 @@
                 "height": 240
             },
             {
-                "src": "images/trips/2023-shanghai/cb6fb4f651e68658f30d-773.webp",
-                "width": 773,
-                "height": 580
+                "src": "images/trips/2023-shanghai/cb6fb4f651e68658f30d-1024.avif",
+                "width": 1024,
+                "height": 768
             }
         ],
         "capturedAt": null,
@@ -4534,9 +4534,9 @@
         "id": "2023-shanghai-5e492343ccc5e5eecc66",
         "tripId": "2023-shanghai",
         "approved": true,
-        "src": "images/trips/2023-shanghai/5e492343ccc5e5eecc66-386.webp",
-        "width": 386,
-        "height": 290,
+        "src": "images/trips/2023-shanghai/5e492343ccc5e5eecc66-1024.avif",
+        "width": 1024,
+        "height": 768,
         "variants": [
             {
                 "src": "images/trips/2023-shanghai/5e492343ccc5e5eecc66-320.webp",
@@ -4544,9 +4544,9 @@
                 "height": 240
             },
             {
-                "src": "images/trips/2023-shanghai/5e492343ccc5e5eecc66-386.webp",
-                "width": 386,
-                "height": 290
+                "src": "images/trips/2023-shanghai/5e492343ccc5e5eecc66-1024.avif",
+                "width": 1024,
+                "height": 768
             }
         ],
         "capturedAt": null,
@@ -4561,9 +4561,9 @@
         "id": "2023-shanghai-25f350290a17c80dbbc8",
         "tripId": "2023-shanghai",
         "approved": true,
-        "src": "images/trips/2023-shanghai/25f350290a17c80dbbc8-386.webp",
-        "width": 386,
-        "height": 290,
+        "src": "images/trips/2023-shanghai/25f350290a17c80dbbc8-1024.avif",
+        "width": 1024,
+        "height": 768,
         "variants": [
             {
                 "src": "images/trips/2023-shanghai/25f350290a17c80dbbc8-320.webp",
@@ -4571,9 +4571,9 @@
                 "height": 240
             },
             {
-                "src": "images/trips/2023-shanghai/25f350290a17c80dbbc8-386.webp",
-                "width": 386,
-                "height": 290
+                "src": "images/trips/2023-shanghai/25f350290a17c80dbbc8-1024.avif",
+                "width": 1024,
+                "height": 768
             }
         ],
         "capturedAt": null,
@@ -4588,9 +4588,9 @@
         "id": "2023-shanghai-64d567f9bf664876ed36",
         "tripId": "2023-shanghai",
         "approved": true,
-        "src": "images/trips/2023-shanghai/64d567f9bf664876ed36-386.webp",
-        "width": 386,
-        "height": 290,
+        "src": "images/trips/2023-shanghai/64d567f9bf664876ed36-1024.avif",
+        "width": 1024,
+        "height": 768,
         "variants": [
             {
                 "src": "images/trips/2023-shanghai/64d567f9bf664876ed36-320.webp",
@@ -4598,9 +4598,9 @@
                 "height": 240
             },
             {
-                "src": "images/trips/2023-shanghai/64d567f9bf664876ed36-386.webp",
-                "width": 386,
-                "height": 290
+                "src": "images/trips/2023-shanghai/64d567f9bf664876ed36-1024.avif",
+                "width": 1024,
+                "height": 768
             }
         ],
         "capturedAt": null,
@@ -4750,9 +4750,9 @@
         "id": "2023-shanghai-2f1ad25aad79636267df",
         "tripId": "2023-shanghai",
         "approved": true,
-        "src": "images/trips/2023-shanghai/2f1ad25aad79636267df-386.webp",
-        "width": 386,
-        "height": 515,
+        "src": "images/trips/2023-shanghai/2f1ad25aad79636267df-768.avif",
+        "width": 768,
+        "height": 1024,
         "variants": [
             {
                 "src": "images/trips/2023-shanghai/2f1ad25aad79636267df-320.webp",
@@ -4760,9 +4760,9 @@
                 "height": 427
             },
             {
-                "src": "images/trips/2023-shanghai/2f1ad25aad79636267df-386.webp",
-                "width": 386,
-                "height": 515
+                "src": "images/trips/2023-shanghai/2f1ad25aad79636267df-768.avif",
+                "width": 768,
+                "height": 1024
             }
         ],
         "capturedAt": null,
@@ -4777,9 +4777,9 @@
         "id": "2023-shanghai-1c627a834473143dc105",
         "tripId": "2023-shanghai",
         "approved": true,
-        "src": "images/trips/2023-shanghai/1c627a834473143dc105-386.webp",
-        "width": 386,
-        "height": 515,
+        "src": "images/trips/2023-shanghai/1c627a834473143dc105-768.avif",
+        "width": 768,
+        "height": 1024,
         "variants": [
             {
                 "src": "images/trips/2023-shanghai/1c627a834473143dc105-320.webp",
@@ -4787,9 +4787,9 @@
                 "height": 427
             },
             {
-                "src": "images/trips/2023-shanghai/1c627a834473143dc105-386.webp",
-                "width": 386,
-                "height": 515
+                "src": "images/trips/2023-shanghai/1c627a834473143dc105-768.avif",
+                "width": 768,
+                "height": 1024
             }
         ],
         "capturedAt": null,
@@ -4804,9 +4804,9 @@
         "id": "2023-shanghai-8e3e860c65aee0bc4a87",
         "tripId": "2023-shanghai",
         "approved": true,
-        "src": "images/trips/2023-shanghai/8e3e860c65aee0bc4a87-386.webp",
-        "width": 386,
-        "height": 515,
+        "src": "images/trips/2023-shanghai/8e3e860c65aee0bc4a87-768.avif",
+        "width": 768,
+        "height": 1024,
         "variants": [
             {
                 "src": "images/trips/2023-shanghai/8e3e860c65aee0bc4a87-320.webp",
@@ -4814,9 +4814,9 @@
                 "height": 427
             },
             {
-                "src": "images/trips/2023-shanghai/8e3e860c65aee0bc4a87-386.webp",
-                "width": 386,
-                "height": 515
+                "src": "images/trips/2023-shanghai/8e3e860c65aee0bc4a87-768.avif",
+                "width": 768,
+                "height": 1024
             }
         ],
         "capturedAt": null,
@@ -4831,9 +4831,9 @@
         "id": "2023-shanghai-fd62d450fa21132b9089",
         "tripId": "2023-shanghai",
         "approved": true,
-        "src": "images/trips/2023-shanghai/fd62d450fa21132b9089-386.webp",
-        "width": 386,
-        "height": 290,
+        "src": "images/trips/2023-shanghai/fd62d450fa21132b9089-1024.avif",
+        "width": 1024,
+        "height": 768,
         "variants": [
             {
                 "src": "images/trips/2023-shanghai/fd62d450fa21132b9089-320.webp",
@@ -4841,9 +4841,9 @@
                 "height": 240
             },
             {
-                "src": "images/trips/2023-shanghai/fd62d450fa21132b9089-386.webp",
-                "width": 386,
-                "height": 290
+                "src": "images/trips/2023-shanghai/fd62d450fa21132b9089-1024.avif",
+                "width": 1024,
+                "height": 768
             }
         ],
         "capturedAt": null,
@@ -4858,9 +4858,9 @@
         "id": "2023-shanghai-979f5e193d2060b110d2",
         "tripId": "2023-shanghai",
         "approved": true,
-        "src": "images/trips/2023-shanghai/979f5e193d2060b110d2-386.webp",
-        "width": 386,
-        "height": 290,
+        "src": "images/trips/2023-shanghai/979f5e193d2060b110d2-1024.avif",
+        "width": 1024,
+        "height": 768,
         "variants": [
             {
                 "src": "images/trips/2023-shanghai/979f5e193d2060b110d2-320.webp",
@@ -4868,9 +4868,9 @@
                 "height": 240
             },
             {
-                "src": "images/trips/2023-shanghai/979f5e193d2060b110d2-386.webp",
-                "width": 386,
-                "height": 290
+                "src": "images/trips/2023-shanghai/979f5e193d2060b110d2-1024.avif",
+                "width": 1024,
+                "height": 768
             }
         ],
         "capturedAt": null,
@@ -4912,9 +4912,9 @@
         "id": "2023-shanghai-3a264864408c75931e43",
         "tripId": "2023-shanghai",
         "approved": true,
-        "src": "images/trips/2023-shanghai/3a264864408c75931e43-386.webp",
-        "width": 386,
-        "height": 290,
+        "src": "images/trips/2023-shanghai/3a264864408c75931e43-1024.avif",
+        "width": 1024,
+        "height": 768,
         "variants": [
             {
                 "src": "images/trips/2023-shanghai/3a264864408c75931e43-320.webp",
@@ -4922,9 +4922,9 @@
                 "height": 240
             },
             {
-                "src": "images/trips/2023-shanghai/3a264864408c75931e43-386.webp",
-                "width": 386,
-                "height": 290
+                "src": "images/trips/2023-shanghai/3a264864408c75931e43-1024.avif",
+                "width": 1024,
+                "height": 768
             }
         ],
         "capturedAt": null,
@@ -4939,9 +4939,9 @@
         "id": "2023-shanghai-5777ba4f423c1d0be719",
         "tripId": "2023-shanghai",
         "approved": true,
-        "src": "images/trips/2023-shanghai/5777ba4f423c1d0be719-386.webp",
-        "width": 386,
-        "height": 290,
+        "src": "images/trips/2023-shanghai/5777ba4f423c1d0be719-1024.avif",
+        "width": 1024,
+        "height": 768,
         "variants": [
             {
                 "src": "images/trips/2023-shanghai/5777ba4f423c1d0be719-320.webp",
@@ -4949,9 +4949,9 @@
                 "height": 240
             },
             {
-                "src": "images/trips/2023-shanghai/5777ba4f423c1d0be719-386.webp",
-                "width": 386,
-                "height": 290
+                "src": "images/trips/2023-shanghai/5777ba4f423c1d0be719-1024.avif",
+                "width": 1024,
+                "height": 768
             }
         ],
         "capturedAt": null,
@@ -5074,9 +5074,9 @@
         "id": "2023-shanghai-14f824ce60562e87f914",
         "tripId": "2023-shanghai",
         "approved": true,
-        "src": "images/trips/2023-shanghai/14f824ce60562e87f914-386.webp",
-        "width": 386,
-        "height": 515,
+        "src": "images/trips/2023-shanghai/14f824ce60562e87f914-768.avif",
+        "width": 768,
+        "height": 1024,
         "variants": [
             {
                 "src": "images/trips/2023-shanghai/14f824ce60562e87f914-320.webp",
@@ -5084,9 +5084,9 @@
                 "height": 427
             },
             {
-                "src": "images/trips/2023-shanghai/14f824ce60562e87f914-386.webp",
-                "width": 386,
-                "height": 515
+                "src": "images/trips/2023-shanghai/14f824ce60562e87f914-768.avif",
+                "width": 768,
+                "height": 1024
             }
         ],
         "capturedAt": null,
@@ -5101,9 +5101,9 @@
         "id": "2023-shanghai-48c4f5a14432b200a553",
         "tripId": "2023-shanghai",
         "approved": true,
-        "src": "images/trips/2023-shanghai/48c4f5a14432b200a553-386.webp",
-        "width": 386,
-        "height": 515,
+        "src": "images/trips/2023-shanghai/48c4f5a14432b200a553-768.avif",
+        "width": 768,
+        "height": 1024,
         "variants": [
             {
                 "src": "images/trips/2023-shanghai/48c4f5a14432b200a553-320.webp",
@@ -5111,9 +5111,9 @@
                 "height": 427
             },
             {
-                "src": "images/trips/2023-shanghai/48c4f5a14432b200a553-386.webp",
-                "width": 386,
-                "height": 515
+                "src": "images/trips/2023-shanghai/48c4f5a14432b200a553-768.avif",
+                "width": 768,
+                "height": 1024
             }
         ],
         "capturedAt": null,
@@ -5128,9 +5128,9 @@
         "id": "2023-shanghai-f0bd38766e794ba14f88",
         "tripId": "2023-shanghai",
         "approved": true,
-        "src": "images/trips/2023-shanghai/f0bd38766e794ba14f88-386.webp",
-        "width": 386,
-        "height": 515,
+        "src": "images/trips/2023-shanghai/f0bd38766e794ba14f88-768.avif",
+        "width": 768,
+        "height": 1024,
         "variants": [
             {
                 "src": "images/trips/2023-shanghai/f0bd38766e794ba14f88-320.webp",
@@ -5138,9 +5138,9 @@
                 "height": 427
             },
             {
-                "src": "images/trips/2023-shanghai/f0bd38766e794ba14f88-386.webp",
-                "width": 386,
-                "height": 515
+                "src": "images/trips/2023-shanghai/f0bd38766e794ba14f88-768.avif",
+                "width": 768,
+                "height": 1024
             }
         ],
         "capturedAt": null,
@@ -5155,9 +5155,9 @@
         "id": "2023-shanghai-6750c193268ef6d7084e",
         "tripId": "2023-shanghai",
         "approved": true,
-        "src": "images/trips/2023-shanghai/6750c193268ef6d7084e-386.webp",
-        "width": 386,
-        "height": 515,
+        "src": "images/trips/2023-shanghai/6750c193268ef6d7084e-768.avif",
+        "width": 768,
+        "height": 1024,
         "variants": [
             {
                 "src": "images/trips/2023-shanghai/6750c193268ef6d7084e-320.webp",
@@ -5165,9 +5165,9 @@
                 "height": 427
             },
             {
-                "src": "images/trips/2023-shanghai/6750c193268ef6d7084e-386.webp",
-                "width": 386,
-                "height": 515
+                "src": "images/trips/2023-shanghai/6750c193268ef6d7084e-768.avif",
+                "width": 768,
+                "height": 1024
             }
         ],
         "capturedAt": null,
@@ -5182,9 +5182,9 @@
         "id": "2023-shanghai-f8ec8737537560624262",
         "tripId": "2023-shanghai",
         "approved": true,
-        "src": "images/trips/2023-shanghai/f8ec8737537560624262-386.webp",
-        "width": 386,
-        "height": 515,
+        "src": "images/trips/2023-shanghai/f8ec8737537560624262-768.avif",
+        "width": 768,
+        "height": 1024,
         "variants": [
             {
                 "src": "images/trips/2023-shanghai/f8ec8737537560624262-320.webp",
@@ -5192,9 +5192,9 @@
                 "height": 427
             },
             {
-                "src": "images/trips/2023-shanghai/f8ec8737537560624262-386.webp",
-                "width": 386,
-                "height": 515
+                "src": "images/trips/2023-shanghai/f8ec8737537560624262-768.avif",
+                "width": 768,
+                "height": 1024
             }
         ],
         "capturedAt": null,
@@ -5209,9 +5209,9 @@
         "id": "2023-shanghai-d3a590dfc5695fbed75a",
         "tripId": "2023-shanghai",
         "approved": true,
-        "src": "images/trips/2023-shanghai/d3a590dfc5695fbed75a-386.webp",
-        "width": 386,
-        "height": 515,
+        "src": "images/trips/2023-shanghai/d3a590dfc5695fbed75a-768.avif",
+        "width": 768,
+        "height": 1024,
         "variants": [
             {
                 "src": "images/trips/2023-shanghai/d3a590dfc5695fbed75a-320.webp",
@@ -5219,9 +5219,9 @@
                 "height": 427
             },
             {
-                "src": "images/trips/2023-shanghai/d3a590dfc5695fbed75a-386.webp",
-                "width": 386,
-                "height": 515
+                "src": "images/trips/2023-shanghai/d3a590dfc5695fbed75a-768.avif",
+                "width": 768,
+                "height": 1024
             }
         ],
         "capturedAt": null,
@@ -5344,9 +5344,9 @@
         "id": "2023-shanghai-cedef002b89c56037758",
         "tripId": "2023-shanghai",
         "approved": true,
-        "src": "images/trips/2023-shanghai/cedef002b89c56037758-773.webp",
-        "width": 773,
-        "height": 580,
+        "src": "images/trips/2023-shanghai/cedef002b89c56037758-1024.avif",
+        "width": 1024,
+        "height": 768,
         "variants": [
             {
                 "src": "images/trips/2023-shanghai/cedef002b89c56037758-320.webp",
@@ -5354,9 +5354,9 @@
                 "height": 240
             },
             {
-                "src": "images/trips/2023-shanghai/cedef002b89c56037758-773.webp",
-                "width": 773,
-                "height": 580
+                "src": "images/trips/2023-shanghai/cedef002b89c56037758-1024.avif",
+                "width": 1024,
+                "height": 768
             }
         ],
         "capturedAt": null,
@@ -5506,9 +5506,9 @@
         "id": "2023-shanghai-e6b6ab082d7afe83b70d",
         "tripId": "2023-shanghai",
         "approved": true,
-        "src": "images/trips/2023-shanghai/e6b6ab082d7afe83b70d-386.webp",
-        "width": 386,
-        "height": 515,
+        "src": "images/trips/2023-shanghai/e6b6ab082d7afe83b70d-768.avif",
+        "width": 768,
+        "height": 1024,
         "variants": [
             {
                 "src": "images/trips/2023-shanghai/e6b6ab082d7afe83b70d-320.webp",
@@ -5516,9 +5516,9 @@
                 "height": 427
             },
             {
-                "src": "images/trips/2023-shanghai/e6b6ab082d7afe83b70d-386.webp",
-                "width": 386,
-                "height": 515
+                "src": "images/trips/2023-shanghai/e6b6ab082d7afe83b70d-768.avif",
+                "width": 768,
+                "height": 1024
             }
         ],
         "capturedAt": null,
@@ -5533,9 +5533,9 @@
         "id": "2023-shanghai-4221728ab2875069e614",
         "tripId": "2023-shanghai",
         "approved": true,
-        "src": "images/trips/2023-shanghai/4221728ab2875069e614-386.webp",
-        "width": 386,
-        "height": 515,
+        "src": "images/trips/2023-shanghai/4221728ab2875069e614-768.avif",
+        "width": 768,
+        "height": 1024,
         "variants": [
             {
                 "src": "images/trips/2023-shanghai/4221728ab2875069e614-320.webp",
@@ -5543,9 +5543,9 @@
                 "height": 427
             },
             {
-                "src": "images/trips/2023-shanghai/4221728ab2875069e614-386.webp",
-                "width": 386,
-                "height": 515
+                "src": "images/trips/2023-shanghai/4221728ab2875069e614-768.avif",
+                "width": 768,
+                "height": 1024
             }
         ],
         "capturedAt": null,
@@ -5560,9 +5560,9 @@
         "id": "2023-shanghai-0a7c660e39913c1dfe94",
         "tripId": "2023-shanghai",
         "approved": true,
-        "src": "images/trips/2023-shanghai/0a7c660e39913c1dfe94-386.webp",
-        "width": 386,
-        "height": 290,
+        "src": "images/trips/2023-shanghai/0a7c660e39913c1dfe94-1024.avif",
+        "width": 1024,
+        "height": 768,
         "variants": [
             {
                 "src": "images/trips/2023-shanghai/0a7c660e39913c1dfe94-320.webp",
@@ -5570,9 +5570,9 @@
                 "height": 240
             },
             {
-                "src": "images/trips/2023-shanghai/0a7c660e39913c1dfe94-386.webp",
-                "width": 386,
-                "height": 290
+                "src": "images/trips/2023-shanghai/0a7c660e39913c1dfe94-1024.avif",
+                "width": 1024,
+                "height": 768
             }
         ],
         "capturedAt": null,
@@ -5587,9 +5587,9 @@
         "id": "2023-shanghai-e76e0f862692d369fd21",
         "tripId": "2023-shanghai",
         "approved": true,
-        "src": "images/trips/2023-shanghai/e76e0f862692d369fd21-386.webp",
-        "width": 386,
-        "height": 290,
+        "src": "images/trips/2023-shanghai/e76e0f862692d369fd21-1024.avif",
+        "width": 1024,
+        "height": 768,
         "variants": [
             {
                 "src": "images/trips/2023-shanghai/e76e0f862692d369fd21-320.webp",
@@ -5597,9 +5597,9 @@
                 "height": 240
             },
             {
-                "src": "images/trips/2023-shanghai/e76e0f862692d369fd21-386.webp",
-                "width": 386,
-                "height": 290
+                "src": "images/trips/2023-shanghai/e76e0f862692d369fd21-1024.avif",
+                "width": 1024,
+                "height": 768
             }
         ],
         "capturedAt": null,
@@ -5695,9 +5695,9 @@
         "id": "2023-shanghai-3d77feee3848d8ed7ef3",
         "tripId": "2023-shanghai",
         "approved": true,
-        "src": "images/trips/2023-shanghai/3d77feee3848d8ed7ef3-386.webp",
-        "width": 386,
-        "height": 515,
+        "src": "images/trips/2023-shanghai/3d77feee3848d8ed7ef3-768.avif",
+        "width": 768,
+        "height": 1024,
         "variants": [
             {
                 "src": "images/trips/2023-shanghai/3d77feee3848d8ed7ef3-320.webp",
@@ -5705,9 +5705,9 @@
                 "height": 427
             },
             {
-                "src": "images/trips/2023-shanghai/3d77feee3848d8ed7ef3-386.webp",
-                "width": 386,
-                "height": 515
+                "src": "images/trips/2023-shanghai/3d77feee3848d8ed7ef3-768.avif",
+                "width": 768,
+                "height": 1024
             }
         ],
         "capturedAt": null,
@@ -5722,9 +5722,9 @@
         "id": "2023-shanghai-3c078ee3ef82a5f8e540",
         "tripId": "2023-shanghai",
         "approved": true,
-        "src": "images/trips/2023-shanghai/3c078ee3ef82a5f8e540-386.webp",
-        "width": 386,
-        "height": 515,
+        "src": "images/trips/2023-shanghai/3c078ee3ef82a5f8e540-768.avif",
+        "width": 768,
+        "height": 1024,
         "variants": [
             {
                 "src": "images/trips/2023-shanghai/3c078ee3ef82a5f8e540-320.webp",
@@ -5732,9 +5732,9 @@
                 "height": 427
             },
             {
-                "src": "images/trips/2023-shanghai/3c078ee3ef82a5f8e540-386.webp",
-                "width": 386,
-                "height": 515
+                "src": "images/trips/2023-shanghai/3c078ee3ef82a5f8e540-768.avif",
+                "width": 768,
+                "height": 1024
             }
         ],
         "capturedAt": null,
@@ -5776,9 +5776,9 @@
         "id": "2023-shanghai-a0986b921187747fbb59",
         "tripId": "2023-shanghai",
         "approved": true,
-        "src": "images/trips/2023-shanghai/a0986b921187747fbb59-386.webp",
-        "width": 386,
-        "height": 515,
+        "src": "images/trips/2023-shanghai/a0986b921187747fbb59-768.avif",
+        "width": 768,
+        "height": 1024,
         "variants": [
             {
                 "src": "images/trips/2023-shanghai/a0986b921187747fbb59-320.webp",
@@ -5786,9 +5786,9 @@
                 "height": 427
             },
             {
-                "src": "images/trips/2023-shanghai/a0986b921187747fbb59-386.webp",
-                "width": 386,
-                "height": 515
+                "src": "images/trips/2023-shanghai/a0986b921187747fbb59-768.avif",
+                "width": 768,
+                "height": 1024
             }
         ],
         "capturedAt": null,
@@ -5803,9 +5803,9 @@
         "id": "2023-shanghai-cb8ed074a8e3ded2a188",
         "tripId": "2023-shanghai",
         "approved": true,
-        "src": "images/trips/2023-shanghai/cb8ed074a8e3ded2a188-386.webp",
-        "width": 386,
-        "height": 515,
+        "src": "images/trips/2023-shanghai/cb8ed074a8e3ded2a188-768.avif",
+        "width": 768,
+        "height": 1024,
         "variants": [
             {
                 "src": "images/trips/2023-shanghai/cb8ed074a8e3ded2a188-320.webp",
@@ -5813,9 +5813,9 @@
                 "height": 427
             },
             {
-                "src": "images/trips/2023-shanghai/cb8ed074a8e3ded2a188-386.webp",
-                "width": 386,
-                "height": 515
+                "src": "images/trips/2023-shanghai/cb8ed074a8e3ded2a188-768.avif",
+                "width": 768,
+                "height": 1024
             }
         ],
         "capturedAt": null,
@@ -5830,9 +5830,9 @@
         "id": "2023-shanghai-cc8ccb2233a865a7a668",
         "tripId": "2023-shanghai",
         "approved": true,
-        "src": "images/trips/2023-shanghai/cc8ccb2233a865a7a668-386.webp",
-        "width": 386,
-        "height": 515,
+        "src": "images/trips/2023-shanghai/cc8ccb2233a865a7a668-768.avif",
+        "width": 768,
+        "height": 1024,
         "variants": [
             {
                 "src": "images/trips/2023-shanghai/cc8ccb2233a865a7a668-320.webp",
@@ -5840,9 +5840,9 @@
                 "height": 427
             },
             {
-                "src": "images/trips/2023-shanghai/cc8ccb2233a865a7a668-386.webp",
-                "width": 386,
-                "height": 515
+                "src": "images/trips/2023-shanghai/cc8ccb2233a865a7a668-768.avif",
+                "width": 768,
+                "height": 1024
             }
         ],
         "capturedAt": null,
@@ -5857,9 +5857,9 @@
         "id": "2023-shanghai-999af23e3e661faf9bad",
         "tripId": "2023-shanghai",
         "approved": true,
-        "src": "images/trips/2023-shanghai/999af23e3e661faf9bad-773.webp",
-        "width": 773,
-        "height": 580,
+        "src": "images/trips/2023-shanghai/999af23e3e661faf9bad-1024.avif",
+        "width": 1024,
+        "height": 768,
         "variants": [
             {
                 "src": "images/trips/2023-shanghai/999af23e3e661faf9bad-320.webp",
@@ -5867,9 +5867,9 @@
                 "height": 240
             },
             {
-                "src": "images/trips/2023-shanghai/999af23e3e661faf9bad-773.webp",
-                "width": 773,
-                "height": 580
+                "src": "images/trips/2023-shanghai/999af23e3e661faf9bad-1024.avif",
+                "width": 1024,
+                "height": 768
             }
         ],
         "capturedAt": null,
@@ -5911,9 +5911,9 @@
         "id": "2023-shanghai-cc8bb5347b888ef5711c",
         "tripId": "2023-shanghai",
         "approved": true,
-        "src": "images/trips/2023-shanghai/cc8bb5347b888ef5711c-386.webp",
-        "width": 386,
-        "height": 515,
+        "src": "images/trips/2023-shanghai/cc8bb5347b888ef5711c-768.avif",
+        "width": 768,
+        "height": 1024,
         "variants": [
             {
                 "src": "images/trips/2023-shanghai/cc8bb5347b888ef5711c-320.webp",
@@ -5921,9 +5921,9 @@
                 "height": 427
             },
             {
-                "src": "images/trips/2023-shanghai/cc8bb5347b888ef5711c-386.webp",
-                "width": 386,
-                "height": 515
+                "src": "images/trips/2023-shanghai/cc8bb5347b888ef5711c-768.avif",
+                "width": 768,
+                "height": 1024
             }
         ],
         "capturedAt": null,
@@ -5938,9 +5938,9 @@
         "id": "2023-shanghai-6ec90d2657c01fafa9d6",
         "tripId": "2023-shanghai",
         "approved": true,
-        "src": "images/trips/2023-shanghai/6ec90d2657c01fafa9d6-386.webp",
-        "width": 386,
-        "height": 515,
+        "src": "images/trips/2023-shanghai/6ec90d2657c01fafa9d6-768.avif",
+        "width": 768,
+        "height": 1024,
         "variants": [
             {
                 "src": "images/trips/2023-shanghai/6ec90d2657c01fafa9d6-320.webp",
@@ -5948,9 +5948,9 @@
                 "height": 427
             },
             {
-                "src": "images/trips/2023-shanghai/6ec90d2657c01fafa9d6-386.webp",
-                "width": 386,
-                "height": 515
+                "src": "images/trips/2023-shanghai/6ec90d2657c01fafa9d6-768.avif",
+                "width": 768,
+                "height": 1024
             }
         ],
         "capturedAt": null,
@@ -5965,9 +5965,9 @@
         "id": "2023-shanghai-fd8db483f81a8f9d4ea5",
         "tripId": "2023-shanghai",
         "approved": true,
-        "src": "images/trips/2023-shanghai/fd8db483f81a8f9d4ea5-386.webp",
-        "width": 386,
-        "height": 515,
+        "src": "images/trips/2023-shanghai/fd8db483f81a8f9d4ea5-768.avif",
+        "width": 768,
+        "height": 1024,
         "variants": [
             {
                 "src": "images/trips/2023-shanghai/fd8db483f81a8f9d4ea5-320.webp",
@@ -5975,9 +5975,9 @@
                 "height": 427
             },
             {
-                "src": "images/trips/2023-shanghai/fd8db483f81a8f9d4ea5-386.webp",
-                "width": 386,
-                "height": 515
+                "src": "images/trips/2023-shanghai/fd8db483f81a8f9d4ea5-768.avif",
+                "width": 768,
+                "height": 1024
             }
         ],
         "capturedAt": null,
@@ -5992,9 +5992,9 @@
         "id": "2023-shanghai-fc5d4d5e8c36bf80ae6a",
         "tripId": "2023-shanghai",
         "approved": true,
-        "src": "images/trips/2023-shanghai/fc5d4d5e8c36bf80ae6a-386.webp",
-        "width": 386,
-        "height": 515,
+        "src": "images/trips/2023-shanghai/fc5d4d5e8c36bf80ae6a-768.avif",
+        "width": 768,
+        "height": 1024,
         "variants": [
             {
                 "src": "images/trips/2023-shanghai/fc5d4d5e8c36bf80ae6a-320.webp",
@@ -6002,9 +6002,9 @@
                 "height": 427
             },
             {
-                "src": "images/trips/2023-shanghai/fc5d4d5e8c36bf80ae6a-386.webp",
-                "width": 386,
-                "height": 515
+                "src": "images/trips/2023-shanghai/fc5d4d5e8c36bf80ae6a-768.avif",
+                "width": 768,
+                "height": 1024
             }
         ],
         "capturedAt": null,
@@ -6019,9 +6019,9 @@
         "id": "2023-shanghai-5fef536ba3b267219eff",
         "tripId": "2023-shanghai",
         "approved": true,
-        "src": "images/trips/2023-shanghai/5fef536ba3b267219eff-773.webp",
-        "width": 773,
-        "height": 580,
+        "src": "images/trips/2023-shanghai/5fef536ba3b267219eff-1024.avif",
+        "width": 1024,
+        "height": 768,
         "variants": [
             {
                 "src": "images/trips/2023-shanghai/5fef536ba3b267219eff-320.webp",
@@ -6029,9 +6029,9 @@
                 "height": 240
             },
             {
-                "src": "images/trips/2023-shanghai/5fef536ba3b267219eff-773.webp",
-                "width": 773,
-                "height": 580
+                "src": "images/trips/2023-shanghai/5fef536ba3b267219eff-1024.avif",
+                "width": 1024,
+                "height": 768
             }
         ],
         "capturedAt": null,
@@ -6046,9 +6046,9 @@
         "id": "2023-shanghai-2aa45f38e5f868bb5b00",
         "tripId": "2023-shanghai",
         "approved": true,
-        "src": "images/trips/2023-shanghai/2aa45f38e5f868bb5b00-773.webp",
-        "width": 773,
-        "height": 580,
+        "src": "images/trips/2023-shanghai/2aa45f38e5f868bb5b00-1024.avif",
+        "width": 1024,
+        "height": 768,
         "variants": [
             {
                 "src": "images/trips/2023-shanghai/2aa45f38e5f868bb5b00-320.webp",
@@ -6056,9 +6056,9 @@
                 "height": 240
             },
             {
-                "src": "images/trips/2023-shanghai/2aa45f38e5f868bb5b00-773.webp",
-                "width": 773,
-                "height": 580
+                "src": "images/trips/2023-shanghai/2aa45f38e5f868bb5b00-1024.avif",
+                "width": 1024,
+                "height": 768
             }
         ],
         "capturedAt": null,
@@ -6127,9 +6127,9 @@
         "id": "2023-shanghai-3ccf5534c17e4830faa4",
         "tripId": "2023-shanghai",
         "approved": true,
-        "src": "images/trips/2023-shanghai/3ccf5534c17e4830faa4-773.webp",
-        "width": 773,
-        "height": 580,
+        "src": "images/trips/2023-shanghai/3ccf5534c17e4830faa4-1024.avif",
+        "width": 1024,
+        "height": 768,
         "variants": [
             {
                 "src": "images/trips/2023-shanghai/3ccf5534c17e4830faa4-320.webp",
@@ -6137,9 +6137,9 @@
                 "height": 240
             },
             {
-                "src": "images/trips/2023-shanghai/3ccf5534c17e4830faa4-773.webp",
-                "width": 773,
-                "height": 580
+                "src": "images/trips/2023-shanghai/3ccf5534c17e4830faa4-1024.avif",
+                "width": 1024,
+                "height": 768
             }
         ],
         "capturedAt": null,
@@ -6208,9 +6208,9 @@
         "id": "2023-shanghai-cace72a48bd21051b2af",
         "tripId": "2023-shanghai",
         "approved": true,
-        "src": "images/trips/2023-shanghai/cace72a48bd21051b2af-386.webp",
-        "width": 386,
-        "height": 515,
+        "src": "images/trips/2023-shanghai/cace72a48bd21051b2af-768.avif",
+        "width": 768,
+        "height": 1024,
         "variants": [
             {
                 "src": "images/trips/2023-shanghai/cace72a48bd21051b2af-320.webp",
@@ -6218,9 +6218,9 @@
                 "height": 427
             },
             {
-                "src": "images/trips/2023-shanghai/cace72a48bd21051b2af-386.webp",
-                "width": 386,
-                "height": 515
+                "src": "images/trips/2023-shanghai/cace72a48bd21051b2af-768.avif",
+                "width": 768,
+                "height": 1024
             }
         ],
         "capturedAt": null,
@@ -6235,9 +6235,9 @@
         "id": "2023-shanghai-e17c8c17b1ceaa45af00",
         "tripId": "2023-shanghai",
         "approved": true,
-        "src": "images/trips/2023-shanghai/e17c8c17b1ceaa45af00-386.webp",
-        "width": 386,
-        "height": 515,
+        "src": "images/trips/2023-shanghai/e17c8c17b1ceaa45af00-768.avif",
+        "width": 768,
+        "height": 1024,
         "variants": [
             {
                 "src": "images/trips/2023-shanghai/e17c8c17b1ceaa45af00-320.webp",
@@ -6245,9 +6245,9 @@
                 "height": 427
             },
             {
-                "src": "images/trips/2023-shanghai/e17c8c17b1ceaa45af00-386.webp",
-                "width": 386,
-                "height": 515
+                "src": "images/trips/2023-shanghai/e17c8c17b1ceaa45af00-768.avif",
+                "width": 768,
+                "height": 1024
             }
         ],
         "capturedAt": null,
@@ -6316,9 +6316,9 @@
         "id": "2023-shanghai-e92060f2db6532938998",
         "tripId": "2023-shanghai",
         "approved": true,
-        "src": "images/trips/2023-shanghai/e92060f2db6532938998-386.webp",
-        "width": 386,
-        "height": 837,
+        "src": "images/trips/2023-shanghai/e92060f2db6532938998-602.avif",
+        "width": 602,
+        "height": 1306,
         "variants": [
             {
                 "src": "images/trips/2023-shanghai/e92060f2db6532938998-320.webp",
@@ -6326,9 +6326,9 @@
                 "height": 694
             },
             {
-                "src": "images/trips/2023-shanghai/e92060f2db6532938998-386.webp",
-                "width": 386,
-                "height": 837
+                "src": "images/trips/2023-shanghai/e92060f2db6532938998-602.avif",
+                "width": 602,
+                "height": 1306
             }
         ],
         "capturedAt": null,
@@ -6343,9 +6343,9 @@
         "id": "2023-shanghai-8747652179d36a6cc064",
         "tripId": "2023-shanghai",
         "approved": true,
-        "src": "images/trips/2023-shanghai/8747652179d36a6cc064-386.webp",
-        "width": 386,
-        "height": 837,
+        "src": "images/trips/2023-shanghai/8747652179d36a6cc064-602.avif",
+        "width": 602,
+        "height": 1306,
         "variants": [
             {
                 "src": "images/trips/2023-shanghai/8747652179d36a6cc064-320.webp",
@@ -6353,9 +6353,9 @@
                 "height": 694
             },
             {
-                "src": "images/trips/2023-shanghai/8747652179d36a6cc064-386.webp",
-                "width": 386,
-                "height": 837
+                "src": "images/trips/2023-shanghai/8747652179d36a6cc064-602.avif",
+                "width": 602,
+                "height": 1306
             }
         ],
         "capturedAt": null,
@@ -6397,9 +6397,9 @@
         "id": "2023-shanghai-017224c643427871d241",
         "tripId": "2023-shanghai",
         "approved": true,
-        "src": "images/trips/2023-shanghai/017224c643427871d241-773.webp",
-        "width": 773,
-        "height": 580,
+        "src": "images/trips/2023-shanghai/017224c643427871d241-1024.avif",
+        "width": 1024,
+        "height": 768,
         "variants": [
             {
                 "src": "images/trips/2023-shanghai/017224c643427871d241-320.webp",
@@ -6407,9 +6407,9 @@
                 "height": 240
             },
             {
-                "src": "images/trips/2023-shanghai/017224c643427871d241-773.webp",
-                "width": 773,
-                "height": 580
+                "src": "images/trips/2023-shanghai/017224c643427871d241-1024.avif",
+                "width": 1024,
+                "height": 768
             }
         ],
         "capturedAt": null,
@@ -6424,9 +6424,9 @@
         "id": "2023-shanghai-fa3c5128aafa507921d5",
         "tripId": "2023-shanghai",
         "approved": true,
-        "src": "images/trips/2023-shanghai/fa3c5128aafa507921d5-773.webp",
-        "width": 773,
-        "height": 580,
+        "src": "images/trips/2023-shanghai/fa3c5128aafa507921d5-1024.avif",
+        "width": 1024,
+        "height": 768,
         "variants": [
             {
                 "src": "images/trips/2023-shanghai/fa3c5128aafa507921d5-320.webp",
@@ -6434,9 +6434,9 @@
                 "height": 240
             },
             {
-                "src": "images/trips/2023-shanghai/fa3c5128aafa507921d5-773.webp",
-                "width": 773,
-                "height": 580
+                "src": "images/trips/2023-shanghai/fa3c5128aafa507921d5-1024.avif",
+                "width": 1024,
+                "height": 768
             }
         ],
         "capturedAt": null,
@@ -6451,9 +6451,9 @@
         "id": "2023-shanghai-077805fc1356d609cd3c",
         "tripId": "2023-shanghai",
         "approved": true,
-        "src": "images/trips/2023-shanghai/077805fc1356d609cd3c-773.webp",
-        "width": 773,
-        "height": 580,
+        "src": "images/trips/2023-shanghai/077805fc1356d609cd3c-1024.avif",
+        "width": 1024,
+        "height": 768,
         "variants": [
             {
                 "src": "images/trips/2023-shanghai/077805fc1356d609cd3c-320.webp",
@@ -6461,9 +6461,9 @@
                 "height": 240
             },
             {
-                "src": "images/trips/2023-shanghai/077805fc1356d609cd3c-773.webp",
-                "width": 773,
-                "height": 580
+                "src": "images/trips/2023-shanghai/077805fc1356d609cd3c-1024.avif",
+                "width": 1024,
+                "height": 768
             }
         ],
         "capturedAt": null,
@@ -6478,9 +6478,9 @@
         "id": "2023-shanghai-c5b0491e29a53952eb9e",
         "tripId": "2023-shanghai",
         "approved": true,
-        "src": "images/trips/2023-shanghai/c5b0491e29a53952eb9e-773.webp",
-        "width": 773,
-        "height": 580,
+        "src": "images/trips/2023-shanghai/c5b0491e29a53952eb9e-1024.avif",
+        "width": 1024,
+        "height": 768,
         "variants": [
             {
                 "src": "images/trips/2023-shanghai/c5b0491e29a53952eb9e-320.webp",
@@ -6488,9 +6488,9 @@
                 "height": 240
             },
             {
-                "src": "images/trips/2023-shanghai/c5b0491e29a53952eb9e-773.webp",
-                "width": 773,
-                "height": 580
+                "src": "images/trips/2023-shanghai/c5b0491e29a53952eb9e-1024.avif",
+                "width": 1024,
+                "height": 768
             }
         ],
         "capturedAt": null,
@@ -6505,9 +6505,9 @@
         "id": "2023-shanghai-69c7d2f22498cfd61e97",
         "tripId": "2023-shanghai",
         "approved": true,
-        "src": "images/trips/2023-shanghai/69c7d2f22498cfd61e97-773.webp",
-        "width": 773,
-        "height": 580,
+        "src": "images/trips/2023-shanghai/69c7d2f22498cfd61e97-1024.avif",
+        "width": 1024,
+        "height": 768,
         "variants": [
             {
                 "src": "images/trips/2023-shanghai/69c7d2f22498cfd61e97-320.webp",
@@ -6515,9 +6515,9 @@
                 "height": 240
             },
             {
-                "src": "images/trips/2023-shanghai/69c7d2f22498cfd61e97-773.webp",
-                "width": 773,
-                "height": 580
+                "src": "images/trips/2023-shanghai/69c7d2f22498cfd61e97-1024.avif",
+                "width": 1024,
+                "height": 768
             }
         ],
         "capturedAt": null,
@@ -6532,9 +6532,9 @@
         "id": "2023-shanghai-e1defe7a87c6831c1c9d",
         "tripId": "2023-shanghai",
         "approved": true,
-        "src": "images/trips/2023-shanghai/e1defe7a87c6831c1c9d-773.webp",
-        "width": 773,
-        "height": 580,
+        "src": "images/trips/2023-shanghai/e1defe7a87c6831c1c9d-1024.avif",
+        "width": 1024,
+        "height": 768,
         "variants": [
             {
                 "src": "images/trips/2023-shanghai/e1defe7a87c6831c1c9d-320.webp",
@@ -6542,9 +6542,9 @@
                 "height": 240
             },
             {
-                "src": "images/trips/2023-shanghai/e1defe7a87c6831c1c9d-773.webp",
-                "width": 773,
-                "height": 580
+                "src": "images/trips/2023-shanghai/e1defe7a87c6831c1c9d-1024.avif",
+                "width": 1024,
+                "height": 768
             }
         ],
         "capturedAt": null,
@@ -6559,9 +6559,9 @@
         "id": "2023-shanghai-1a67dce793eaf10130c3",
         "tripId": "2023-shanghai",
         "approved": true,
-        "src": "images/trips/2023-shanghai/1a67dce793eaf10130c3-386.webp",
-        "width": 386,
-        "height": 515,
+        "src": "images/trips/2023-shanghai/1a67dce793eaf10130c3-768.avif",
+        "width": 768,
+        "height": 1024,
         "variants": [
             {
                 "src": "images/trips/2023-shanghai/1a67dce793eaf10130c3-320.webp",
@@ -6569,9 +6569,9 @@
                 "height": 427
             },
             {
-                "src": "images/trips/2023-shanghai/1a67dce793eaf10130c3-386.webp",
-                "width": 386,
-                "height": 515
+                "src": "images/trips/2023-shanghai/1a67dce793eaf10130c3-768.avif",
+                "width": 768,
+                "height": 1024
             }
         ],
         "capturedAt": null,
@@ -6586,9 +6586,9 @@
         "id": "2023-shanghai-1f8744456eda97bd6614",
         "tripId": "2023-shanghai",
         "approved": true,
-        "src": "images/trips/2023-shanghai/1f8744456eda97bd6614-386.webp",
-        "width": 386,
-        "height": 515,
+        "src": "images/trips/2023-shanghai/1f8744456eda97bd6614-768.avif",
+        "width": 768,
+        "height": 1024,
         "variants": [
             {
                 "src": "images/trips/2023-shanghai/1f8744456eda97bd6614-320.webp",
@@ -6596,9 +6596,9 @@
                 "height": 427
             },
             {
-                "src": "images/trips/2023-shanghai/1f8744456eda97bd6614-386.webp",
-                "width": 386,
-                "height": 515
+                "src": "images/trips/2023-shanghai/1f8744456eda97bd6614-768.avif",
+                "width": 768,
+                "height": 1024
             }
         ],
         "capturedAt": null,
@@ -6613,9 +6613,9 @@
         "id": "2023-shanghai-e347148f3c832a8916de",
         "tripId": "2023-shanghai",
         "approved": true,
-        "src": "images/trips/2023-shanghai/e347148f3c832a8916de-386.webp",
-        "width": 386,
-        "height": 515,
+        "src": "images/trips/2023-shanghai/e347148f3c832a8916de-768.avif",
+        "width": 768,
+        "height": 1024,
         "variants": [
             {
                 "src": "images/trips/2023-shanghai/e347148f3c832a8916de-320.webp",
@@ -6623,9 +6623,9 @@
                 "height": 427
             },
             {
-                "src": "images/trips/2023-shanghai/e347148f3c832a8916de-386.webp",
-                "width": 386,
-                "height": 515
+                "src": "images/trips/2023-shanghai/e347148f3c832a8916de-768.avif",
+                "width": 768,
+                "height": 1024
             }
         ],
         "capturedAt": null,
@@ -6640,9 +6640,9 @@
         "id": "2023-shanghai-2a544dccbe5dcc5bfa80",
         "tripId": "2023-shanghai",
         "approved": true,
-        "src": "images/trips/2023-shanghai/2a544dccbe5dcc5bfa80-386.webp",
-        "width": 386,
-        "height": 515,
+        "src": "images/trips/2023-shanghai/2a544dccbe5dcc5bfa80-768.avif",
+        "width": 768,
+        "height": 1024,
         "variants": [
             {
                 "src": "images/trips/2023-shanghai/2a544dccbe5dcc5bfa80-320.webp",
@@ -6650,9 +6650,9 @@
                 "height": 427
             },
             {
-                "src": "images/trips/2023-shanghai/2a544dccbe5dcc5bfa80-386.webp",
-                "width": 386,
-                "height": 515
+                "src": "images/trips/2023-shanghai/2a544dccbe5dcc5bfa80-768.avif",
+                "width": 768,
+                "height": 1024
             }
         ],
         "capturedAt": null,
@@ -6802,9 +6802,9 @@
         "id": "2023-shanghai-ee18a8269cb7ee95a6a5",
         "tripId": "2023-shanghai",
         "approved": true,
-        "src": "images/trips/2023-shanghai/ee18a8269cb7ee95a6a5-773.webp",
-        "width": 773,
-        "height": 580,
+        "src": "images/trips/2023-shanghai/ee18a8269cb7ee95a6a5-1024.avif",
+        "width": 1024,
+        "height": 768,
         "variants": [
             {
                 "src": "images/trips/2023-shanghai/ee18a8269cb7ee95a6a5-320.webp",
@@ -6812,9 +6812,9 @@
                 "height": 240
             },
             {
-                "src": "images/trips/2023-shanghai/ee18a8269cb7ee95a6a5-773.webp",
-                "width": 773,
-                "height": 580
+                "src": "images/trips/2023-shanghai/ee18a8269cb7ee95a6a5-1024.avif",
+                "width": 1024,
+                "height": 768
             }
         ],
         "capturedAt": null,
@@ -6856,9 +6856,9 @@
         "id": "2023-shanghai-5bca1e527de733b4cf3a",
         "tripId": "2023-shanghai",
         "approved": true,
-        "src": "images/trips/2023-shanghai/5bca1e527de733b4cf3a-773.webp",
-        "width": 773,
-        "height": 580,
+        "src": "images/trips/2023-shanghai/5bca1e527de733b4cf3a-1024.avif",
+        "width": 1024,
+        "height": 768,
         "variants": [
             {
                 "src": "images/trips/2023-shanghai/5bca1e527de733b4cf3a-320.webp",
@@ -6866,9 +6866,9 @@
                 "height": 240
             },
             {
-                "src": "images/trips/2023-shanghai/5bca1e527de733b4cf3a-773.webp",
-                "width": 773,
-                "height": 580
+                "src": "images/trips/2023-shanghai/5bca1e527de733b4cf3a-1024.avif",
+                "width": 1024,
+                "height": 768
             }
         ],
         "capturedAt": null,
@@ -7207,9 +7207,9 @@
         "id": "2023-shanghai-8dc769f72a3cc4a8d76d",
         "tripId": "2023-shanghai",
         "approved": true,
-        "src": "images/trips/2023-shanghai/8dc769f72a3cc4a8d76d-386.webp",
-        "width": 386,
-        "height": 515,
+        "src": "images/trips/2023-shanghai/8dc769f72a3cc4a8d76d-768.avif",
+        "width": 768,
+        "height": 1024,
         "variants": [
             {
                 "src": "images/trips/2023-shanghai/8dc769f72a3cc4a8d76d-320.webp",
@@ -7217,9 +7217,9 @@
                 "height": 427
             },
             {
-                "src": "images/trips/2023-shanghai/8dc769f72a3cc4a8d76d-386.webp",
-                "width": 386,
-                "height": 515
+                "src": "images/trips/2023-shanghai/8dc769f72a3cc4a8d76d-768.avif",
+                "width": 768,
+                "height": 1024
             }
         ],
         "capturedAt": null,
@@ -7234,9 +7234,9 @@
         "id": "2023-shanghai-322f1cfbcc28666cf2a4",
         "tripId": "2023-shanghai",
         "approved": true,
-        "src": "images/trips/2023-shanghai/322f1cfbcc28666cf2a4-386.webp",
-        "width": 386,
-        "height": 515,
+        "src": "images/trips/2023-shanghai/322f1cfbcc28666cf2a4-768.avif",
+        "width": 768,
+        "height": 1024,
         "variants": [
             {
                 "src": "images/trips/2023-shanghai/322f1cfbcc28666cf2a4-320.webp",
@@ -7244,9 +7244,9 @@
                 "height": 427
             },
             {
-                "src": "images/trips/2023-shanghai/322f1cfbcc28666cf2a4-386.webp",
-                "width": 386,
-                "height": 515
+                "src": "images/trips/2023-shanghai/322f1cfbcc28666cf2a4-768.avif",
+                "width": 768,
+                "height": 1024
             }
         ],
         "capturedAt": null,
@@ -7288,9 +7288,9 @@
         "id": "2023-shanghai-3e1e66199d5a66e04b5b",
         "tripId": "2023-shanghai",
         "approved": true,
-        "src": "images/trips/2023-shanghai/3e1e66199d5a66e04b5b-386.webp",
-        "width": 386,
-        "height": 515,
+        "src": "images/trips/2023-shanghai/3e1e66199d5a66e04b5b-768.avif",
+        "width": 768,
+        "height": 1024,
         "variants": [
             {
                 "src": "images/trips/2023-shanghai/3e1e66199d5a66e04b5b-320.webp",
@@ -7298,9 +7298,9 @@
                 "height": 427
             },
             {
-                "src": "images/trips/2023-shanghai/3e1e66199d5a66e04b5b-386.webp",
-                "width": 386,
-                "height": 515
+                "src": "images/trips/2023-shanghai/3e1e66199d5a66e04b5b-768.avif",
+                "width": 768,
+                "height": 1024
             }
         ],
         "capturedAt": null,
@@ -7315,9 +7315,9 @@
         "id": "2023-shanghai-3059183f2b7232a4595e",
         "tripId": "2023-shanghai",
         "approved": true,
-        "src": "images/trips/2023-shanghai/3059183f2b7232a4595e-773.webp",
-        "width": 773,
-        "height": 580,
+        "src": "images/trips/2023-shanghai/3059183f2b7232a4595e-1024.avif",
+        "width": 1024,
+        "height": 768,
         "variants": [
             {
                 "src": "images/trips/2023-shanghai/3059183f2b7232a4595e-320.webp",
@@ -7325,9 +7325,9 @@
                 "height": 240
             },
             {
-                "src": "images/trips/2023-shanghai/3059183f2b7232a4595e-773.webp",
-                "width": 773,
-                "height": 580
+                "src": "images/trips/2023-shanghai/3059183f2b7232a4595e-1024.avif",
+                "width": 1024,
+                "height": 768
             }
         ],
         "capturedAt": null,
@@ -7342,9 +7342,9 @@
         "id": "2023-shanghai-02efbdac23d6d8a3de90",
         "tripId": "2023-shanghai",
         "approved": true,
-        "src": "images/trips/2023-shanghai/02efbdac23d6d8a3de90-773.webp",
-        "width": 773,
-        "height": 580,
+        "src": "images/trips/2023-shanghai/02efbdac23d6d8a3de90-1024.avif",
+        "width": 1024,
+        "height": 768,
         "variants": [
             {
                 "src": "images/trips/2023-shanghai/02efbdac23d6d8a3de90-320.webp",
@@ -7352,9 +7352,9 @@
                 "height": 240
             },
             {
-                "src": "images/trips/2023-shanghai/02efbdac23d6d8a3de90-773.webp",
-                "width": 773,
-                "height": 580
+                "src": "images/trips/2023-shanghai/02efbdac23d6d8a3de90-1024.avif",
+                "width": 1024,
+                "height": 768
             }
         ],
         "capturedAt": null,
@@ -7369,9 +7369,9 @@
         "id": "2023-shanghai-e87eab39ae08d3e9341b",
         "tripId": "2023-shanghai",
         "approved": true,
-        "src": "images/trips/2023-shanghai/e87eab39ae08d3e9341b-386.webp",
-        "width": 386,
-        "height": 515,
+        "src": "images/trips/2023-shanghai/e87eab39ae08d3e9341b-768.avif",
+        "width": 768,
+        "height": 1024,
         "variants": [
             {
                 "src": "images/trips/2023-shanghai/e87eab39ae08d3e9341b-320.webp",
@@ -7379,9 +7379,9 @@
                 "height": 427
             },
             {
-                "src": "images/trips/2023-shanghai/e87eab39ae08d3e9341b-386.webp",
-                "width": 386,
-                "height": 515
+                "src": "images/trips/2023-shanghai/e87eab39ae08d3e9341b-768.avif",
+                "width": 768,
+                "height": 1024
             }
         ],
         "capturedAt": null,
@@ -7396,9 +7396,9 @@
         "id": "2023-shanghai-a047af730324615129e6",
         "tripId": "2023-shanghai",
         "approved": true,
-        "src": "images/trips/2023-shanghai/a047af730324615129e6-773.webp",
-        "width": 773,
-        "height": 435,
+        "src": "images/trips/2023-shanghai/a047af730324615129e6-1182.avif",
+        "width": 1182,
+        "height": 665,
         "variants": [
             {
                 "src": "images/trips/2023-shanghai/a047af730324615129e6-320.webp",
@@ -7406,9 +7406,9 @@
                 "height": 180
             },
             {
-                "src": "images/trips/2023-shanghai/a047af730324615129e6-773.webp",
-                "width": 773,
-                "height": 435
+                "src": "images/trips/2023-shanghai/a047af730324615129e6-1182.avif",
+                "width": 1182,
+                "height": 665
             }
         ],
         "capturedAt": null,
@@ -7423,9 +7423,9 @@
         "id": "2023-shanghai-30ef0a07283cd9cc7cff",
         "tripId": "2023-shanghai",
         "approved": true,
-        "src": "images/trips/2023-shanghai/30ef0a07283cd9cc7cff-773.webp",
-        "width": 773,
-        "height": 580,
+        "src": "images/trips/2023-shanghai/30ef0a07283cd9cc7cff-1024.avif",
+        "width": 1024,
+        "height": 768,
         "variants": [
             {
                 "src": "images/trips/2023-shanghai/30ef0a07283cd9cc7cff-320.webp",
@@ -7433,9 +7433,9 @@
                 "height": 240
             },
             {
-                "src": "images/trips/2023-shanghai/30ef0a07283cd9cc7cff-773.webp",
-                "width": 773,
-                "height": 580
+                "src": "images/trips/2023-shanghai/30ef0a07283cd9cc7cff-1024.avif",
+                "width": 1024,
+                "height": 768
             }
         ],
         "capturedAt": null,
@@ -7450,9 +7450,9 @@
         "id": "2023-shanghai-95c3c894cad1db006303",
         "tripId": "2023-shanghai",
         "approved": true,
-        "src": "images/trips/2023-shanghai/95c3c894cad1db006303-773.webp",
-        "width": 773,
-        "height": 1434,
+        "src": "images/trips/2023-shanghai/95c3c894cad1db006303-1178.avif",
+        "width": 1178,
+        "height": 2186,
         "variants": [
             {
                 "src": "images/trips/2023-shanghai/95c3c894cad1db006303-320.webp",
@@ -7460,9 +7460,9 @@
                 "height": 594
             },
             {
-                "src": "images/trips/2023-shanghai/95c3c894cad1db006303-773.webp",
-                "width": 773,
-                "height": 1434
+                "src": "images/trips/2023-shanghai/95c3c894cad1db006303-1178.avif",
+                "width": 1178,
+                "height": 2186
             }
         ],
         "capturedAt": null,
@@ -7477,9 +7477,9 @@
         "id": "2023-shanghai-f82381a0067b7c8b5ae0",
         "tripId": "2023-shanghai",
         "approved": true,
-        "src": "images/trips/2023-shanghai/f82381a0067b7c8b5ae0-386.webp",
-        "width": 386,
-        "height": 515,
+        "src": "images/trips/2023-shanghai/f82381a0067b7c8b5ae0-768.avif",
+        "width": 768,
+        "height": 1024,
         "variants": [
             {
                 "src": "images/trips/2023-shanghai/f82381a0067b7c8b5ae0-320.webp",
@@ -7487,9 +7487,9 @@
                 "height": 427
             },
             {
-                "src": "images/trips/2023-shanghai/f82381a0067b7c8b5ae0-386.webp",
-                "width": 386,
-                "height": 515
+                "src": "images/trips/2023-shanghai/f82381a0067b7c8b5ae0-768.avif",
+                "width": 768,
+                "height": 1024
             }
         ],
         "capturedAt": null,
@@ -7504,9 +7504,9 @@
         "id": "2023-shanghai-fa1d6be09b4edfd19de9",
         "tripId": "2023-shanghai",
         "approved": true,
-        "src": "images/trips/2023-shanghai/fa1d6be09b4edfd19de9-386.webp",
-        "width": 386,
-        "height": 515,
+        "src": "images/trips/2023-shanghai/fa1d6be09b4edfd19de9-768.avif",
+        "width": 768,
+        "height": 1024,
         "variants": [
             {
                 "src": "images/trips/2023-shanghai/fa1d6be09b4edfd19de9-320.webp",
@@ -7514,9 +7514,9 @@
                 "height": 427
             },
             {
-                "src": "images/trips/2023-shanghai/fa1d6be09b4edfd19de9-386.webp",
-                "width": 386,
-                "height": 515
+                "src": "images/trips/2023-shanghai/fa1d6be09b4edfd19de9-768.avif",
+                "width": 768,
+                "height": 1024
             }
         ],
         "capturedAt": null,
@@ -7531,9 +7531,9 @@
         "id": "2023-shanghai-92a2bbb6710db0c92c40",
         "tripId": "2023-shanghai",
         "approved": true,
-        "src": "images/trips/2023-shanghai/92a2bbb6710db0c92c40-386.webp",
-        "width": 386,
-        "height": 290,
+        "src": "images/trips/2023-shanghai/92a2bbb6710db0c92c40-1024.avif",
+        "width": 1024,
+        "height": 768,
         "variants": [
             {
                 "src": "images/trips/2023-shanghai/92a2bbb6710db0c92c40-320.webp",
@@ -7541,9 +7541,9 @@
                 "height": 240
             },
             {
-                "src": "images/trips/2023-shanghai/92a2bbb6710db0c92c40-386.webp",
-                "width": 386,
-                "height": 290
+                "src": "images/trips/2023-shanghai/92a2bbb6710db0c92c40-1024.avif",
+                "width": 1024,
+                "height": 768
             }
         ],
         "capturedAt": null,
@@ -7558,9 +7558,9 @@
         "id": "2023-shanghai-3ce8f14b7ab1822f4d19",
         "tripId": "2023-shanghai",
         "approved": true,
-        "src": "images/trips/2023-shanghai/3ce8f14b7ab1822f4d19-386.webp",
-        "width": 386,
-        "height": 290,
+        "src": "images/trips/2023-shanghai/3ce8f14b7ab1822f4d19-1024.avif",
+        "width": 1024,
+        "height": 768,
         "variants": [
             {
                 "src": "images/trips/2023-shanghai/3ce8f14b7ab1822f4d19-320.webp",
@@ -7568,9 +7568,9 @@
                 "height": 240
             },
             {
-                "src": "images/trips/2023-shanghai/3ce8f14b7ab1822f4d19-386.webp",
-                "width": 386,
-                "height": 290
+                "src": "images/trips/2023-shanghai/3ce8f14b7ab1822f4d19-1024.avif",
+                "width": 1024,
+                "height": 768
             }
         ],
         "capturedAt": null,
@@ -7639,9 +7639,9 @@
         "id": "2023-shanghai-c5598d07f24d4f42f2c7",
         "tripId": "2023-shanghai",
         "approved": true,
-        "src": "images/trips/2023-shanghai/c5598d07f24d4f42f2c7-386.webp",
-        "width": 386,
-        "height": 515,
+        "src": "images/trips/2023-shanghai/c5598d07f24d4f42f2c7-768.avif",
+        "width": 768,
+        "height": 1024,
         "variants": [
             {
                 "src": "images/trips/2023-shanghai/c5598d07f24d4f42f2c7-320.webp",
@@ -7649,9 +7649,9 @@
                 "height": 427
             },
             {
-                "src": "images/trips/2023-shanghai/c5598d07f24d4f42f2c7-386.webp",
-                "width": 386,
-                "height": 515
+                "src": "images/trips/2023-shanghai/c5598d07f24d4f42f2c7-768.avif",
+                "width": 768,
+                "height": 1024
             }
         ],
         "capturedAt": null,
@@ -7666,9 +7666,9 @@
         "id": "2023-shanghai-1c082da45ff0ecba770a",
         "tripId": "2023-shanghai",
         "approved": true,
-        "src": "images/trips/2023-shanghai/1c082da45ff0ecba770a-386.webp",
-        "width": 386,
-        "height": 515,
+        "src": "images/trips/2023-shanghai/1c082da45ff0ecba770a-768.avif",
+        "width": 768,
+        "height": 1024,
         "variants": [
             {
                 "src": "images/trips/2023-shanghai/1c082da45ff0ecba770a-320.webp",
@@ -7676,9 +7676,9 @@
                 "height": 427
             },
             {
-                "src": "images/trips/2023-shanghai/1c082da45ff0ecba770a-386.webp",
-                "width": 386,
-                "height": 515
+                "src": "images/trips/2023-shanghai/1c082da45ff0ecba770a-768.avif",
+                "width": 768,
+                "height": 1024
             }
         ],
         "capturedAt": null,
@@ -7693,9 +7693,9 @@
         "id": "2023-shanghai-6ade7e81dc12d66da383",
         "tripId": "2023-shanghai",
         "approved": true,
-        "src": "images/trips/2023-shanghai/6ade7e81dc12d66da383-386.webp",
-        "width": 386,
-        "height": 515,
+        "src": "images/trips/2023-shanghai/6ade7e81dc12d66da383-768.avif",
+        "width": 768,
+        "height": 1024,
         "variants": [
             {
                 "src": "images/trips/2023-shanghai/6ade7e81dc12d66da383-320.webp",
@@ -7703,9 +7703,9 @@
                 "height": 427
             },
             {
-                "src": "images/trips/2023-shanghai/6ade7e81dc12d66da383-386.webp",
-                "width": 386,
-                "height": 515
+                "src": "images/trips/2023-shanghai/6ade7e81dc12d66da383-768.avif",
+                "width": 768,
+                "height": 1024
             }
         ],
         "capturedAt": null,
@@ -7720,9 +7720,9 @@
         "id": "2023-shanghai-22837e04c78794ae5505",
         "tripId": "2023-shanghai",
         "approved": true,
-        "src": "images/trips/2023-shanghai/22837e04c78794ae5505-773.webp",
-        "width": 773,
-        "height": 580,
+        "src": "images/trips/2023-shanghai/22837e04c78794ae5505-1024.avif",
+        "width": 1024,
+        "height": 768,
         "variants": [
             {
                 "src": "images/trips/2023-shanghai/22837e04c78794ae5505-320.webp",
@@ -7730,9 +7730,9 @@
                 "height": 240
             },
             {
-                "src": "images/trips/2023-shanghai/22837e04c78794ae5505-773.webp",
-                "width": 773,
-                "height": 580
+                "src": "images/trips/2023-shanghai/22837e04c78794ae5505-1024.avif",
+                "width": 1024,
+                "height": 768
             }
         ],
         "capturedAt": null,

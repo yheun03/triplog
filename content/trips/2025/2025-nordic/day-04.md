@@ -10,7 +10,7 @@
 
 남친보러 북유럽 7박 7일 ㅣ
 
-![VR 열차로 헬싱키 복귀 / 사진 1 / 사실 오늘은 진짜 이동일이라,,,](images/trips/2025-nordic/6a2bcf0c6d192467919a-773.webp)
+![VR 열차로 헬싱키 복귀 / 사진 1 / 사실 오늘은 진짜 이동일이라,,,](images/trips/2025-nordic/6a2bcf0c6d192467919a-1536.avif)
 
 23~30 DEC 2025 사실 오늘은 진짜 이동일이라,,, 쓸게 없다.
 
@@ -34,9 +34,9 @@ McDonald's Rovaniemi Lampela
 
 핀에어 탑승 24시간 전이라 체크인이 열려, 좌석을 지정했다.
 
-![VR 열차로 헬싱키 복귀 / 사진 7 / 헬싱키로 가기 위해 밖으로 나오니](images/trips/2025-nordic/d82fc93cc14c6b47b0fc-386.webp)
+![VR 열차로 헬싱키 복귀 / 사진 7 / 헬싱키로 가기 위해 밖으로 나오니](images/trips/2025-nordic/d82fc93cc14c6b47b0fc-768.avif)
 
-![VR 열차로 헬싱키 복귀 / 사진 8 / 헬싱키로 가기 위해 밖으로 나오니](images/trips/2025-nordic/4e6393070a8752a8f7bb-386.webp)
+![VR 열차로 헬싱키 복귀 / 사진 8 / 헬싱키로 가기 위해 밖으로 나오니](images/trips/2025-nordic/4e6393070a8752a8f7bb-768.avif)
 
 헬싱키로 가기 위해 밖으로 나오니 일출이길래 사진을 열심히 찍었다.
 
@@ -64,11 +64,11 @@ McDonald's Rovaniemi Lampela
 
 조심히 잘 가자~
 
-![VR 열차로 헬싱키 복귀 / 사진 15 / 09:22분에 출발해서 17:39분에 도착하는 횡단 열차라](images/trips/2025-nordic/2bffb8d6ccbab9cfd7f0-386.webp)
+![VR 열차로 헬싱키 복귀 / 사진 15 / 09:22분에 출발해서 17:39분에 도착하는 횡단 열차라](images/trips/2025-nordic/2bffb8d6ccbab9cfd7f0-768.avif)
 
-![VR 열차로 헬싱키 복귀 / 사진 16 / 09:22분에 출발해서 17:39분에 도착하는 횡단 열차라](images/trips/2025-nordic/1b9854590039c1aacbe6-386.webp)
+![VR 열차로 헬싱키 복귀 / 사진 16 / 09:22분에 출발해서 17:39분에 도착하는 횡단 열차라](images/trips/2025-nordic/1b9854590039c1aacbe6-768.avif)
 
-![VR 열차로 헬싱키 복귀 / 사진 17 / 09:22분에 출발해서 17:39분에 도착하는 횡단 열차라](images/trips/2025-nordic/fbd158fc5b7f29078b25-386.webp)
+![VR 열차로 헬싱키 복귀 / 사진 17 / 09:22분에 출발해서 17:39분에 도착하는 횡단 열차라](images/trips/2025-nordic/fbd158fc5b7f29078b25-768.avif)
 
 09:22분에 출발해서 17:39분에 도착하는 횡단 열차라 진짜 지루하게 잘 갔다. VR열차 문 여는 법\!
 
@@ -76,21 +76,21 @@ McDonald's Rovaniemi Lampela
 
 이번엔 확실히 상위 클래스라 그런가 물도 주고, 특히 벽을 바라보는 의자는 45도마다 회전이 가능해서 편하게 왔다.
 
-![VR 열차로 헬싱키 복귀 / 사진 19 / 하지만,, 이심이 제대로 터지지 않아](images/trips/2025-nordic/213df0afa5171553f0dc-386.webp)
+![VR 열차로 헬싱키 복귀 / 사진 19 / 하지만,, 이심이 제대로 터지지 않아](images/trips/2025-nordic/213df0afa5171553f0dc-1536.avif)
 
-![VR 열차로 헬싱키 복귀 / 사진 20 / 하지만,, 이심이 제대로 터지지 않아](images/trips/2025-nordic/cd50501be7731c9964be-386.webp)
+![VR 열차로 헬싱키 복귀 / 사진 20 / 하지만,, 이심이 제대로 터지지 않아](images/trips/2025-nordic/cd50501be7731c9964be-1536.avif)
 
-![VR 열차로 헬싱키 복귀 / 사진 21 / 하지만,, 이심이 제대로 터지지 않아](images/trips/2025-nordic/eec678d527ca98fc99a0-386.webp)
+![VR 열차로 헬싱키 복귀 / 사진 21 / 하지만,, 이심이 제대로 터지지 않아](images/trips/2025-nordic/eec678d527ca98fc99a0-1536.avif)
 
-![VR 열차로 헬싱키 복귀 / 사진 22 / 하지만,, 이심이 제대로 터지지 않아](images/trips/2025-nordic/a0d13fafa369391af6fd-386.webp)
+![VR 열차로 헬싱키 복귀 / 사진 22 / 하지만,, 이심이 제대로 터지지 않아](images/trips/2025-nordic/a0d13fafa369391af6fd-1536.avif)
 
 하지만,, 이심이 제대로 터지지 않아 초반엔 그냥 자면서 왔다.
 
-![VR 열차로 헬싱키 복귀 / 사진 23 / 바로 옆 칸인 Ekstra Calm에 방문해봤는데](images/trips/2025-nordic/2fd32c63eac188bf0bf2-386.webp)
+![VR 열차로 헬싱키 복귀 / 사진 23 / 바로 옆 칸인 Ekstra Calm에 방문해봤는데](images/trips/2025-nordic/2fd32c63eac188bf0bf2-768.avif)
 
-![VR 열차로 헬싱키 복귀 / 사진 24 / 바로 옆 칸인 Ekstra Calm에 방문해봤는데](images/trips/2025-nordic/f677e3f01e9ef87be64f-386.webp)
+![VR 열차로 헬싱키 복귀 / 사진 24 / 바로 옆 칸인 Ekstra Calm에 방문해봤는데](images/trips/2025-nordic/f677e3f01e9ef87be64f-768.avif)
 
-![VR 열차로 헬싱키 복귀 / 사진 25 / 바로 옆 칸인 Ekstra Calm에 방문해봤는데](images/trips/2025-nordic/002d1ae34530cd2f33ae-386.webp)
+![VR 열차로 헬싱키 복귀 / 사진 25 / 바로 옆 칸인 Ekstra Calm에 방문해봤는데](images/trips/2025-nordic/002d1ae34530cd2f33ae-768.avif)
 
 바로 옆 칸인 Ekstra Calm에 방문해봤는데 여긴 물 뿐 아니라 커피와 스낵, 우유, 두유를 비치해 두었다. 슝슝
 
@@ -98,7 +98,7 @@ McDonald's Rovaniemi Lampela
 
 비싼 클래스라 테이블도 있네~ 그렇게 해서 헬싱키 역에서 하차하려는데 문득 ㅅㅁ이가 그 전에 내리면 숙소 근처라고 해서
 
-![VR 열차로 헬싱키 복귀 / 사진 27 / 반타 역에서 내렸다.](images/trips/2025-nordic/332edbbb7ef9a441cdef-773.webp)
+![VR 열차로 헬싱키 복귀 / 사진 27 / 반타 역에서 내렸다.](images/trips/2025-nordic/332edbbb7ef9a441cdef-1536.avif)
 
 반타 역에서 내렸다.
 
@@ -118,9 +118,9 @@ McDonald's Rovaniemi Lampela
 
 스위스보다 비싼 착즙기계;; 호텔까지 걸어갈까 하다가
 
-![VR 열차로 헬싱키 복귀 / 사진 32 / 좀 멀어서,, 그냥 우버 불렀다.](images/trips/2025-nordic/924b6df9e3c9bdbb692b-386.webp)
+![VR 열차로 헬싱키 복귀 / 사진 32 / 좀 멀어서,, 그냥 우버 불렀다.](images/trips/2025-nordic/924b6df9e3c9bdbb692b-768.avif)
 
-![VR 열차로 헬싱키 복귀 / 사진 33 / 좀 멀어서,, 그냥 우버 불렀다.](images/trips/2025-nordic/956529e19241f55589a8-386.webp)
+![VR 열차로 헬싱키 복귀 / 사진 33 / 좀 멀어서,, 그냥 우버 불렀다.](images/trips/2025-nordic/956529e19241f55589a8-768.avif)
 
 아이오닉\! 좀 멀어서,, 그냥 우버 불렀다. ㅅㅁ이 이모님 민생지원금 만세,,,
 
@@ -148,9 +148,9 @@ K-뷰티;; 올라갈때 사우나와 수영장을 무료로 이용할 수 있다
 
 남성 전용 사우나가 어디에 있는지 안내가 부족해서 지하 1층 문 앞에서 여성이라고 보여서 바로 올라갔다.
 
-![VR 열차로 헬싱키 복귀 / 사진 40 / 남성은 1층 수영장 옆에 딸려있어서,](images/trips/2025-nordic/65aa0a7261ff4eda6adc-386.webp)
+![VR 열차로 헬싱키 복귀 / 사진 40 / 남성은 1층 수영장 옆에 딸려있어서,](images/trips/2025-nordic/65aa0a7261ff4eda6adc-768.avif)
 
-![VR 열차로 헬싱키 복귀 / 사진 41 / 남성은 1층 수영장 옆에 딸려있어서,](images/trips/2025-nordic/ee31db8160160f7d6786-386.webp)
+![VR 열차로 헬싱키 복귀 / 사진 41 / 남성은 1층 수영장 옆에 딸려있어서,](images/trips/2025-nordic/ee31db8160160f7d6786-768.avif)
 
 남성은 1층 수영장 옆에 딸려있어서, 문 열고 왼쪽으로 쭉가면 있다.
 
@@ -158,9 +158,9 @@ K-뷰티;; 올라갈때 사우나와 수영장을 무료로 이용할 수 있다
 
 옷을 벗고 핀란드 건식 사우나를 즐겼다. 1분도 안 있었는데 땀이 엄청 나오더라;; 진짜 개운했다. 나와서 씻고 몸이 너무 뜨거워서 잠시 나갔다 오자고 ㅅㅁ이에게 말했더니 무슨 숙소 앞 피자가게까지 가더라구
 
-![VR 열차로 헬싱키 복귀 / 사진 43 / 덕분에 일회용 슬리퍼로 피자가게까지](images/trips/2025-nordic/78e883742913c9f1e4f9-386.webp)
+![VR 열차로 헬싱키 복귀 / 사진 43 / 덕분에 일회용 슬리퍼로 피자가게까지](images/trips/2025-nordic/78e883742913c9f1e4f9-768.avif)
 
-![VR 열차로 헬싱키 복귀 / 사진 44 / 덕분에 일회용 슬리퍼로 피자가게까지](images/trips/2025-nordic/d791f7ff87227a2aa6b6-386.webp)
+![VR 열차로 헬싱키 복귀 / 사진 44 / 덕분에 일회용 슬리퍼로 피자가게까지](images/trips/2025-nordic/d791f7ff87227a2aa6b6-768.avif)
 
 덕분에 일회용 슬리퍼로 피자가게까지 왕복 15분을 걸었다,, 이것도 추억이지 ㅋㅋㅋ 그래서 피자가게에선 미니몬스터 피자를 주문했다.
 
@@ -168,8 +168,8 @@ K-뷰티;; 올라갈때 사우나와 수영장을 무료로 이용할 수 있다
 
 작은 사이즈 피자 하난데 9.90 유로였다,, 그래도 맛있었어,,, 맛있게 먹고 내일을 위해 일찍 잤다\! 이날의 기록\!
 
-![VR 열차로 헬싱키 복귀 / 사진 46 / 맛있게 먹고 내일을 위해 일찍 잤다\!](images/trips/2025-nordic/91ba7b794ea54fd2e731-386.webp)
+![VR 열차로 헬싱키 복귀 / 사진 46 / 맛있게 먹고 내일을 위해 일찍 잤다\!](images/trips/2025-nordic/91ba7b794ea54fd2e731-602.avif)
 
-![VR 열차로 헬싱키 복귀 / 사진 47 / 맛있게 먹고 내일을 위해 일찍 잤다\!](images/trips/2025-nordic/4159d353691169247ab5-386.webp)
+![VR 열차로 헬싱키 복귀 / 사진 47 / 맛있게 먹고 내일을 위해 일찍 잤다\!](images/trips/2025-nordic/4159d353691169247ab5-1206.avif)
 
 [이날의 여행기 원문](https://blog.naver.com/illusion__is/224153010393)

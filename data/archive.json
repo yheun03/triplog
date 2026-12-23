@@ -520,9 +520,9 @@
         {
             "id": "2023-europe-509f0d878cddd29dc8e4",
             "tripId": "2023-europe",
-            "src": "images/trips/2023-europe/509f0d878cddd29dc8e4-773.webp",
-            "width": 773,
-            "height": 580,
+            "src": "images/trips/2023-europe/509f0d878cddd29dc8e4-2560.avif",
+            "width": 2560,
+            "height": 1920,
             "alt": "SFUVET 방문, 루체른과 취리히 산책 / 사진 75 / 이쁜 야경에 녕니 투하",
             "approved": true,
             "category": "Travel",
@@ -537,18 +537,18 @@
                     "height": 240
                 },
                 {
-                    "src": "images/trips/2023-europe/509f0d878cddd29dc8e4-773.webp",
-                    "width": 773,
-                    "height": 580
+                    "src": "images/trips/2023-europe/509f0d878cddd29dc8e4-2560.avif",
+                    "width": 2560,
+                    "height": 1920
                 }
             ]
         },
         {
             "id": "2023-shanghai-fd18e3f7984a9d19bcb0",
             "tripId": "2023-shanghai",
-            "src": "images/trips/2023-shanghai/fd18e3f7984a9d19bcb0-386.webp",
-            "width": 386,
-            "height": 290,
+            "src": "images/trips/2023-shanghai/fd18e3f7984a9d19bcb0-1024.avif",
+            "width": 1024,
+            "height": 768,
             "alt": "예원과 와이탄, 황푸강의 밤 / 사진 45 / 우리가 관광객 한 분 사진 찍어드렸는데,",
             "approved": true,
             "country": "CN",
@@ -564,18 +564,18 @@
                     "height": 240
                 },
                 {
-                    "src": "images/trips/2023-shanghai/fd18e3f7984a9d19bcb0-386.webp",
-                    "width": 386,
-                    "height": 290
+                    "src": "images/trips/2023-shanghai/fd18e3f7984a9d19bcb0-1024.avif",
+                    "width": 1024,
+                    "height": 768
                 }
             ]
         },
         {
             "id": "2023-tokyo-3e6fd856629252bef634",
             "tripId": "2023-tokyo",
-            "src": "images/trips/2023-tokyo/3e6fd856629252bef634-386.webp",
-            "width": 386,
-            "height": 290,
+            "src": "images/trips/2023-tokyo/3e6fd856629252bef634-600.avif",
+            "width": 600,
+            "height": 450,
             "alt": "스카이트리와 아사쿠사, 도쿄타워 / 사진 24 / 저 옆에 있는 황금색 똥이 유명하다며~",
             "approved": true,
             "country": "JP",
@@ -591,18 +591,18 @@
                     "height": 240
                 },
                 {
-                    "src": "images/trips/2023-tokyo/3e6fd856629252bef634-386.webp",
-                    "width": 386,
-                    "height": 290
+                    "src": "images/trips/2023-tokyo/3e6fd856629252bef634-600.avif",
+                    "width": 600,
+                    "height": 450
                 }
             ]
         },
         {
             "id": "2024-us-west-591ed84229d8febb54d8",
             "tripId": "2024-us-west",
-            "src": "images/trips/2024-us-west/591ed84229d8febb54d8-773.webp",
-            "width": 773,
-            "height": 580,
+            "src": "images/trips/2024-us-west/591ed84229d8febb54d8-1024.avif",
+            "width": 1024,
+            "height": 768,
             "alt": "LA 도착, 다저 스타디움 / 사진 124 / 키야 우리나라는 왜 이런 야구장 없냐",
             "approved": true,
             "country": "US",
@@ -618,18 +618,18 @@
                     "height": 240
                 },
                 {
-                    "src": "images/trips/2024-us-west/591ed84229d8febb54d8-773.webp",
-                    "width": 773,
-                    "height": 580
+                    "src": "images/trips/2024-us-west/591ed84229d8febb54d8-1024.avif",
+                    "width": 1024,
+                    "height": 768
                 }
             ]
         },
         {
             "id": "2025-nordic-5bb603f33b735b2c422a",
             "tripId": "2025-nordic",
-            "src": "images/trips/2025-nordic/5bb603f33b735b2c422a-386.webp",
-            "width": 386,
-            "height": 257,
+            "src": "images/trips/2025-nordic/5bb603f33b735b2c422a-1920.avif",
+            "width": 1920,
+            "height": 1280,
             "alt": "산타마을, 크리스마스의 오로라 / 사진 103 / 3형제 사진도 찍고,",
             "approved": true,
             "category": "Travel",
@@ -644,18 +644,18 @@
                     "height": 213
                 },
                 {
-                    "src": "images/trips/2025-nordic/5bb603f33b735b2c422a-386.webp",
-                    "width": 386,
-                    "height": 257
+                    "src": "images/trips/2025-nordic/5bb603f33b735b2c422a-1920.avif",
+                    "width": 1920,
+                    "height": 1280
                 }
             ]
         },
         {
             "id": "2025-singapore-496f46f33538ecba3016",
             "tripId": "2025-singapore",
-            "src": "images/trips/2025-singapore/496f46f33538ecba3016-386.webp",
-            "width": 386,
-            "height": 290,
+            "src": "images/trips/2025-singapore/496f46f33538ecba3016-1024.avif",
+            "width": 1024,
+            "height": 768,
             "alt": "내셔널 갤러리와 마리나베이 야경 / 사진 120 / 생각보다 잘 나와서 만족이야~~",
             "approved": true,
             "country": "SG",
@@ -671,18 +671,18 @@
                     "height": 240
                 },
                 {
-                    "src": "images/trips/2025-singapore/496f46f33538ecba3016-386.webp",
-                    "width": 386,
-                    "height": 290
+                    "src": "images/trips/2025-singapore/496f46f33538ecba3016-1024.avif",
+                    "width": 1024,
+                    "height": 768
                 }
             ]
         },
         {
             "id": "2025-taiwan-5d5cf6b509374081c7e0",
             "tripId": "2025-taiwan",
-            "src": "images/trips/2025-taiwan/5d5cf6b509374081c7e0-386.webp",
-            "width": 386,
-            "height": 290,
+            "src": "images/trips/2025-taiwan/5d5cf6b509374081c7e0-1024.avif",
+            "width": 1024,
+            "height": 768,
             "alt": "단수이와 미라마, 스린야시장 / 사진 60 / 난 가로로 셀카! ㅎㅈ이는 세로로 셀카를 잘 찍더라",
             "approved": true,
             "country": "TW",
@@ -698,18 +698,18 @@
                     "height": 240
                 },
                 {
-                    "src": "images/trips/2025-taiwan/5d5cf6b509374081c7e0-386.webp",
-                    "width": 386,
-                    "height": 290
+                    "src": "images/trips/2025-taiwan/5d5cf6b509374081c7e0-1024.avif",
+                    "width": 1024,
+                    "height": 768
                 }
             ]
         },
         {
             "id": "2026-guam-a8d1b208c011f7e9a899",
             "tripId": "2026-guam",
-            "src": "images/trips/2026-guam/a8d1b208c011f7e9a899-386.webp",
-            "width": 386,
-            "height": 290,
+            "src": "images/trips/2026-guam/a8d1b208c011f7e9a899-1024.avif",
+            "width": 1024,
+            "height": 768,
             "alt": "빨간 머스탱과 섬 드라이브 / 사진 32 / 와 진짜 차 너무 이쁘다,,",
             "approved": true,
             "country": "GU",
@@ -725,18 +725,18 @@
                     "height": 240
                 },
                 {
-                    "src": "images/trips/2026-guam/a8d1b208c011f7e9a899-386.webp",
-                    "width": 386,
-                    "height": 290
+                    "src": "images/trips/2026-guam/a8d1b208c011f7e9a899-1024.avif",
+                    "width": 1024,
+                    "height": 768
                 }
             ]
         },
         {
             "id": "2026-matsuyama-f31597d79c592443e6c9",
             "tripId": "2026-matsuyama",
-            "src": "images/trips/2026-matsuyama/f31597d79c592443e6c9-773.webp",
-            "width": 773,
-            "height": 580,
+            "src": "images/trips/2026-matsuyama/f31597d79c592443e6c9-1920.avif",
+            "width": 1920,
+            "height": 1440,
             "alt": "마쓰야마성과 도고온천 / 사진 169 / 상당히 깔끔한 곳!",
             "approved": true,
             "country": "JP",
@@ -752,18 +752,18 @@
                     "height": 240
                 },
                 {
-                    "src": "images/trips/2026-matsuyama/f31597d79c592443e6c9-773.webp",
-                    "width": 773,
-                    "height": 580
+                    "src": "images/trips/2026-matsuyama/f31597d79c592443e6c9-1920.avif",
+                    "width": 1920,
+                    "height": 1440
                 }
             ]
         },
         {
             "id": "2026-osaka-d7a90e647a9a8af6c00a",
             "tripId": "2026-osaka",
-            "src": "images/trips/2026-osaka/d7a90e647a9a8af6c00a-386.webp",
-            "width": 386,
-            "height": 290,
+            "src": "images/trips/2026-osaka/d7a90e647a9a8af6c00a-1024.avif",
+            "width": 1024,
+            "height": 768,
             "alt": "도톤보리의 밤 / 사진 19 / 확실히 마티나보단 먹을 음식 종류가 적긴했는데",
             "approved": true,
             "country": "JP",
@@ -779,18 +779,18 @@
                     "height": 240
                 },
                 {
-                    "src": "images/trips/2026-osaka/d7a90e647a9a8af6c00a-386.webp",
-                    "width": 386,
-                    "height": 290
+                    "src": "images/trips/2026-osaka/d7a90e647a9a8af6c00a-1024.avif",
+                    "width": 1024,
+                    "height": 768
                 }
             ]
         },
         {
             "id": "3a9028a5de6966e10f3a",
             "tripId": "2026-sendai",
-            "src": "images/trips/2026-sendai/3a9028a5de6966e10f3a-1920.webp",
-            "width": 1920,
-            "height": 2560,
+            "src": "images/trips/2026-sendai/3a9028a5de6966e10f3a-2560.avif",
+            "width": 2560,
+            "height": 3413,
             "alt": "센다이공항에서 마지막 탑승을 기다리는 아시아나항공 비행기",
             "approved": true,
             "country": "JP",
@@ -817,18 +817,18 @@
                     "height": 1920
                 },
                 {
-                    "src": "images/trips/2026-sendai/3a9028a5de6966e10f3a-1920.webp",
-                    "width": 1920,
-                    "height": 2560
+                    "src": "images/trips/2026-sendai/3a9028a5de6966e10f3a-2560.avif",
+                    "width": 2560,
+                    "height": 3413
                 }
             ]
         },
         {
             "id": "2026-yanbian-c8b8c6fcf59805249475",
             "tripId": "2026-yanbian",
-            "src": "images/trips/2026-yanbian/c8b8c6fcf59805249475-386.webp",
-            "width": 386,
-            "height": 290,
+            "src": "images/trips/2026-yanbian/c8b8c6fcf59805249475-1920.avif",
+            "width": 1920,
+            "height": 1440,
             "alt": "백두산 취소, 도문과 두만강 / 사진 67 / 강 건너에는 논밭과 주택,",
             "approved": true,
             "country": "CN",
@@ -844,9 +844,9 @@
                     "height": 240
                 },
                 {
-                    "src": "images/trips/2026-yanbian/c8b8c6fcf59805249475-386.webp",
-                    "width": 386,
-                    "height": 290
+                    "src": "images/trips/2026-yanbian/c8b8c6fcf59805249475-1920.avif",
+                    "width": 1920,
+                    "height": 1440
                 }
             ]
         }

@@ -3,9 +3,9 @@
         "id": "589cd21047fee7e6289b",
         "tripId": "2026-sendai",
         "approved": true,
-        "src": "images/trips/2026-sendai/589cd21047fee7e6289b-1920.webp",
-        "width": 1920,
-        "height": 2560,
+        "src": "images/trips/2026-sendai/589cd21047fee7e6289b-2560.avif",
+        "width": 2560,
+        "height": 3413,
         "alt": "영종도로 출발하기 전 먹은 파스타",
         "variants": [
             {
@@ -24,9 +24,9 @@
                 "height": 1920
             },
             {
-                "src": "images/trips/2026-sendai/589cd21047fee7e6289b-1920.webp",
-                "width": 1920,
-                "height": 2560
+                "src": "images/trips/2026-sendai/589cd21047fee7e6289b-2560.avif",
+                "width": 2560,
+                "height": 3413
             }
         ],
         "classification": "day-01",
@@ -41,9 +41,9 @@
         "id": "4f077598d8bf01a892dc",
         "tripId": "2026-sendai",
         "approved": true,
-        "src": "images/trips/2026-sendai/4f077598d8bf01a892dc-1920.webp",
-        "width": 1920,
-        "height": 2560,
+        "src": "images/trips/2026-sendai/4f077598d8bf01a892dc-2560.avif",
+        "width": 2560,
+        "height": 3413,
         "alt": "영종도에서 산책하며 본 밤바다와 건너편 불빛",
         "variants": [
             {
@@ -62,9 +62,9 @@
                 "height": 1920
             },
             {
-                "src": "images/trips/2026-sendai/4f077598d8bf01a892dc-1920.webp",
-                "width": 1920,
-                "height": 2560
+                "src": "images/trips/2026-sendai/4f077598d8bf01a892dc-2560.avif",
+                "width": 2560,
+                "height": 3413
             }
         ],
         "classification": "day-01",
@@ -79,9 +79,9 @@
         "id": "ef87b4161bbfcce1325b",
         "tripId": "2026-sendai",
         "approved": true,
-        "src": "images/trips/2026-sendai/ef87b4161bbfcce1325b-1920.webp",
-        "width": 1920,
-        "height": 2560,
+        "src": "images/trips/2026-sendai/ef87b4161bbfcce1325b-2560.avif",
+        "width": 2560,
+        "height": 3413,
         "alt": "인천공항에서 출발을 기다리는 아시아나항공 비행기",
         "variants": [
             {
@@ -100,9 +100,9 @@
                 "height": 1920
             },
             {
-                "src": "images/trips/2026-sendai/ef87b4161bbfcce1325b-1920.webp",
-                "width": 1920,
-                "height": 2560
+                "src": "images/trips/2026-sendai/ef87b4161bbfcce1325b-2560.avif",
+                "width": 2560,
+                "height": 3413
             }
         ],
         "classification": "day-02",
@@ -117,9 +117,9 @@
         "id": "755fc2f21fc5bdd38fa6",
         "tripId": "2026-sendai",
         "approved": true,
-        "src": "images/trips/2026-sendai/755fc2f21fc5bdd38fa6-1920.webp",
-        "width": 1920,
-        "height": 1440,
+        "src": "images/trips/2026-sendai/755fc2f21fc5bdd38fa6-2560.avif",
+        "width": 2560,
+        "height": 1920,
         "alt": "센다이로 향하는 비행기에서 받은 기내식",
         "variants": [
             {
@@ -138,9 +138,9 @@
                 "height": 1080
             },
             {
-                "src": "images/trips/2026-sendai/755fc2f21fc5bdd38fa6-1920.webp",
-                "width": 1920,
-                "height": 1440
+                "src": "images/trips/2026-sendai/755fc2f21fc5bdd38fa6-2560.avif",
+                "width": 2560,
+                "height": 1920
             }
         ],
         "classification": "day-02",
@@ -155,9 +155,9 @@
         "id": "0d551678dd7700c1cdc7",
         "tripId": "2026-sendai",
         "approved": true,
-        "src": "images/trips/2026-sendai/0d551678dd7700c1cdc7-1920.webp",
-        "width": 1920,
-        "height": 2560,
+        "src": "images/trips/2026-sendai/0d551678dd7700c1cdc7-2560.avif",
+        "width": 2560,
+        "height": 3413,
         "alt": "해가 진 뒤 바라본 센다이성의 기마상",
         "variants": [
             {
@@ -176,9 +176,9 @@
                 "height": 1920
             },
             {
-                "src": "images/trips/2026-sendai/0d551678dd7700c1cdc7-1920.webp",
-                "width": 1920,
-                "height": 2560
+                "src": "images/trips/2026-sendai/0d551678dd7700c1cdc7-2560.avif",
+                "width": 2560,
+                "height": 3413
             }
         ],
         "classification": "day-02",
@@ -193,9 +193,9 @@
         "id": "fdd24ac3b4c94a51b4d0",
         "tripId": "2026-sendai",
         "approved": true,
-        "src": "images/trips/2026-sendai/fdd24ac3b4c94a51b4d0-1920.webp",
-        "width": 1920,
-        "height": 2560,
+        "src": "images/trips/2026-sendai/fdd24ac3b4c94a51b4d0-2560.avif",
+        "width": 2560,
+        "height": 3413,
         "alt": "금빛 조명이 켜진 센다이의 가로수",
         "variants": [
             {
@@ -214,9 +214,9 @@
                 "height": 1920
             },
             {
-                "src": "images/trips/2026-sendai/fdd24ac3b4c94a51b4d0-1920.webp",
-                "width": 1920,
-                "height": 2560
+                "src": "images/trips/2026-sendai/fdd24ac3b4c94a51b4d0-2560.avif",
+                "width": 2560,
+                "height": 3413
             }
         ],
         "classification": "day-02",
@@ -231,9 +231,9 @@
         "id": "652103308a60bc3ac0e2",
         "tripId": "2026-sendai",
         "approved": true,
-        "src": "images/trips/2026-sendai/652103308a60bc3ac0e2-1920.webp",
-        "width": 1920,
-        "height": 2560,
+        "src": "images/trips/2026-sendai/652103308a60bc3ac0e2-2560.avif",
+        "width": 2560,
+        "height": 3413,
         "alt": "밤하늘을 배경으로 올려다본 센다이 대관음상",
         "variants": [
             {
@@ -252,9 +252,9 @@
                 "height": 1920
             },
             {
-                "src": "images/trips/2026-sendai/652103308a60bc3ac0e2-1920.webp",
-                "width": 1920,
-                "height": 2560
+                "src": "images/trips/2026-sendai/652103308a60bc3ac0e2-2560.avif",
+                "width": 2560,
+                "height": 3413
             }
         ],
         "classification": "day-02",
@@ -269,9 +269,9 @@
         "id": "4978004ab67d74e52770",
         "tripId": "2026-sendai",
         "approved": true,
-        "src": "images/trips/2026-sendai/4978004ab67d74e52770-1920.webp",
-        "width": 1920,
-        "height": 2560,
+        "src": "images/trips/2026-sendai/4978004ab67d74e52770-2560.avif",
+        "width": 2560,
+        "height": 3413,
         "alt": "센다이 나카야마에서 먹은 돈가스 저녁 식사",
         "variants": [
             {
@@ -290,9 +290,9 @@
                 "height": 1920
             },
             {
-                "src": "images/trips/2026-sendai/4978004ab67d74e52770-1920.webp",
-                "width": 1920,
-                "height": 2560
+                "src": "images/trips/2026-sendai/4978004ab67d74e52770-2560.avif",
+                "width": 2560,
+                "height": 3413
             }
         ],
         "classification": "day-02",
@@ -307,9 +307,9 @@
         "id": "3d7590876c6d537d0e98",
         "tripId": "2026-sendai",
         "approved": true,
-        "src": "images/trips/2026-sendai/3d7590876c6d537d0e98-1920.webp",
-        "width": 1920,
-        "height": 2560,
+        "src": "images/trips/2026-sendai/3d7590876c6d537d0e98-2560.avif",
+        "width": 2560,
+        "height": 3413,
         "alt": "시오가마에서 먹은 초록색 즌다 모찌",
         "variants": [
             {
@@ -328,9 +328,9 @@
                 "height": 1920
             },
             {
-                "src": "images/trips/2026-sendai/3d7590876c6d537d0e98-1920.webp",
-                "width": 1920,
-                "height": 2560
+                "src": "images/trips/2026-sendai/3d7590876c6d537d0e98-2560.avif",
+                "width": 2560,
+                "height": 3413
             }
         ],
         "classification": "day-03",
@@ -345,9 +345,9 @@
         "id": "b74c34fcd060112f5d19",
         "tripId": "2026-sendai",
         "approved": true,
-        "src": "images/trips/2026-sendai/b74c34fcd060112f5d19-1920.webp",
-        "width": 1920,
-        "height": 2560,
+        "src": "images/trips/2026-sendai/b74c34fcd060112f5d19-2560.avif",
+        "width": 2560,
+        "height": 3413,
         "alt": "우라카스미 양조장의 사케 진열대",
         "variants": [
             {
@@ -366,9 +366,9 @@
                 "height": 1920
             },
             {
-                "src": "images/trips/2026-sendai/b74c34fcd060112f5d19-1920.webp",
-                "width": 1920,
-                "height": 2560
+                "src": "images/trips/2026-sendai/b74c34fcd060112f5d19-2560.avif",
+                "width": 2560,
+                "height": 3413
             }
         ],
         "classification": "day-03",
@@ -383,9 +383,9 @@
         "id": "b8df3a75d0f0dbe34865",
         "tripId": "2026-sendai",
         "approved": true,
-        "src": "images/trips/2026-sendai/b8df3a75d0f0dbe34865-1920.webp",
-        "width": 1920,
-        "height": 2560,
+        "src": "images/trips/2026-sendai/b8df3a75d0f0dbe34865-2560.avif",
+        "width": 2560,
+        "height": 3413,
         "alt": "단풍 사이로 보이는 시오가마 신사 건물",
         "variants": [
             {
@@ -404,9 +404,9 @@
                 "height": 1920
             },
             {
-                "src": "images/trips/2026-sendai/b8df3a75d0f0dbe34865-1920.webp",
-                "width": 1920,
-                "height": 2560
+                "src": "images/trips/2026-sendai/b8df3a75d0f0dbe34865-2560.avif",
+                "width": 2560,
+                "height": 3413
             }
         ],
         "classification": "day-03",
@@ -421,9 +421,9 @@
         "id": "f613b7449c9e9324ff8d",
         "tripId": "2026-sendai",
         "approved": true,
-        "src": "images/trips/2026-sendai/f613b7449c9e9324ff8d-1920.webp",
-        "width": 1920,
-        "height": 2560,
+        "src": "images/trips/2026-sendai/f613b7449c9e9324ff8d-2560.avif",
+        "width": 2560,
+        "height": 3413,
         "alt": "시오가마코 스시에서 주문한 참치 초밥",
         "variants": [
             {
@@ -442,9 +442,9 @@
                 "height": 1920
             },
             {
-                "src": "images/trips/2026-sendai/f613b7449c9e9324ff8d-1920.webp",
-                "width": 1920,
-                "height": 2560
+                "src": "images/trips/2026-sendai/f613b7449c9e9324ff8d-2560.avif",
+                "width": 2560,
+                "height": 3413
             }
         ],
         "classification": "day-03",
@@ -459,9 +459,9 @@
         "id": "812d36a624e6f8b6ac74",
         "tripId": "2026-sendai",
         "approved": true,
-        "src": "images/trips/2026-sendai/812d36a624e6f8b6ac74-1920.webp",
-        "width": 1920,
-        "height": 1440,
+        "src": "images/trips/2026-sendai/812d36a624e6f8b6ac74-2560.avif",
+        "width": 2560,
+        "height": 1920,
         "alt": "아지 타스케 본점에서 먹은 규탄과 밥",
         "variants": [
             {
@@ -480,9 +480,9 @@
                 "height": 1080
             },
             {
-                "src": "images/trips/2026-sendai/812d36a624e6f8b6ac74-1920.webp",
-                "width": 1920,
-                "height": 1440
+                "src": "images/trips/2026-sendai/812d36a624e6f8b6ac74-2560.avif",
+                "width": 2560,
+                "height": 1920
             }
         ],
         "classification": "day-03",
@@ -497,9 +497,9 @@
         "id": "5290b2cfd92a83b073fb",
         "tripId": "2026-sendai",
         "approved": true,
-        "src": "images/trips/2026-sendai/5290b2cfd92a83b073fb-1920.webp",
-        "width": 1920,
-        "height": 2560,
+        "src": "images/trips/2026-sendai/5290b2cfd92a83b073fb-2560.avif",
+        "width": 2560,
+        "height": 3413,
         "alt": "저녁 식사 뒤 추가로 먹은 라멘 한 그릇",
         "variants": [
             {
@@ -518,9 +518,9 @@
                 "height": 1920
             },
             {
-                "src": "images/trips/2026-sendai/5290b2cfd92a83b073fb-1920.webp",
-                "width": 1920,
-                "height": 2560
+                "src": "images/trips/2026-sendai/5290b2cfd92a83b073fb-2560.avif",
+                "width": 2560,
+                "height": 3413
             }
         ],
         "classification": "day-03",
@@ -535,9 +535,9 @@
         "id": "b7c599e488fadb37fab3",
         "tripId": "2026-sendai",
         "approved": true,
-        "src": "images/trips/2026-sendai/b7c599e488fadb37fab3-1920.webp",
-        "width": 1920,
-        "height": 1440,
+        "src": "images/trips/2026-sendai/b7c599e488fadb37fab3-2560.avif",
+        "width": 2560,
+        "height": 1920,
         "alt": "코메다커피에서 주문한 커피와 토스트 아침 식사",
         "variants": [
             {
@@ -556,9 +556,9 @@
                 "height": 1080
             },
             {
-                "src": "images/trips/2026-sendai/b7c599e488fadb37fab3-1920.webp",
-                "width": 1920,
-                "height": 1440
+                "src": "images/trips/2026-sendai/b7c599e488fadb37fab3-2560.avif",
+                "width": 2560,
+                "height": 1920
             }
         ],
         "classification": "day-04",
@@ -573,9 +573,9 @@
         "id": "a4c7b4be9349cc33ddaa",
         "tripId": "2026-sendai",
         "approved": true,
-        "src": "images/trips/2026-sendai/a4c7b4be9349cc33ddaa-1920.webp",
-        "width": 1920,
-        "height": 2560,
+        "src": "images/trips/2026-sendai/a4c7b4be9349cc33ddaa-2560.avif",
+        "width": 2560,
+        "height": 3413,
         "alt": "귀국하는 날 걸어간 센다이공항 내부",
         "variants": [
             {
@@ -594,9 +594,9 @@
                 "height": 1920
             },
             {
-                "src": "images/trips/2026-sendai/a4c7b4be9349cc33ddaa-1920.webp",
-                "width": 1920,
-                "height": 2560
+                "src": "images/trips/2026-sendai/a4c7b4be9349cc33ddaa-2560.avif",
+                "width": 2560,
+                "height": 3413
             }
         ],
         "classification": "day-04",
@@ -611,9 +611,9 @@
         "id": "3a9028a5de6966e10f3a",
         "tripId": "2026-sendai",
         "approved": true,
-        "src": "images/trips/2026-sendai/3a9028a5de6966e10f3a-1920.webp",
-        "width": 1920,
-        "height": 2560,
+        "src": "images/trips/2026-sendai/3a9028a5de6966e10f3a-2560.avif",
+        "width": 2560,
+        "height": 3413,
         "alt": "센다이공항에서 마지막 탑승을 기다리는 아시아나항공 비행기",
         "variants": [
             {
@@ -632,9 +632,9 @@
                 "height": 1920
             },
             {
-                "src": "images/trips/2026-sendai/3a9028a5de6966e10f3a-1920.webp",
-                "width": 1920,
-                "height": 2560
+                "src": "images/trips/2026-sendai/3a9028a5de6966e10f3a-2560.avif",
+                "width": 2560,
+                "height": 3413
             }
         ],
         "classification": "day-04",
@@ -649,9 +649,9 @@
         "id": "700fb250acc846381edb",
         "tripId": "2026-sendai",
         "approved": true,
-        "src": "images/trips/2026-sendai/700fb250acc846381edb-1920.webp",
-        "width": 1920,
-        "height": 1440,
+        "src": "images/trips/2026-sendai/700fb250acc846381edb-2560.avif",
+        "width": 2560,
+        "height": 1920,
         "alt": "인천으로 돌아오는 비행기에서 받은 기내식",
         "variants": [
             {
@@ -670,9 +670,9 @@
                 "height": 1080
             },
             {
-                "src": "images/trips/2026-sendai/700fb250acc846381edb-1920.webp",
-                "width": 1920,
-                "height": 1440
+                "src": "images/trips/2026-sendai/700fb250acc846381edb-2560.avif",
+                "width": 2560,
+                "height": 1920
             }
         ],
         "classification": "day-04",
@@ -687,9 +687,9 @@
         "id": "0a918b03ac79132e2a10",
         "tripId": "2026-sendai",
         "approved": true,
-        "src": "images/trips/2026-sendai/0a918b03ac79132e2a10-1920.webp",
-        "width": 1920,
-        "height": 2560,
+        "src": "images/trips/2026-sendai/0a918b03ac79132e2a10-2560.avif",
+        "width": 2560,
+        "height": 3413,
         "alt": "센다이 첫날 점심으로 먹은 규탄 정식",
         "variants": [
             {
@@ -708,9 +708,9 @@
                 "height": 1920
             },
             {
-                "src": "images/trips/2026-sendai/0a918b03ac79132e2a10-1920.webp",
-                "width": 1920,
-                "height": 2560
+                "src": "images/trips/2026-sendai/0a918b03ac79132e2a10-2560.avif",
+                "width": 2560,
+                "height": 3413
             }
         ],
         "classification": "day-02",
