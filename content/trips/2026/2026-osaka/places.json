@@ -1,0 +1,46 @@
+[
+    {
+        "id": "osaka-day-01",
+        "name": "도톤보리의 밤 (오사카 도시 기준점)",
+        "city": "오사카",
+        "country": "JP",
+        "lat": 34.69,
+        "lng": 135.5,
+        "day": "day-01",
+        "order": 1,
+        "public": true
+    },
+    {
+        "id": "osaka-day-02",
+        "name": "오사카성과 우메다 (오사카 도시 기준점)",
+        "city": "오사카",
+        "country": "JP",
+        "lat": 34.69,
+        "lng": 135.5,
+        "day": "day-02",
+        "order": 2,
+        "public": true
+    },
+    {
+        "id": "osaka-day-03",
+        "name": "나카노시마와 우메다 산책 (오사카 도시 기준점)",
+        "city": "오사카",
+        "country": "JP",
+        "lat": 34.69,
+        "lng": 135.5,
+        "day": "day-03",
+        "order": 3,
+        "public": true
+    },
+    {
+        "id": "osaka-day-04",
+        "name": "구로몬시장과 덴노지공원 (오사카 도시 기준점)",
+        "city": "오사카",
+        "country": "JP",
+        "lat": 34.69,
+        "lng": 135.5,
+        "day": "day-04",
+        "order": 4,
+        "public": true
+    }
+]

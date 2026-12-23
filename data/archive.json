@@ -1,6 +1,85 @@
 {
     "trips": [
         {
+            "id": "2026-osaka",
+            "title": "오사카, 도톤보리의 밤과 우메다의 오후",
+            "status": "published",
+            "visibility": "public",
+            "startDate": "2026-11-07",
+            "endDate": "2026-11-10",
+            "countries": [
+                "JP"
+            ],
+            "cities": [
+                "오사카"
+            ],
+            "description": "도톤보리의 야경과 오사카성 산책, 우메다의 카페와 초밥, 구로몬시장의 생선구이까지. 사진 속 상호와 촬영 기록을 따라 정리한 오사카 4일의 기록.",
+            "flights": [],
+            "days": [],
+            "places": [
+                {
+                    "id": "osaka-day-01",
+                    "name": "도톤보리의 밤 (오사카 도시 기준점)",
+                    "city": "오사카",
+                    "country": "JP",
+                    "lat": 34.69,
+                    "lng": 135.5,
+                    "day": "day-01",
+                    "order": 1,
+                    "public": true
+                },
+                {
+                    "id": "osaka-day-02",
+                    "name": "오사카성과 우메다 (오사카 도시 기준점)",
+                    "city": "오사카",
+                    "country": "JP",
+                    "lat": 34.69,
+                    "lng": 135.5,
+                    "day": "day-02",
+                    "order": 2,
+                    "public": true
+                },
+                {
+                    "id": "osaka-day-03",
+                    "name": "나카노시마와 우메다 산책 (오사카 도시 기준점)",
+                    "city": "오사카",
+                    "country": "JP",
+                    "lat": 34.69,
+                    "lng": 135.5,
+                    "day": "day-03",
+                    "order": 3,
+                    "public": true
+                },
+                {
+                    "id": "osaka-day-04",
+                    "name": "구로몬시장과 덴노지공원 (오사카 도시 기준점)",
+                    "city": "오사카",
+                    "country": "JP",
+                    "lat": 34.69,
+                    "lng": 135.5,
+                    "day": "day-04",
+                    "order": 4,
+                    "public": true
+                }
+            ],
+            "type": "international",
+            "season": "autumn",
+            "continent": "AS",
+            "tags": [
+                "오사카",
+                "도톤보리",
+                "우메다",
+                "구로몬시장",
+                "먹거리"
+            ],
+            "currency": "JPY",
+            "timeZone": "Asia/Tokyo",
+            "nativeName": "大阪",
+            "featured": false,
+            "memorable": false,
+            "photoCount": 0
+        },
+        {
             "id": "2026-sendai",
             "title": "센다이, 아시아나와의 마지막 여행",
             "status": "published",
