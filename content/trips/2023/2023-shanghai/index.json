@@ -1,0 +1,57 @@
+{
+    "id": "2023-shanghai",
+    "title": "상하이, 크리스마스의 골목과 디즈니랜드",
+    "startDate": "2023-12-24",
+    "endDate": "2023-12-27",
+    "countries": [
+        "CN"
+    ],
+    "cities": [
+        "상하이"
+    ],
+    "description": "친구들과 갑자기 정한 크리스마스 여행. 난징동루와 예원, 황푸강의 밤, 디즈니랜드와 상하이의 식당들을 돌아봤다.",
+    "timeZone": "Asia/Shanghai",
+    "currency": "CNY",
+    "season": "winter",
+    "continent": "AS",
+    "epilogue": "난징동루의 한 숙소에 연박하며 짐을 옮기는 번거로움을 줄였다. 방문 당시의 입국과 결제 경험은 현재 제도와 구분해 읽을 수 있도록 원문을 연결했다.",
+    "status": "published",
+    "visibility": "public",
+    "type": "international",
+    "flights": [
+        "oz-361-2023-12-24",
+        "oz-3625-2023-12-27"
+    ],
+    "blog": "https://blog.naver.com/illusion__is/223394019144",
+    "featured": false,
+    "memorable": false,
+    "days": [
+        {
+            "id": "day-01",
+            "date": "2023-12-24",
+            "title": "푸동 도착, 난징동루와 동방명주",
+            "blocks": [
+                {
+                    "type": "tip",
+                    "title": "블로그에서 이어온 여행 기록",
+                    "text": "녕니일기의 여행 글을 바탕으로 실제 방문 동선과 경험을 정리했습니다. 가격과 이용 조건은 방문 당시 기준이며, 사진과 개인 숙소의 정확한 위치는 옮기지 않았습니다."
+                }
+            ]
+        },
+        {
+            "id": "day-02",
+            "date": "2023-12-25",
+            "title": "예원과 와이탄, 황푸강의 밤"
+        },
+        {
+            "id": "day-03",
+            "date": "2023-12-26",
+            "title": "소양생전에서 아침, 상하이 디즈니랜드"
+        },
+        {
+            "id": "day-04",
+            "date": "2023-12-27",
+            "title": "와이포지아, 홍차오공항에서 귀국"
+        }
+    ]
+}

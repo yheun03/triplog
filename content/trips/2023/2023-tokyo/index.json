@@ -1,0 +1,63 @@
+{
+    "id": "2023-tokyo",
+    "title": "도쿄, 오랜 친구와 처음 만든 해외여행",
+    "startDate": "2023-08-02",
+    "endDate": "2023-08-06",
+    "countries": [
+        "JP"
+    ],
+    "cities": [
+        "도쿄",
+        "우라야스"
+    ],
+    "description": "도쿄돔에서 시작해 아사쿠사와 전망대, 긴자와 시부야, 디즈니랜드와 오다이바를 걸은 여름. 오랜 친구와 함께한 첫 해외여행.",
+    "timeZone": "Asia/Tokyo",
+    "currency": "JPY",
+    "season": "summer",
+    "continent": "AS",
+    "epilogue": "첫 친구 해외여행을 준비하며 일정과 교통을 함께 정리했다. 전망대와 골목, 밤 풍경을 사진으로 남긴 여름이었다.",
+    "status": "published",
+    "visibility": "public",
+    "type": "international",
+    "flights": [
+        "ke-703-2023-08-02",
+        "ke-720-2023-08-06"
+    ],
+    "blog": "https://blog.naver.com/illusion__is/223249893840",
+    "featured": false,
+    "memorable": false,
+    "days": [
+        {
+            "id": "day-01",
+            "date": "2023-08-02",
+            "title": "도쿄 도착, 도쿄돔의 첫날",
+            "blocks": [
+                {
+                    "type": "tip",
+                    "title": "블로그에서 이어온 여행 기록",
+                    "text": "녕니일기의 여행 글을 바탕으로 실제 방문 동선과 경험을 정리했습니다. 가격과 이용 조건은 방문 당시 기준이며, 사진과 개인 숙소의 정확한 위치는 옮기지 않았습니다."
+                }
+            ]
+        },
+        {
+            "id": "day-02",
+            "date": "2023-08-03",
+            "title": "스카이트리와 아사쿠사, 도쿄타워"
+        },
+        {
+            "id": "day-03",
+            "date": "2023-08-04",
+            "title": "긴자의 거리와 시부야의 밤"
+        },
+        {
+            "id": "day-04",
+            "date": "2023-08-05",
+            "title": "고쿄에서 디즈니랜드, 오다이바까지"
+        },
+        {
+            "id": "day-05",
+            "date": "2023-08-06",
+            "title": "하네다의 새벽 비행기"
+        }
+    ]
+}

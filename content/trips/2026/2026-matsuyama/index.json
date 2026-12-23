@@ -1,0 +1,59 @@
+{
+    "id": "2026-matsuyama",
+    "title": "마쓰야마, 불꽃 하나 보러 떠난 여름",
+    "startDate": "2026-07-30",
+    "endDate": "2026-08-02",
+    "countries": [
+        "JP"
+    ],
+    "cities": [
+        "마쓰야마",
+        "우치코",
+        "오즈"
+    ],
+    "description": "영종도에서의 출발 전 하룻밤, 마쓰야마성과 도고온천, 우치코와 오즈의 산책, 미쓰항의 불꽃놀이를 함께한 여름 여행.",
+    "timeZone": "Asia/Tokyo",
+    "currency": "JPY",
+    "season": "summer",
+    "continent": "AS",
+    "epilogue": "미쓰항의 노을과 불꽃놀이를 함께 본 여름이었다. 산책패스 코스를 모두 채우기보다 가장 마음에 들었던 우치코를 더 여유 있게 보고 싶다는 감상이 남았다.",
+    "status": "published",
+    "visibility": "public",
+    "type": "international",
+    "flights": [
+        "7c-1701-2026-07-31",
+        "7c-1702-2026-08-02"
+    ],
+    "blog": "https://blog.naver.com/illusion__is/224375583712",
+    "featured": false,
+    "memorable": false,
+    "days": [
+        {
+            "id": "day-01",
+            "date": "2026-07-30",
+            "title": "영종도에서 모인 출발 전날",
+            "blocks": [
+                {
+                    "type": "tip",
+                    "title": "블로그에서 이어온 여행 기록",
+                    "text": "녕니일기의 여행 글을 바탕으로 실제 방문 동선과 경험을 정리했습니다. 가격과 이용 조건은 방문 당시 기준이며, 사진과 개인 숙소의 정확한 위치는 옮기지 않았습니다."
+                }
+            ]
+        },
+        {
+            "id": "day-02",
+            "date": "2026-07-31",
+            "title": "마쓰야마성과 도고온천"
+        },
+        {
+            "id": "day-03",
+            "date": "2026-08-01",
+            "title": "우치코와 오즈, 미쓰항 불꽃놀이"
+        },
+        {
+            "id": "day-04",
+            "date": "2026-08-02",
+            "title": "공항 셔틀과 제주항공 귀국편"
+        }
+    ]
+}

@@ -1,0 +1,63 @@
+{
+    "id": "2025-taiwan",
+    "title": "대만, 첫 커플 해외여행의 다섯 날",
+    "startDate": "2025-02-15",
+    "endDate": "2025-02-19",
+    "countries": [
+        "TW"
+    ],
+    "cities": [
+        "타이베이",
+        "신베이"
+    ],
+    "description": "타이베이의 먹거리와 사원, 단수이 산책, 예스폭진지 버스투어와 고궁박물원까지. 함께 처음 떠난 해외여행을 기록했다.",
+    "timeZone": "Asia/Taipei",
+    "currency": "TWD",
+    "season": "winter",
+    "continent": "AS",
+    "epilogue": "이지카드로 버스와 MRT를 함께 쓰고 타이베이 중앙역 근처 숙소에 연박했다. 도시 산책과 먹거리를 중심으로 돌아본 첫 커플 해외여행이었다.",
+    "status": "published",
+    "visibility": "public",
+    "type": "international",
+    "flights": [
+        "oz-711-2025-02-15",
+        "oz-714-2025-02-19"
+    ],
+    "blog": "https://blog.naver.com/illusion__is/223799139110",
+    "featured": false,
+    "memorable": false,
+    "days": [
+        {
+            "id": "day-01",
+            "date": "2025-02-15",
+            "title": "타이베이 도착, 융캉제와 101",
+            "blocks": [
+                {
+                    "type": "tip",
+                    "title": "블로그에서 이어온 여행 기록",
+                    "text": "녕니일기의 여행 글을 바탕으로 실제 방문 동선과 경험을 정리했습니다. 가격과 이용 조건은 방문 당시 기준이며, 사진과 개인 숙소의 정확한 위치는 옮기지 않았습니다."
+                }
+            ]
+        },
+        {
+            "id": "day-02",
+            "date": "2025-02-16",
+            "title": "시먼딩, 용산사와 다다오청"
+        },
+        {
+            "id": "day-03",
+            "date": "2025-02-17",
+            "title": "단수이와 미라마, 스린야시장"
+        },
+        {
+            "id": "day-04",
+            "date": "2025-02-18",
+            "title": "예스폭진지 버스투어"
+        },
+        {
+            "id": "day-05",
+            "date": "2025-02-19",
+            "title": "고궁박물원, 공항철도로 귀국길"
+        }
+    ]
+}

@@ -1,0 +1,65 @@
+{
+    "id": "2026-guam",
+    "title": "괌, 바다와 빨간 머스탱의 휴식",
+    "startDate": "2026-03-05",
+    "endDate": "2026-03-09",
+    "countries": [
+        "GU"
+    ],
+    "cities": [
+        "투몬",
+        "타무닝",
+        "피티",
+        "아가트"
+    ],
+    "description": "후지타 해변의 석양과 돌핀 투어, 머스탱으로 떠난 섬 드라이브, 피시아이 디너쇼까지. 쉬고 먹고 수영하며 보낸 괌 여행.",
+    "timeZone": "Pacific/Guam",
+    "currency": "USD",
+    "season": "spring",
+    "continent": "OC",
+    "epilogue": "렌터카로 남부와 북부를 돌아보고 바다와 호텔 수영장에서 쉬었다. 괌의 행정구역 코드는 기존 국가 코드 체계에 맞춰 GU로 기록했다.",
+    "status": "published",
+    "visibility": "public",
+    "type": "international",
+    "flights": [
+        "ke-415-2026-03-05",
+        "ke-418-2026-03-09"
+    ],
+    "blog": "https://blog.naver.com/illusion__is/224217253989",
+    "featured": false,
+    "memorable": false,
+    "days": [
+        {
+            "id": "day-01",
+            "date": "2026-03-05",
+            "title": "괌 도착, 후지타 해변의 석양",
+            "blocks": [
+                {
+                    "type": "tip",
+                    "title": "블로그에서 이어온 여행 기록",
+                    "text": "녕니일기의 여행 글을 바탕으로 실제 방문 동선과 경험을 정리했습니다. 가격과 이용 조건은 방문 당시 기준이며, 사진과 개인 숙소의 정확한 위치는 옮기지 않았습니다."
+                }
+            ]
+        },
+        {
+            "id": "day-02",
+            "date": "2026-03-06",
+            "title": "돌핀 투어와 바다, 타코와 맥주"
+        },
+        {
+            "id": "day-03",
+            "date": "2026-03-07",
+            "title": "빨간 머스탱과 섬 드라이브"
+        },
+        {
+            "id": "day-04",
+            "date": "2026-03-08",
+            "title": "마지막 드라이브와 투몬의 밤"
+        },
+        {
+            "id": "day-05",
+            "date": "2026-03-09",
+            "title": "KE418, 새벽 귀국"
+        }
+    ]
+}

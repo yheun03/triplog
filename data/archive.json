@@ -1,21 +1,332 @@
 {
     "trips": [
         {
+            "id": "2023-europe",
+            "title": "유럽 3국, 일학습병행 연수와 도시의 풍경",
+            "status": "published",
+            "visibility": "public",
+            "startDate": "2023-11-15",
+            "endDate": "2023-11-22",
+            "countries": [
+                "DE",
+                "CH",
+                "FR"
+            ],
+            "cities": [
+                "카를스루에",
+                "루체른",
+                "취리히",
+                "인터라켄",
+                "그린델발트",
+                "프라이부르크",
+                "스트라스부르",
+                "슈투트가르트",
+                "프랑크푸르트",
+                "하이델베르크"
+            ],
+            "description": "독일과 스위스의 교육기관과 기업을 방문하고 프랑스 스트라스부르까지 이어간 연수. 취리히의 야경과 융프라우의 설경이 함께 남았다.",
+            "flights": [
+                "oz-541-2023-11-15",
+                "oz-542-2023-11-21"
+            ],
+            "days": [],
+            "blog": "https://blog.naver.com/illusion__is/223311093560",
+            "places": [],
+            "type": "international",
+            "season": "autumn",
+            "continent": "EU",
+            "timeZone": "Europe/Berlin",
+            "featured": false,
+            "memorable": false,
+            "epilogue": "도제 교육의 현장을 직접 보고 질문할 수 있었던 연수였다. 취리히의 밤과 알프스 풍경도 기억에 남았다. 스위스 구간은 CHF, 독일과 프랑스 구간은 EUR를 사용했다.",
+            "photoCount": 0
+        },
+        {
+            "id": "2023-shanghai",
+            "title": "상하이, 크리스마스의 골목과 디즈니랜드",
+            "status": "published",
+            "visibility": "public",
+            "startDate": "2023-12-24",
+            "endDate": "2023-12-27",
+            "countries": [
+                "CN"
+            ],
+            "cities": [
+                "상하이"
+            ],
+            "description": "친구들과 갑자기 정한 크리스마스 여행. 난징동루와 예원, 황푸강의 밤, 디즈니랜드와 상하이의 식당들을 돌아봤다.",
+            "flights": [
+                "oz-361-2023-12-24",
+                "oz-3625-2023-12-27"
+            ],
+            "days": [],
+            "blog": "https://blog.naver.com/illusion__is/223394019144",
+            "places": [],
+            "type": "international",
+            "season": "winter",
+            "continent": "AS",
+            "currency": "CNY",
+            "timeZone": "Asia/Shanghai",
+            "featured": false,
+            "memorable": false,
+            "epilogue": "난징동루의 한 숙소에 연박하며 짐을 옮기는 번거로움을 줄였다. 방문 당시의 입국과 결제 경험은 현재 제도와 구분해 읽을 수 있도록 원문을 연결했다.",
+            "photoCount": 0
+        },
+        {
+            "id": "2023-tokyo",
+            "title": "도쿄, 오랜 친구와 처음 만든 해외여행",
+            "status": "published",
+            "visibility": "public",
+            "startDate": "2023-08-02",
+            "endDate": "2023-08-06",
+            "countries": [
+                "JP"
+            ],
+            "cities": [
+                "도쿄",
+                "우라야스"
+            ],
+            "description": "도쿄돔에서 시작해 아사쿠사와 전망대, 긴자와 시부야, 디즈니랜드와 오다이바를 걸은 여름. 오랜 친구와 함께한 첫 해외여행.",
+            "flights": [
+                "ke-703-2023-08-02",
+                "ke-720-2023-08-06"
+            ],
+            "days": [],
+            "blog": "https://blog.naver.com/illusion__is/223249893840",
+            "places": [],
+            "type": "international",
+            "season": "summer",
+            "continent": "AS",
+            "currency": "JPY",
+            "timeZone": "Asia/Tokyo",
+            "featured": false,
+            "memorable": false,
+            "epilogue": "첫 친구 해외여행을 준비하며 일정과 교통을 함께 정리했다. 전망대와 골목, 밤 풍경을 사진으로 남긴 여름이었다.",
+            "photoCount": 0
+        },
+        {
+            "id": "2024-us-west",
+            "title": "미서부, 야구장과 바다 그리고 요세미티",
+            "status": "published",
+            "visibility": "public",
+            "startDate": "2024-09-10",
+            "endDate": "2024-09-19",
+            "countries": [
+                "US"
+            ],
+            "cities": [
+                "로스앤젤레스",
+                "산타모니카",
+                "샌프란시스코",
+                "그로블랜드",
+                "요세미티"
+            ],
+            "description": "다저 스타디움과 오라클 파크의 MLB, LA와 샌프란시스코의 도시 풍경, 요세미티와 별이 가득한 호수까지 이어간 미서부 여행.",
+            "flights": [
+                "oz-202-2024-09-10",
+                "as-3329-2024-09-13",
+                "oz-211-2024-09-17"
+            ],
+            "days": [],
+            "blog": "https://blog.naver.com/illusion__is/223643740718",
+            "places": [],
+            "type": "international",
+            "season": "autumn",
+            "continent": "NA",
+            "currency": "USD",
+            "timeZone": "America/Los_Angeles",
+            "featured": false,
+            "memorable": false,
+            "epilogue": "MLB 두 경기와 도시의 사진, 요세미티의 풍경을 한 번에 담았다. 실리콘밸리는 이동 시간 때문에 포기하고 LA와 샌프란시스코, 요세미티에 집중했다.",
+            "photoCount": 0
+        },
+        {
+            "id": "2025-nordic",
+            "title": "북유럽, 크리스마스의 산타마을과 오로라",
+            "status": "published",
+            "visibility": "public",
+            "startDate": "2025-12-23",
+            "endDate": "2025-12-30",
+            "countries": [
+                "FI",
+                "NO",
+                "SE",
+                "DK"
+            ],
+            "cities": [
+                "헬싱키",
+                "로바니에미",
+                "오슬로",
+                "말뫼",
+                "코펜하겐",
+                "훔레베크"
+            ],
+            "description": "핀란드의 산타마을과 크리스마스 오로라, 오슬로의 미술관, 말뫼와 코펜하겐을 연결한 겨울 여행. 야간열차와 야간버스로 도시를 이었다.",
+            "flights": [
+                "ke-5925-2025-12-23",
+                "kl-1251-2025-12-24",
+                "ay-911-2025-12-27",
+                "ke-6410-2025-12-29",
+                "ke-5926-2025-12-29"
+            ],
+            "days": [],
+            "blog": "https://blog.naver.com/illusion__is/224152297566",
+            "places": [],
+            "type": "international",
+            "season": "winter",
+            "continent": "EU",
+            "featured": false,
+            "memorable": false,
+            "epilogue": "크리스마스에 산타를 만나고 움직이는 오로라를 본 날이 가장 깊게 남았다. 핀란드는 EUR, 노르웨이는 NOK, 스웨덴은 SEK, 덴마크는 DKK를 사용했으며 일자별 시각은 각 지역 현지 기준이다.",
+            "photoCount": 0
+        },
+        {
+            "id": "2025-singapore",
+            "title": "싱가포르, 정원과 야경 사이의 여름휴가",
+            "status": "published",
+            "visibility": "public",
+            "startDate": "2025-08-20",
+            "endDate": "2025-08-25",
+            "countries": [
+                "SG"
+            ],
+            "cities": [
+                "싱가포르"
+            ],
+            "description": "센토사의 액티비티와 보타닉 가든, 가든스 바이 더 베이와 마리나베이의 야경. 늦은 밤 출발과 새벽 귀국으로 채운 여름휴가.",
+            "flights": [
+                "ke-647-2025-08-20",
+                "ke-644-2025-08-24"
+            ],
+            "days": [],
+            "blog": "https://blog.naver.com/illusion__is/223999648331",
+            "places": [],
+            "type": "international",
+            "season": "summer",
+            "continent": "AS",
+            "currency": "SGD",
+            "timeZone": "Asia/Singapore",
+            "featured": false,
+            "memorable": false,
+            "epilogue": "날씨와 컨디션에 맞춰 일정을 바꾸며 정원, 액티비티와 도시 야경을 즐겼다. 밤 출발과 새벽 도착으로 시간을 채웠지만 충분한 휴식도 중요했던 여행이었다.",
+            "photoCount": 0
+        },
+        {
+            "id": "2025-taiwan",
+            "title": "대만, 첫 커플 해외여행의 다섯 날",
+            "status": "published",
+            "visibility": "public",
+            "startDate": "2025-02-15",
+            "endDate": "2025-02-19",
+            "countries": [
+                "TW"
+            ],
+            "cities": [
+                "타이베이",
+                "신베이"
+            ],
+            "description": "타이베이의 먹거리와 사원, 단수이 산책, 예스폭진지 버스투어와 고궁박물원까지. 함께 처음 떠난 해외여행을 기록했다.",
+            "flights": [
+                "oz-711-2025-02-15",
+                "oz-714-2025-02-19"
+            ],
+            "days": [],
+            "blog": "https://blog.naver.com/illusion__is/223799139110",
+            "places": [],
+            "type": "international",
+            "season": "winter",
+            "continent": "AS",
+            "currency": "TWD",
+            "timeZone": "Asia/Taipei",
+            "featured": false,
+            "memorable": false,
+            "epilogue": "이지카드로 버스와 MRT를 함께 쓰고 타이베이 중앙역 근처 숙소에 연박했다. 도시 산책과 먹거리를 중심으로 돌아본 첫 커플 해외여행이었다.",
+            "photoCount": 0
+        },
+        {
+            "id": "2026-guam",
+            "title": "괌, 바다와 빨간 머스탱의 휴식",
+            "status": "published",
+            "visibility": "public",
+            "startDate": "2026-03-05",
+            "endDate": "2026-03-09",
+            "countries": [
+                "GU"
+            ],
+            "cities": [
+                "투몬",
+                "타무닝",
+                "피티",
+                "아가트"
+            ],
+            "description": "후지타 해변의 석양과 돌핀 투어, 머스탱으로 떠난 섬 드라이브, 피시아이 디너쇼까지. 쉬고 먹고 수영하며 보낸 괌 여행.",
+            "flights": [
+                "ke-415-2026-03-05",
+                "ke-418-2026-03-09"
+            ],
+            "days": [],
+            "blog": "https://blog.naver.com/illusion__is/224217253989",
+            "places": [],
+            "type": "international",
+            "season": "spring",
+            "continent": "OC",
+            "currency": "USD",
+            "timeZone": "Pacific/Guam",
+            "featured": false,
+            "memorable": false,
+            "epilogue": "렌터카로 남부와 북부를 돌아보고 바다와 호텔 수영장에서 쉬었다. 괌의 행정구역 코드는 기존 국가 코드 체계에 맞춰 GU로 기록했다.",
+            "photoCount": 0
+        },
+        {
+            "id": "2026-matsuyama",
+            "title": "마쓰야마, 불꽃 하나 보러 떠난 여름",
+            "status": "published",
+            "visibility": "public",
+            "startDate": "2026-07-30",
+            "endDate": "2026-08-02",
+            "countries": [
+                "JP"
+            ],
+            "cities": [
+                "마쓰야마",
+                "우치코",
+                "오즈"
+            ],
+            "description": "영종도에서의 출발 전 하룻밤, 마쓰야마성과 도고온천, 우치코와 오즈의 산책, 미쓰항의 불꽃놀이를 함께한 여름 여행.",
+            "flights": [
+                "7c-1701-2026-07-31",
+                "7c-1702-2026-08-02"
+            ],
+            "days": [],
+            "blog": "https://blog.naver.com/illusion__is/224375583712",
+            "places": [],
+            "type": "international",
+            "season": "summer",
+            "continent": "AS",
+            "currency": "JPY",
+            "timeZone": "Asia/Tokyo",
+            "featured": false,
+            "memorable": false,
+            "epilogue": "미쓰항의 노을과 불꽃놀이를 함께 본 여름이었다. 산책패스 코스를 모두 채우기보다 가장 마음에 들었던 우치코를 더 여유 있게 보고 싶다는 감상이 남았다.",
+            "photoCount": 0
+        },
+        {
             "id": "2026-osaka",
             "title": "오사카, 도톤보리의 밤과 우메다의 오후",
             "status": "published",
             "visibility": "public",
             "startDate": "2026-11-07",
-            "endDate": "2026-11-10",
+            "endDate": "2026-11-11",
             "countries": [
                 "JP"
             ],
             "cities": [
                 "오사카"
             ],
-            "description": "도톤보리의 야경과 오사카성 산책, 우메다의 카페와 초밥, 구로몬시장의 생선구이까지. 사진 속 상호와 촬영 기록을 따라 정리한 오사카 4일의 기록.",
+            "description": "천일 기념으로 떠난 오사카. 도톤보리의 야경과 철판 꼬치, 오사카성과 우메다 전망대, 나카노시마와 카페, 구로몬시장과 덴노지를 거쳐 11월 11일 새벽 귀국까지 이어진 기록.",
             "flights": [],
             "days": [],
+            "blog": "https://blog.naver.com/illusion__is/224492040595",
             "places": [
                 {
                     "id": "osaka-day-01",
@@ -77,6 +388,7 @@
             "nativeName": "大阪",
             "featured": false,
             "memorable": false,
+            "epilogue": "둘째 날 계획표의 교토 대신 실제로는 오사카를 돌아봤다. 사전 계획과 실제 동선을 구분하고, 마지막 밤 비행 뒤 11월 11일 새벽 귀국까지 여행 기간에 포함했다.",
             "photoCount": 0
         },
         {
@@ -159,6 +471,38 @@
             "memorable": true,
             "epilogue": "마지막 아시아나 탑승은 생각보다 뭉클했다. 센다이에서 먹고 걷고 구경한 시간에, 마지막 비행의 기억도 함께 남겨 둔다.",
             "photoCount": 19
+        },
+        {
+            "id": "2026-yanbian",
+            "title": "연변, 백두산 대신 만난 도문과 연길",
+            "status": "published",
+            "visibility": "public",
+            "startDate": "2026-07-10",
+            "endDate": "2026-07-14",
+            "countries": [
+                "CN"
+            ],
+            "cities": [
+                "연길",
+                "도문"
+            ],
+            "description": "날씨로 백두산 일정이 취소되어 도문과 연길의 시장, 두만강과 현지 식당을 돌아본 여행. 계획 대신 남은 일상의 풍경과 먹거리.",
+            "flights": [
+                "mu-892-2026-07-10",
+                "mu-891-2026-07-14"
+            ],
+            "days": [],
+            "blog": "https://blog.naver.com/illusion__is/224351889030",
+            "places": [],
+            "type": "international",
+            "season": "summer",
+            "continent": "AS",
+            "currency": "CNY",
+            "timeZone": "Asia/Shanghai",
+            "featured": false,
+            "memorable": false,
+            "epilogue": "두 번의 백두산 취소로 계획은 달라졌지만 시장과 식당, 두만강의 풍경이 남았다. 원문에서 일부 내용을 마스킹한다고 밝힌 여행이므로 개인 숙소와 지인에 관한 세부 내용은 옮기지 않았다.",
+            "photoCount": 0
         }
     ],
     "photos": [
