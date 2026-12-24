@@ -66,8 +66,8 @@
                     <p class="caption">
                         {{
                             english
-                                ? 'Verified public places and city reference points, connected in journal order. These are not road routes.'
-                                : '좌표를 확인한 공개 장소와 도시 기준점을 여행기 순서로 연결합니다. 실제 도로 경로는 아닙니다.'
+                                ? 'Places marked in the blog and verified reference points, connected in source order. The line may differ from the actual journey.'
+                                : '블로그에 표시된 장소와 확인된 지점을 원문 순서로 연결합니다. 실제 이동 경로와 다를 수 있습니다.'
                         }}
                     </p>
                 </aside>
@@ -91,13 +91,19 @@
                             :photo-records="tripPhotos"
                             :places="trip.places || []"
                         />
-                        <ol v-if="trip.places?.some((p) => p.day === day.id)" class="journal__places">
-                            <li v-for="p in trip.places.filter((p) => p.day === day.id)" :key="p.id">
-                                <button @click="selectPlace(p.id)">
-                                    {{ p.name }}
-                                </button>
-                            </li>
-                        </ol>
+                        <details v-if="trip.places?.some((p) => p.day === day.id)" class="journal__place-list">
+                            <summary>
+                                {{ english ? 'Places on the map' : '지도에 표시된 장소' }}
+                                ({{ trip.places.filter((p) => p.day === day.id).length }})
+                            </summary>
+                            <ol class="journal__places">
+                                <li v-for="p in trip.places.filter((p) => p.day === day.id)" :key="p.id">
+                                    <button :data-place-id="p.id" @click="selectPlace(p.id)">
+                                        {{ p.name }}
+                                    </button>
+                                </li>
+                            </ol>
+                        </details>
                     </section>
                 </div>
             </div>
@@ -107,7 +113,7 @@
                 <p>{{ trip.epilogue }}</p>
             </section>
             <a v-if="trip.blog" :href="trip.blog" rel="noopener noreferrer"
-                >{{ english ? 'Original journal' : '여행기 원문' }} ↗</a
+                >{{ english ? 'Read the full story on the blog' : '자세한 여행기는 블로그에서 읽기' }} ↗</a
             >
             <nav class="journal__adjacent" :aria-label="english ? 'More journeys' : '다른 여행'">
                 <NuxtLink v-if="previous" :to="link(`/journeys/${previous.id}/`)">← {{ previous.title }}</NuxtLink
@@ -209,13 +215,17 @@ function jumpToPlace(id: string) {
     const place = props.trip.places?.find((p) => p.id === id)
     const target = placeAnchors.find((anchor) => anchor.placeId === id)?.element || elements.get(place?.day || '')
     selectPlace(id)
-    target?.scrollIntoView({
-        block: 'center',
-        behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth'
-    })
+    if (target) {
+        const list = target.closest('details')
+        if (list) list.open = true
+        window.scrollTo({
+            top: scrollY + target.getBoundingClientRect().top - innerHeight * 0.35 + 2,
+            behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth'
+        })
+    }
 }
 function markPlaceAnchors() {
-    // v-html 본문의 장소명을 표시해 원문과 사진 배치를 유지하며 스크롤 위치를 연결합니다.
+    // 요약 본문에 등장하는 장소명을 지도 지점과 연결합니다.
     for (const [dayId, section] of elements) {
         const prose = section.querySelector('.prose')
         const places = orderedPlaces.value.filter((place) => place.day === dayId)
@@ -239,13 +249,9 @@ function markPlaceAnchors() {
         const walker = document.createTreeWalker(prose, NodeFilter.SHOW_TEXT)
         const nodes: Text[] = []
         while (walker.nextNode()) nodes.push(walker.currentNode as Text)
-        let preparation = false
         const occurrences = new Map<string, number>()
         for (const node of nodes) {
-            const heading = node.parentElement?.closest('h2, h3, h4')
-            if (heading?.textContent?.includes('여행을 준비하며')) preparation = true
-            if (heading?.textContent?.includes('블로그의 하루 기록')) preparation = false
-            if (preparation || node.parentElement?.closest('a, button, code, script, style')) continue
+            if (node.parentElement?.closest('a, button, code, script, style')) continue
             const matches = [...node.data.matchAll(new RegExp(pattern, 'g'))]
             if (!matches.length) continue
             const fragment = document.createDocumentFragment()
@@ -269,6 +275,11 @@ function markPlaceAnchors() {
             fragment.append(document.createTextNode(node.data.slice(offset)))
             node.replaceWith(fragment)
         }
+        // 요약에 나오지 않는 지도 장소는 일차별 장소 목록으로 이동합니다.
+        for (const button of section.querySelectorAll<HTMLElement>('.journal__places [data-place-id]')) {
+            if (button.dataset.placeId)
+                placeAnchors.push({ element: button, placeId: button.dataset.placeId, dayId })
+        }
     }
 }
 function syncReadingPosition() {
@@ -281,7 +292,7 @@ function syncReadingPosition() {
     }
     let active: (typeof placeAnchors)[number] | undefined
     for (const anchor of placeAnchors) {
-        if (anchor.dayId !== dayId) continue
+        if (anchor.dayId !== dayId || !anchor.element.getClientRects().length) continue
         if (anchor.element.getBoundingClientRect().top > readingLine) break
         active = anchor
     }

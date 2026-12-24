@@ -3,24 +3,24 @@ import { readFileSync } from 'node:fs'
 import { join } from 'node:path'
 import archive from '../../data/archive.json'
 import inventory from '../../docs/blog-content-inventory.json'
+import mapInventory from '../../docs/blog-map-inventory.json'
 
 const prose = (markdown: string) =>
     markdown
         .replace(/!\[[^\n]*\]\([^\n]+\)/g, '')
-        .replace(/\[[^\]]*\]\([^)]*\)/g, '')
-        .replace(/^#+[^\n]*/gm, '')
-        .replace(/\s/g, '')
+        .replace(/\[([^\]]*)\]\([^)]*\)/g, '$1')
+        .replace(/^#+\s*/gm, '')
+        .trim()
 
-describe('블로그 여행의 전체 반영 범위', () => {
+describe('여행 요약과 블로그 원문 연결', () => {
     it('남아 있는 모든 비행편이 블로그 여행에 연결된다', () => {
         const linked = new Set(archive.trips.filter((trip) => trip.blog).flatMap((trip) => trip.flights))
         expect(archive.flights).toHaveLength(24)
         expect(archive.flights.filter((flight) => !linked.has(flight.id))).toEqual([])
     })
 
-    it('원문 68개와 사진 전체의 대응을 유지한다', () => {
+    it('원문 68개의 링크와 전체 사진을 유지한다', () => {
         expect(new Set(inventory.sections.map((section) => section.post)).size).toBe(68)
-        expect(inventory.sections.reduce((sum, section) => sum + section.photoOccurrences, 0)).toBe(5928)
         for (const trip of inventory.trips) {
             const folder = join('content/trips', trip.trip.slice(0, 4), trip.trip)
             const photos = JSON.parse(readFileSync(join(folder, 'photos.json'), 'utf8'))
@@ -32,15 +32,42 @@ describe('블로그 여행의 전체 반영 범위', () => {
         }
     })
 
-    it('모든 일차에 이미지 설명과 링크를 제외한 본문이 500자 이상 있다', () => {
+    it('전체 여행을 짧게 요약하고 상세 내용은 해당 블로그로 안내한다', () => {
         for (const trip of archive.trips) {
             const folder = join('content/trips', trip.startDate.slice(0, 4), trip.id)
             const index = JSON.parse(readFileSync(join(folder, 'index.json'), 'utf8'))
+            let characters = prose(trip.description).length + prose(trip.epilogue || '').length
             for (const day of index.days) {
                 const markdown = readFileSync(join(folder, `${day.id}.md`), 'utf8')
-                expect(prose(markdown).length, `${trip.id}/${day.id}`).toBeGreaterThanOrEqual(500)
-                if (trip.blog) expect(markdown).toContain('[이날의 여행기 원문](https://blog.naver.com/illusion__is/')
-                else expect(markdown).not.toContain('[이날의 여행기 원문]')
+                expect(prose(markdown).length, `${trip.id}/${day.id}`).toBeGreaterThan(0)
+                expect(markdown).not.toContain('## 블로그의 하루 기록')
+                expect(markdown).not.toContain('![')
+                if (trip.blog) {
+                    expect(markdown).toContain('자세한 이야기와 사진은 블로그에서 볼 수 있습니다.')
+                    expect(markdown).toContain('[이날의 여행기 읽기](https://blog.naver.com/illusion__is/')
+                } else expect(markdown).not.toContain('https://blog.naver.com/')
+                characters += prose(markdown).length
+            }
+            expect(characters, trip.id).toBeLessThanOrEqual(2000)
+        }
+    })
+
+    it('블로그 지도 카드의 모든 좌표를 실제 일차의 지도 지점으로 연결한다', () => {
+        expect(mapInventory.sourcePosts).toBe(68)
+        expect(mapInventory.sections.length).toBe(550)
+        for (const record of mapInventory.trips) {
+            const trip = JSON.parse(readFileSync(join('data/details', `${record.trip}.json`), 'utf8'))
+            const cards = mapInventory.sections.filter((section) => section.trip === record.trip)
+            expect(cards).toHaveLength(record.sourceMapCards)
+            for (const card of cards) {
+                const place = trip.places.find((item: { id: string }) => item.id === card.placeId)
+                expect(place, `${record.trip}/${card.name}`).toMatchObject({
+                    day: card.day,
+                    lat: card.lat,
+                    lng: card.lng,
+                    public: true,
+                    coordinateSource: `https://blog.naver.com/illusion__is/${card.post}`
+                })
             }
         }
     })

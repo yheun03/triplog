@@ -2,7 +2,6 @@
     "sourcePosts": 68,
     "sourcePhotoOccurrences": 5928,
     "importedUniquePhotos": 5870,
-    "sourceCoverageComplete": true,
     "sendai": {
         "blogWritten": false,
         "photos": 19
@@ -12,7 +11,7 @@
             "trip": "2023-europe",
             "photos": 591,
             "photoOccurrences": 598,
-            "dayCharacters": {
+            "originalDayCharacters": {
                 "day-01": 5036,
                 "day-02": 4008,
                 "day-03": 4973,
@@ -21,36 +20,59 @@
                 "day-06": 2427,
                 "day-07": 2387,
                 "day-08": 722
+            },
+            "summaryCharacters": {
+                "day-01": 151,
+                "day-02": 133,
+                "day-03": 151,
+                "day-04": 134,
+                "day-05": 134,
+                "day-06": 152,
+                "day-07": 152,
+                "day-08": 135
             }
         },
         {
             "trip": "2023-shanghai",
             "photos": 287,
             "photoOccurrences": 291,
-            "dayCharacters": {
+            "originalDayCharacters": {
                 "day-01": 6764,
                 "day-02": 3186,
                 "day-03": 3894,
                 "day-04": 2640
+            },
+            "summaryCharacters": {
+                "day-01": 172,
+                "day-02": 139,
+                "day-03": 147,
+                "day-04": 153
             }
         },
         {
             "trip": "2023-tokyo",
             "photos": 473,
             "photoOccurrences": 478,
-            "dayCharacters": {
+            "originalDayCharacters": {
                 "day-01": 10159,
                 "day-02": 6250,
                 "day-03": 7423,
                 "day-04": 5049,
                 "day-05": 961
+            },
+            "summaryCharacters": {
+                "day-01": 159,
+                "day-02": 130,
+                "day-03": 139,
+                "day-04": 153,
+                "day-05": 123
             }
         },
         {
             "trip": "2024-us-west",
             "photos": 779,
             "photoOccurrences": 787,
-            "dayCharacters": {
+            "originalDayCharacters": {
                 "day-01": 13190,
                 "day-02": 6965,
                 "day-03": 5336,
@@ -60,13 +82,24 @@
                 "day-07": 3797,
                 "day-08": 3473,
                 "day-09": 1628
+            },
+            "summaryCharacters": {
+                "day-01": 159,
+                "day-02": 163,
+                "day-03": 154,
+                "day-04": 139,
+                "day-05": 140,
+                "day-06": 144,
+                "day-07": 150,
+                "day-08": 126,
+                "day-09": 134
             }
         },
         {
             "trip": "2025-nordic",
             "photos": 891,
             "photoOccurrences": 898,
-            "dayCharacters": {
+            "originalDayCharacters": {
                 "day-01": 3603,
                 "day-02": 2848,
                 "day-03": 3158,
@@ -75,78 +108,130 @@
                 "day-06": 3244,
                 "day-07": 4096,
                 "day-08": 1256
+            },
+            "summaryCharacters": {
+                "day-01": 143,
+                "day-02": 140,
+                "day-03": 130,
+                "day-04": 120,
+                "day-05": 133,
+                "day-06": 131,
+                "day-07": 134,
+                "day-08": 125
             }
         },
         {
             "trip": "2025-singapore",
             "photos": 680,
             "photoOccurrences": 685,
-            "dayCharacters": {
+            "originalDayCharacters": {
                 "day-01": 5167,
                 "day-02": 7355,
                 "day-03": 7149,
                 "day-04": 4883,
                 "day-05": 5181,
                 "day-06": 1113
+            },
+            "summaryCharacters": {
+                "day-01": 147,
+                "day-02": 148,
+                "day-03": 142,
+                "day-04": 150,
+                "day-05": 146,
+                "day-06": 124
             }
         },
         {
             "trip": "2025-taiwan",
             "photos": 566,
             "photoOccurrences": 571,
-            "dayCharacters": {
+            "originalDayCharacters": {
                 "day-01": 9861,
                 "day-02": 9345,
                 "day-03": 6590,
                 "day-04": 9777,
                 "day-05": 4685
+            },
+            "summaryCharacters": {
+                "day-01": 165,
+                "day-02": 140,
+                "day-03": 144,
+                "day-04": 129,
+                "day-05": 135
             }
         },
         {
             "trip": "2026-guam",
             "photos": 374,
             "photoOccurrences": 378,
-            "dayCharacters": {
+            "originalDayCharacters": {
                 "day-01": 5145,
                 "day-02": 2916,
                 "day-03": 3737,
                 "day-04": 2497,
                 "day-05": 807
+            },
+            "summaryCharacters": {
+                "day-01": 149,
+                "day-02": 153,
+                "day-03": 156,
+                "day-04": 152,
+                "day-05": 117
             }
         },
         {
             "trip": "2026-matsuyama",
             "photos": 462,
             "photoOccurrences": 466,
-            "dayCharacters": {
+            "originalDayCharacters": {
                 "day-01": 1745,
                 "day-02": 5966,
                 "day-03": 7470,
                 "day-04": 2076
+            },
+            "summaryCharacters": {
+                "day-01": 135,
+                "day-02": 156,
+                "day-03": 160,
+                "day-04": 129
             }
         },
         {
             "trip": "2026-osaka",
             "photos": 374,
             "photoOccurrences": 378,
-            "dayCharacters": {
+            "originalDayCharacters": {
                 "day-01": 5070,
                 "day-02": 2999,
                 "day-03": 3631,
                 "day-04": 4524,
                 "day-05": 1093
+            },
+            "summaryCharacters": {
+                "day-01": 182,
+                "day-02": 153,
+                "day-03": 197,
+                "day-04": 178,
+                "day-05": 137
             }
         },
         {
             "trip": "2026-yanbian",
             "photos": 393,
             "photoOccurrences": 398,
-            "dayCharacters": {
+            "originalDayCharacters": {
                 "day-01": 3536,
                 "day-02": 7300,
                 "day-03": 3284,
                 "day-04": 3732,
                 "day-05": 2234
+            },
+            "summaryCharacters": {
+                "day-01": 137,
+                "day-02": 152,
+                "day-03": 140,
+                "day-04": 161,
+                "day-05": 133
             }
         }
     ],
@@ -826,5 +911,7 @@
             "textCharacters": 2092,
             "photoOccurrences": 67
         }
-    ]
+    ],
+    "originalImportCoverageComplete": true,
+    "presentation": "summary"
 }

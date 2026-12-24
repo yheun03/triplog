@@ -21,7 +21,7 @@ describe('여행 상세의 공개 방문 지점', () => {
                 expect(Number.isFinite(place.lat) && Math.abs(place.lat) <= 90).toBe(true)
                 expect(Number.isFinite(place.lng) && Math.abs(place.lng) <= 180).toBe(true)
                 expect(place.coordinateSource).toMatch(
-                    /^https:\/\/(?:[a-z]+\.wikipedia\.org\/wiki\/|www\.wikidata\.org\/wiki\/)/
+                    /^https:\/\/(?:[a-z]+\.wikipedia\.org\/wiki\/|www\.wikidata\.org\/wiki\/|blog\.naver\.com\/illusion__is\/\d+$)/
                 )
             }
         })

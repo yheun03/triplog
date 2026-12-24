@@ -1,5 +1,17 @@
 [
     {
+        "id": "2026-yanbian-blog-224351936223-01",
+        "name": "손수헌 인천공항1터미널점",
+        "city": "인천",
+        "country": "KR",
+        "lat": 37.4493183,
+        "lng": 126.4503643,
+        "day": "day-01",
+        "order": 1,
+        "public": true,
+        "coordinateSource": "https://blog.naver.com/illusion__is/224351936223"
+    },
+    {
         "id": "2026-yanbian-stop-01",
         "name": "연길 (도시 기준점)",
         "city": "연길",
@@ -7,9 +19,21 @@
         "lat": 42.9,
         "lng": 129.5,
         "day": "day-01",
-        "order": 1,
+        "order": 2,
         "public": true,
         "coordinateSource": "https://en.wikipedia.org/wiki/Yanji"
+    },
+    {
+        "id": "2026-yanbian-blog-224353468352-01",
+        "name": "阿里郎食馆",
+        "city": "도문",
+        "country": "CN",
+        "lat": 42.961965,
+        "lng": 129.848218,
+        "day": "day-02",
+        "order": 3,
+        "public": true,
+        "coordinateSource": "https://blog.naver.com/illusion__is/224353468352"
     },
     {
         "id": "2026-yanbian-stop-02",
@@ -19,9 +43,45 @@
         "lat": 42.966667,
         "lng": 129.85,
         "day": "day-02",
-        "order": 2,
+        "order": 4,
         "public": true,
         "coordinateSource": "https://en.wikipedia.org/wiki/Tumen%2C_Jilin"
+    },
+    {
+        "id": "2026-yanbian-blog-224353468352-02",
+        "name": "Tumenjiang Park",
+        "city": "도문",
+        "country": "CN",
+        "lat": 42.9676875,
+        "lng": 129.8599375,
+        "day": "day-02",
+        "order": 5,
+        "public": true,
+        "coordinateSource": "https://blog.naver.com/illusion__is/224353468352"
+    },
+    {
+        "id": "2026-yanbian-blog-224353468352-03",
+        "name": "图们市场",
+        "city": "도문",
+        "country": "CN",
+        "lat": 42.971615,
+        "lng": 129.84142599999998,
+        "day": "day-02",
+        "order": 6,
+        "public": true,
+        "coordinateSource": "https://blog.naver.com/illusion__is/224353468352"
+    },
+    {
+        "id": "2026-yanbian-blog-224354457998-01",
+        "name": "옌볜 대학",
+        "city": "연길",
+        "country": "CN",
+        "lat": 42.907852999999996,
+        "lng": 129.49254399999998,
+        "day": "day-03",
+        "order": 7,
+        "public": true,
+        "coordinateSource": "https://blog.naver.com/illusion__is/224354457998"
     },
     {
         "id": "2026-yanbian-stop-03",
@@ -31,9 +91,57 @@
         "lat": 42.908056,
         "lng": 129.485278,
         "day": "day-03",
-        "order": 3,
+        "order": 8,
         "public": true,
         "coordinateSource": "https://en.wikipedia.org/wiki/Yanbian_University"
+    },
+    {
+        "id": "2026-yanbian-blog-224354457998-02",
+        "name": "Caffe Bene",
+        "city": "연길",
+        "country": "CN",
+        "lat": 42.9080569,
+        "lng": 129.49315049999998,
+        "day": "day-03",
+        "order": 9,
+        "public": true,
+        "coordinateSource": "https://blog.naver.com/illusion__is/224354457998"
+    },
+    {
+        "id": "2026-yanbian-blog-224354457998-03",
+        "name": "Heba Barbecue Chuancheng",
+        "city": "연길",
+        "country": "CN",
+        "lat": 42.906023999999995,
+        "lng": 129.504517,
+        "day": "day-03",
+        "order": 10,
+        "public": true,
+        "coordinateSource": "https://blog.naver.com/illusion__is/224354457998"
+    },
+    {
+        "id": "2026-yanbian-blog-224354457998-04",
+        "name": "延吉公园",
+        "city": "연길",
+        "country": "CN",
+        "lat": 42.910708,
+        "lng": 129.500442,
+        "day": "day-03",
+        "order": 11,
+        "public": true,
+        "coordinateSource": "https://blog.naver.com/illusion__is/224354457998"
+    },
+    {
+        "id": "2026-yanbian-blog-224354748134-01",
+        "name": "延吉百货大楼",
+        "city": "연길",
+        "country": "CN",
+        "lat": 42.905763,
+        "lng": 129.512529,
+        "day": "day-04",
+        "order": 12,
+        "public": true,
+        "coordinateSource": "https://blog.naver.com/illusion__is/224354748134"
     },
     {
         "id": "2026-yanbian-stop-04",
@@ -43,7 +151,7 @@
         "lat": 42.9,
         "lng": 129.5,
         "day": "day-04",
-        "order": 4,
+        "order": 13,
         "public": true,
         "coordinateSource": "https://en.wikipedia.org/wiki/Yanji"
     }

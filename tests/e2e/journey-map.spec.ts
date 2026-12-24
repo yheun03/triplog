@@ -1,4 +1,5 @@
 import { test, expect } from '@playwright/test'
+import osaka from '../../data/details/2026-osaka.json' with { type: 'json' }
 import AxeBuilder from '@axe-core/playwright'
 
 for (const width of [390, 1440]) {
@@ -54,7 +55,7 @@ test('모션 감소와 상세 지도 연결 실패에서도 방문 경로를 표
     await expect(atlas.getByRole('progressbar', { name: '방문 경로 진행률' })).toHaveAttribute('value', '1')
     await expect(atlas.locator('canvas')).toBeVisible()
     await expect(atlas.locator('.atlas__static')).toHaveCount(0)
-    await expect(page.locator('.journal__places button')).toHaveCount(8)
+    await expect(page.locator('.journal__places button')).toHaveCount(osaka.places.length)
     await atlas.screenshot({ path: testInfo.outputPath('osaka-fallback.png') })
 })
 
@@ -86,7 +87,7 @@ test('본문의 장소별 스크롤과 역방향 이동이 현재 지도 위치�
         const anchor = page.locator(`.journal__place-anchor[data-place-id="${id}"]`).first()
         await expect(anchor).toBeAttached()
         await anchor.evaluate((element) =>
-            window.scrollTo(0, scrollY + element.getBoundingClientRect().top - innerHeight * 0.3)
+            window.scrollTo(0, scrollY + element.getBoundingClientRect().top - innerHeight * 0.35 + 2)
         )
         await expect(anchor).toHaveClass(/is-current/)
     }
@@ -124,3 +125,35 @@ test('같은 장소를 다시 방문한 본문도 방문 순서에 맞는 지점
         await expect(page.locator('.journal__location strong')).toHaveText('센다이 공항')
     }
 })
+
+for (const width of [390, 768, 1440]) {
+    test(`축약 본문에 생략된 블로그 지도 장소도 목록에서 연결된다 ${width}`, async ({ page }, testInfo) => {
+        await page.setViewportSize({ width, height: 1000 })
+        await page.emulateMedia({ reducedMotion: 'reduce' })
+        await page.goto('journeys/2026-osaka/')
+        await expect(page.locator('.journal__places button')).toHaveCount(osaka.places.length)
+        await expect(page.locator('.journal__content .prose img')).toHaveCount(0)
+        await expect(page.locator('#day-01 .prose a').last()).toHaveAttribute(
+            'href',
+            'https://blog.naver.com/illusion__is/224492699880'
+        )
+        if (width < 768) await page.getByRole('button', { name: '지도 보기 전환' }).click()
+        const sourcePlace = osaka.places.find((place) => place.name === '돈키호테 도톤보리점')!
+        await expect(page.locator(`.prose [data-place-id="${sourcePlace.id}"]`)).toHaveCount(0)
+        const list = page.locator('#day-01 .journal__place-list')
+        await expect(list).not.toHaveAttribute('open')
+        await list.locator('summary').click()
+        const button = list.locator(`[data-place-id="${sourcePlace.id}"]`)
+        await expect(button).toBeVisible()
+        await expect(
+            page.locator('.journal__layout .atlas').getByRole('button', { name: '영역 맞춤', exact: true })
+        ).toBeEnabled({ timeout: 15000 })
+        await button.evaluate((element) =>
+            window.scrollTo(0, scrollY + element.getBoundingClientRect().top - innerHeight * 0.35 + 2)
+        )
+        await expect(page.locator('.journal__location strong')).toHaveText(sourcePlace.name)
+        await expect(button).toHaveClass(/is-current/)
+        expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBeTruthy()
+        await page.screenshot({ path: testInfo.outputPath(`osaka-summary-${width}.png`) })
+    })
+}

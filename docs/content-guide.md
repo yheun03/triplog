@@ -8,7 +8,7 @@ npm run trip:add
 
 질문에 답하면 content/trips/연도/slug 아래에 index.json, 전체 일차 Markdown, photos.json과 places.json이 생성됩니다. 항상 draft 상태로 시작하며 새 폴더의 .gitignore로 원본 초안의 Git 추적도 차단합니다. 비영문 제목은 안전한 영문 기본 slug를 제안하므로 알아보기 좋은 이름으로 변경하세요.
 
-날짜와 도시, 국가, 연결 항공편을 확인하고 일자별 Markdown을 편집합니다. Markdown의 직접 HTML과 위험한 링크는 허용하지 않습니다. 본문의 # 제목은 페이지 안에서 h2로 표시됩니다. 사진 속 얼굴, 예약번호와 개인 장소의 공개 범위도 직접 검토하세요.
+날짜와 도시, 국가, 연결 항공편을 확인하고 일자별 Markdown을 편집합니다. 핵심 동선과 기억할 장면만 짧게 요약하고, 글자 수를 채우기 위해 늘리지 않습니다. 상세 내용은 일차별 블로그 링크로 안내하고 사진은 갤러리에서 제공합니다. Markdown의 직접 HTML과 위험한 링크는 허용하지 않습니다. 본문의 # 제목은 페이지 안에서 h2로 표시됩니다. 사진 속 얼굴, 예약번호와 개인 장소의 공개 범위도 직접 검토하세요.
 
 ```sh
 npm run trip:import -- --trip 2026-example --markdown /path/to/day.md --day day-01 --replace
@@ -69,7 +69,7 @@ npm run trip:preview -- --trip 2026-example
 
 ## 장소와 블록
 
-places.json의 장소는 id, name, city, country, lat, lng, day, order, public을 사용합니다. 좌표를 확인한 공개 문서 링크는 coordinateSource에 기록합니다. 공개가 허용된 관광지나 도시 중심 좌표만 입력하고 public을 true로 명시해야 지도에 포함됩니다. 숙소나 개인 장소의 정확한 위치는 등록하지 마세요.
+places.json의 장소는 id, name, city, country, lat, lng, day, order, public을 사용합니다. 좌표를 확인한 공개 문서 링크는 coordinateSource에 기록합니다. 원문에 공개된 장소나 좌표를 확인한 지점을 입력하고 public을 true로 명시해야 지도에 포함됩니다. 블로그에 이미 공개된 지도 장소는 사용자 요청 범위에 따라 원문 좌표와 함께 등록합니다. 블로그에 없는 개인 위치를 추정하지 않습니다.
 
 days의 blocks는 text, quote, photo, panorama, pair, asymmetric, slideshow, place, flight, tip, cost, stay, food, link, divider를 지원합니다. 사진은 photos 배열에 사진 ID, 장소는 placeId, 항공편은 flightId를 연결합니다. text와 title은 일반 문자열이며 링크는 HTTPS만 사용합니다. 비용은 amount와 currency로 표시합니다.
 

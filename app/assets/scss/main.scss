@@ -619,6 +619,11 @@ h2 {
 .journal__location span {
     color: var(--color-text-muted);
 }
+.journal__place-list > summary {
+    min-height: 44px;
+    padding-block: 8px;
+    cursor: pointer;
+}
 .journal__place-anchor.is-current {
     color: var(--color-action);
     background: var(--color-primary-soft);
