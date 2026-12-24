@@ -1,6 +1,6 @@
 <template>
     <article v-if="story" class="story">
-        <NuxtLink :to="link('/stories/')">← {{ t('stories') }}</NuxtLink>
+        <NuxtLink :to="link('/stories/')"><ArrowLeft aria-hidden="true" /> {{ t('stories') }}</NuxtLink>
         <header>
             <time>{{ story.date }}</time>
             <h1>{{ story.title }}</h1>
@@ -30,12 +30,12 @@
         <section v-if="related.length">
             <h2>{{ t('journeys') }}</h2>
             <NuxtLink v-for="trip in related" :key="trip.id" :to="link(`/journeys/${trip.id}/`)"
-                >{{ trip.title }} ↗</NuxtLink
-            >
+                >{{ trip.title }} <ArrowUpRight aria-hidden="true"
+            /></NuxtLink>
         </section>
         <a v-if="story.externalUrl" :href="story.externalUrl" rel="noopener noreferrer"
-            >{{ english ? 'Related archive' : '관련 아카이브' }} ↗</a
-        >
+            >{{ english ? 'Related archive' : '관련 아카이브' }} <ArrowUpRight aria-hidden="true"
+        /></a>
     </article>
     <div v-else>
         <AppEmpty v-if="!stories.length" />
@@ -55,11 +55,14 @@
                         : '각각 독립적으로 운영하는 프로젝트이며 기록을 동기화하지 않습니다.'
                 }}
             </p>
-            <a v-for="item in projects" :key="item.url" :href="item.url" rel="noopener noreferrer">{{ item.name }} ↗</a>
+            <a v-for="item in projects" :key="item.url" :href="item.url" rel="noopener noreferrer"
+                >{{ item.name }} <ArrowUpRight aria-hidden="true"
+            /></a>
         </aside>
     </div>
 </template>
 <script setup lang="ts">
+import { ArrowLeft, ArrowUpRight } from '@lucide/vue'
 import type { Story } from '~/types/archive'
 const props = defineProps<{ story?: Story }>(),
     { stories, flights, trips, photos } = useArchive(),

@@ -47,7 +47,7 @@ test('지도 로딩, 테마와 결산 이미지 저장', async ({ page }) => {
     await page.goto('http://127.0.0.1:4173/triplog/wrapped/2026/')
     await expect(page.locator('.wrapped__slide')).toContainText('2026')
     const download = page.waitForEvent('download')
-    await page.getByRole('button', { name: 'PNG 1080 × 1080 ↓', exact: true }).click()
+    await page.getByRole('button', { name: 'PNG 1080 × 1080', exact: true }).click()
     expect((await download).suggestedFilename()).toBe('triplog-2026-1080.png')
     expect(errors).toEqual([])
 })

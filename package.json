@@ -30,6 +30,7 @@
         "trip:preview": "node scripts/draft-preview.mjs"
     },
     "dependencies": {
+        "@lucide/vue": "^1.96.0",
         "@pinia/nuxt": "^0.11.0",
         "gsap": "^3.14.0",
         "maplibre-gl": "^5.0.0",

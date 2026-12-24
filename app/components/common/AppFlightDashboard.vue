@@ -51,7 +51,10 @@
                 <details>
                     <summary>{{ english ? 'Flight and journey records' : '항공편과 여행 기록' }}</summary>
                     <NuxtLink v-for="f in item.records" :key="f.id" :to="link(`/flights/${f.id}/`)"
-                        >{{ f.date }} / {{ f.departure.airport }} → {{ f.arrival.airport }}</NuxtLink
+                        >{{ f.date }} / {{ f.departure.airport }} <ArrowRight aria-hidden="true" /><span class="sr-only"
+                            >→</span
+                        >
+                        {{ f.arrival.airport }}</NuxtLink
                     ><NuxtLink
                         v-for="trip in trips.filter((t) =>
                             t.flights.some((id) => item.records.some((f) => f.id === id))
@@ -69,6 +72,7 @@
     </section>
 </template>
 <script setup lang="ts">
+import { ArrowRight } from '@lucide/vue'
 import type { Flight } from '~/types/archive'
 import { statistics, ranking, duration, flightKm } from '~/utils/statistics'
 const props = defineProps<{ flights: Flight[] }>(),

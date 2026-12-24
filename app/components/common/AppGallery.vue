@@ -39,7 +39,7 @@
         @touchend="swipe"
     >
         <div v-if="active && opened" @click.stop>
-            <button class="lightbox__close" @click="close">{{ t('close') }} ×</button>
+            <button class="lightbox__close" @click="close">{{ t('close') }} <X aria-hidden="true" /></button>
             <div class="lightbox__image">
                 <img
                     :src="`/triplog/${active.fullSrc || active.variants?.at(-1)?.src || active.src}`"
@@ -61,21 +61,24 @@
                     :aria-label="english ? 'Previous photo' : '이전 사진'"
                     @click="move(-1)"
                 >
-                    ←</button
+                    <ArrowLeft aria-hidden="true" /></button
                 ><button :aria-label="english ? 'Toggle zoom' : '확대 전환'" @click="zoom = zoom === 1 ? 1.8 : 1">
-                    {{ zoom === 1 ? '+' : '−' }}</button
+                    <ZoomIn v-if="zoom === 1" aria-hidden="true" /><ZoomOut v-else aria-hidden="true" /></button
                 ><button
                     :disabled="filtered.length < 2"
                     :aria-label="english ? 'Next photo' : '다음 사진'"
                     @click="move(1)"
                 >
-                    →</button
-                ><NuxtLink :to="link(`/journeys/${active.tripId}/`)" @click="close">{{ t('journeys') }} ↗</NuxtLink>
+                    <ArrowRight aria-hidden="true" /></button
+                ><NuxtLink :to="link(`/journeys/${active.tripId}/`)" @click="close"
+                    >{{ t('journeys') }} <ArrowUpRight aria-hidden="true"
+                /></NuxtLink>
             </div>
         </div>
     </dialog>
 </template>
 <script setup lang="ts">
+import { ArrowLeft, ArrowRight, ArrowUpRight, X, ZoomIn, ZoomOut } from '@lucide/vue'
 import type { Photo } from '~/types/archive'
 const props = defineProps<{ photos: Photo[] }>()
 const { t, link, english } = useLanguage()

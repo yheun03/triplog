@@ -24,7 +24,7 @@ test('갤러리 키보드와 닫기, 스탬프 저장, 실제 여행 재생', as
     await page.locator('.stamp-grid button').first().click()
     await expect(page.locator('dialog')).toBeVisible()
     const download = page.waitForEvent('download')
-    await page.getByRole('button', { name: 'SVG ↓', exact: true }).click()
+    await page.getByRole('button', { name: 'SVG', exact: true }).click()
     expect((await download).suggestedFilename()).toBe('triplog-souvenir.svg')
     await page.keyboard.press('Escape')
     await page.goto('atlas/?mode=timeline')

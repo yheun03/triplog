@@ -3,7 +3,7 @@
         <header class="journal-cover">
             <AppPhoto v-if="cover" :image="cover" priority sizes="100vw" />
             <div class="journal-cover__text">
-                <NuxtLink :to="link('/journeys/')">← {{ t('journeys') }}</NuxtLink>
+                <NuxtLink :to="link('/journeys/')"><ArrowLeft aria-hidden="true" /> {{ t('journeys') }}</NuxtLink>
                 <p>{{ trip.countries.join(' / ') }}</p>
                 <h1>{{ trip.englishName || trip.title }}</h1>
                 <p v-if="trip.nativeName">{{ trip.nativeName }}</p>
@@ -113,22 +113,27 @@
                 <p>{{ trip.epilogue }}</p>
             </section>
             <a v-if="trip.blog" :href="trip.blog" rel="noopener noreferrer"
-                >{{ english ? 'Read the full story on the blog' : '자세한 여행기는 블로그에서 읽기' }} ↗</a
-            >
+                >{{ english ? 'Read the full story on the blog' : '자세한 여행기는 블로그에서 읽기' }}
+                <ArrowUpRight aria-hidden="true"
+            /></a>
             <nav class="journal__adjacent" :aria-label="english ? 'More journeys' : '다른 여행'">
-                <NuxtLink v-if="previous" :to="link(`/journeys/${previous.id}/`)">← {{ previous.title }}</NuxtLink
-                ><NuxtLink v-if="next" :to="link(`/journeys/${next.id}/`)">{{ next.title }} →</NuxtLink>
+                <NuxtLink v-if="previous" :to="link(`/journeys/${previous.id}/`)"
+                    ><ArrowLeft aria-hidden="true" /> {{ previous.title }}</NuxtLink
+                ><NuxtLink v-if="next" :to="link(`/journeys/${next.id}/`)"
+                    >{{ next.title }} <ArrowRight aria-hidden="true"
+                /></NuxtLink>
             </nav>
             <section v-if="related.length">
                 <h2>{{ english ? 'Related journeys' : '함께 볼 여행' }}</h2>
                 <NuxtLink v-for="item in related" :key="item.id" :to="link(`/journeys/${item.id}/`)"
-                    >{{ item.title }} ↗</NuxtLink
-                >
+                    >{{ item.title }} <ArrowUpRight aria-hidden="true"
+                /></NuxtLink>
             </section>
         </div>
     </article>
 </template>
 <script setup lang="ts">
+import { ArrowLeft, ArrowRight, ArrowUpRight } from '@lucide/vue'
 import type { Trip } from '~/types/archive'
 import { days, offsetAt, flightKm } from '~/utils/statistics'
 const props = defineProps<{ trip: Trip }>(),
@@ -277,8 +282,7 @@ function markPlaceAnchors() {
         }
         // 요약에 나오지 않는 지도 장소는 일차별 장소 목록으로 이동합니다.
         for (const button of section.querySelectorAll<HTMLElement>('.journal__places [data-place-id]')) {
-            if (button.dataset.placeId)
-                placeAnchors.push({ element: button, placeId: button.dataset.placeId, dayId })
+            if (button.dataset.placeId) placeAnchors.push({ element: button, placeId: button.dataset.placeId, dayId })
         }
     }
 }

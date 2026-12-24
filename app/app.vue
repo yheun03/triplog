@@ -1,19 +1,25 @@
 <template>
     <a class="skip-link" href="#main">{{ t('skip') }}</a>
-    <header class="header">
+    <header class="header" @keydown.esc="closeMenu(true)">
         <AppLogo />
-        <button class="header__toggle" :aria-expanded="menu" aria-controls="navigation" @click="menu = !menu">
-            {{ menu ? t('close') : t('menu') }}
+        <button
+            ref="menuToggle"
+            class="header__toggle"
+            :aria-label="menu ? t('close') : t('menu')"
+            :aria-expanded="menu"
+            aria-controls="navigation"
+            @click="menu = !menu"
+        >
+            <X v-if="menu" aria-hidden="true" /><Menu v-else aria-hidden="true" />
         </button>
         <nav id="navigation" :class="{ 'is-open': menu }" :aria-label="t('menu')">
             <NuxtLink
-                v-for="(item, i) in items"
+                v-for="item in items"
                 :key="item.section"
                 :to="link(`/${item.section}/`)"
                 :class="{ 'is-active': item.sections.includes(section) }"
                 :aria-current="item.sections.includes(section) ? 'location' : undefined"
                 @click="menu = false"
-                ><span>{{ String(i + 1).padStart(2, '0') }}</span
                 >{{ t(item.label) }}</NuxtLink
             >
         </nav>
@@ -54,18 +60,28 @@
         <AppLogo />
         <p>Places I've been, moments I've kept.</p>
         <span>© {{ new Date().getFullYear() }} Younghwan Eun</span
-        ><a href="https://github.com/yheun03/triplog">GitHub ↗</a
+        ><a href="https://github.com/yheun03/triplog">GitHub <ArrowUpRight aria-hidden="true" /></a
         ><a href="https://github.com/yheun03/triplog/blob/main/docs/sources.md">{{
             english ? 'Data and licenses' : '데이터와 라이선스'
         }}</a>
     </footer>
 </template>
 <script setup lang="ts">
+import { ArrowUpRight, Menu, X } from '@lucide/vue'
 import { storeToRefs } from 'pinia'
 import { useUiStore } from '~/store/ui'
 const { english, t, link } = useLanguage()
 const route = useRoute()
 const { menu, theme } = storeToRefs(useUiStore())
+const menuToggle = ref<HTMLButtonElement>()
+function closeMenu(returnFocus = false) {
+    if (!menu.value) return
+    menu.value = false
+    if (returnFocus) menuToggle.value?.focus()
+}
+function closeOutside(event: Event) {
+    if (event.target instanceof Element && !event.target.closest('.header')) closeMenu()
+}
 const themes = ['light', 'dark', 'system'] as const
 const items = [
     { section: 'atlas', label: 'atlas', sections: ['atlas'] },
@@ -102,6 +118,8 @@ function applyTheme() {
     }
 }
 onMounted(() => {
+    document.addEventListener('pointerdown', closeOutside)
+    document.addEventListener('focusin', closeOutside)
     media = matchMedia('(prefers-color-scheme: dark)')
     try {
         const saved = localStorage.getItem('ui:theme')
@@ -112,7 +130,11 @@ onMounted(() => {
     applyTheme()
     media.addEventListener('change', applyTheme)
 })
-onBeforeUnmount(() => media?.removeEventListener('change', applyTheme))
+onBeforeUnmount(() => {
+    media?.removeEventListener('change', applyTheme)
+    document.removeEventListener('pointerdown', closeOutside)
+    document.removeEventListener('focusin', closeOutside)
+})
 watch(
     () => route.path,
     () => {

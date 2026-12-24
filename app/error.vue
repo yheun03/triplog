@@ -9,10 +9,11 @@
                     : '페이지를 표시할 수 없습니다. / Unable to display this page.'
             }}
         </p>
-        <a href="/triplog/">홈으로 / Home →</a>
+        <a href="/triplog/">홈으로 / Home <ArrowRight aria-hidden="true" /></a>
     </main>
 </template>
 <script setup lang="ts">
+import { ArrowRight } from '@lucide/vue'
 import type { NuxtError } from '#app'
 defineProps<{ error: NuxtError }>()
 </script>

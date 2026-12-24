@@ -7,8 +7,10 @@
                     <option v-for="y in years" :key="y">{{ y }}</option>
                 </select></label
             ><span aria-live="polite">{{ step + 1 }} / {{ slides.length }}</span
-            ><button :disabled="step === 0" aria-label="Previous" @click="step--">←</button
-            ><button :disabled="step === slides.length - 1" aria-label="Next" @click="step++">→</button
+            ><button :disabled="step === 0" aria-label="Previous" @click="step--">
+                <ArrowLeft aria-hidden="true" /></button
+            ><button :disabled="step === slides.length - 1" aria-label="Next" @click="step++">
+                <ArrowRight aria-hidden="true" /></button
             ><button @click="step = 0">{{ t('reset') }}</button>
         </div>
         <progress
@@ -16,6 +18,7 @@
             :max="slides.length"
             :aria-label="english ? 'Story progress' : '결산 진행률'"
         /><button @click="autoplay = !autoplay">
+            <Pause v-if="autoplay" aria-hidden="true" /><Play v-else aria-hidden="true" />
             {{ autoplay ? (english ? 'Pause' : '일시정지') : english ? 'Auto play' : '자동 재생' }}
         </button>
         <section class="wrapped__slide">
@@ -29,13 +32,15 @@
             :flights="annualFlights"
         />
         <div class="wrapped__toolbar">
-            <button @click="save(1080)">PNG 1080 × 1080 ↓</button><button @click="save(1920)">PNG 1080 × 1920 ↓</button
+            <button @click="save(1080)">PNG 1080 × 1080 <Download aria-hidden="true" /></button
+            ><button @click="save(1920)">PNG 1080 × 1920 <Download aria-hidden="true" /></button
             ><button @click="share">{{ t('share') }}</button>
         </div>
         <p role="status">{{ message }}</p>
     </div>
 </template>
 <script setup lang="ts">
+import { ArrowLeft, ArrowRight, Download, Pause, Play } from '@lucide/vue'
 import { statistics, ranking, duration, days, flightKm, daysInYear } from '~/utils/statistics'
 const { flights, trips, airports, photos } = useArchive()
 const { t, english } = useLanguage()

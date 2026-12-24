@@ -48,7 +48,7 @@
         <p>{{ selectedTrips.length }} {{ t('tripsCount') }}</p>
         <p v-if="selectedTrips.length">{{ selectedTrips[0]?.startDate }} → {{ selectedTrips.at(-1)?.endDate }}</p>
         <NuxtLink v-for="trip in selectedTrips" :key="trip.id" :to="link(`/journeys/${trip.id}/`)"
-            >{{ trip.title }} ↗</NuxtLink
+            >{{ trip.title }} <ArrowUpRight aria-hidden="true" /></NuxtLink
         ><AppPhoto v-if="selectedPhoto" :image="selectedPhoto" />
     </aside>
     <AppReplay v-if="mode === 'timeline'" :trips="matchedTrips" @frame="frame = $event" />
@@ -62,11 +62,12 @@
             v-for="trip in matchedTrips"
             :key="trip.id"
             :to="link(`/journeys/${trip.id}/`)"
-            >{{ trip.title }} / {{ trip.startDate }} ↗</NuxtLink
-        >
+            >{{ trip.title }} / {{ trip.startDate }} <ArrowUpRight aria-hidden="true"
+        /></NuxtLink>
     </div>
 </template>
 <script setup lang="ts">
+import { ArrowUpRight } from '@lucide/vue'
 import type { Photo } from '~/types/archive'
 const { flights, trips, photos, airports } = useArchive(),
     { t, english, link } = useLanguage(),

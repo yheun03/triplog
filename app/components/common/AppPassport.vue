@@ -78,14 +78,14 @@
                 :aria-label="english ? 'Previous passport page' : '이전 여권 페이지'"
                 @click="page--"
             >
-                ←</button
+                <ArrowLeft aria-hidden="true" /></button
             ><span>{{ page + 1 }} / {{ Math.ceil(stamps.length / 6) }}</span
             ><button
                 :disabled="(page + 1) * 6 >= stamps.length"
                 :aria-label="english ? 'Next passport page' : '다음 여권 페이지'"
                 @click="page++"
             >
-                →
+                <ArrowRight aria-hidden="true" />
             </button>
         </div>
         <dialog ref="dialog" class="stamp-dialog" :aria-label="selected?.city">
@@ -102,11 +102,13 @@
                 </p>
                 <p>{{ selected?.airports.join(' / ') }}</p>
             </div>
-            <button @click="save">SVG ↓</button><button @click="dialog?.close()">{{ t('close') }}</button>
+            <button @click="save">SVG <Download aria-hidden="true" /></button
+            ><button @click="dialog?.close()">{{ t('close') }} <X aria-hidden="true" /></button>
         </dialog>
     </section>
 </template>
 <script setup lang="ts">
+import { ArrowLeft, ArrowRight, Download, X } from '@lucide/vue'
 import { statistics } from '~/utils/statistics'
 const { trips, flights, airports } = useArchive(),
     { t, english } = useLanguage(),

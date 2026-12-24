@@ -1,12 +1,18 @@
 <template>
     <section class="section flight-detail">
-        <NuxtLink :to="link('/flights/')">← {{ t('flights') }}</NuxtLink>
+        <NuxtLink :to="link('/flights/')"><ArrowLeft aria-hidden="true" /> {{ t('flights') }}</NuxtLink>
         <div class="section__heading">
             <span>{{ flight.airline }}{{ flight.number }}</span
             ><time :datetime="flight.date">{{ date(flight.date) }}</time>
         </div>
-        <h1 class="flight-detail__route">{{ flight.departure.airport }}<span>→</span>{{ flight.arrival.airport }}</h1>
-        <p>{{ airportName(flight.departure.airport) }} → {{ airportName(flight.arrival.airport) }}</p>
+        <h1 class="flight-detail__route">
+            {{ flight.departure.airport }}<span><ArrowRight aria-hidden="true" /><span class="sr-only">→</span></span
+            >{{ flight.arrival.airport }}
+        </h1>
+        <p>
+            {{ airportName(flight.departure.airport) }} <ArrowRight aria-hidden="true" /><span class="sr-only">→</span>
+            {{ airportName(flight.arrival.airport) }}
+        </p>
         <AppAtlas :flights="[flight]" />
         <dl class="details">
             <div v-for="endpoint in ['departure', 'arrival'] as const" :key="endpoint">
@@ -40,8 +46,8 @@
         <section v-if="linkedTrips.length">
             <h2>{{ t('journeys') }}</h2>
             <NuxtLink v-for="trip in linkedTrips" :key="trip.id" :to="link(`/journeys/${trip.id}/`)"
-                >{{ trip.title }} ↗</NuxtLink
-            >
+                >{{ trip.title }} <ArrowUpRight aria-hidden="true"
+            /></NuxtLink>
         </section>
         <section v-if="sameAircraft.length">
             <h2>{{ english ? 'The same aircraft' : '같은 기체의 기록' }}</h2>
@@ -54,6 +60,7 @@
     </section>
 </template>
 <script setup lang="ts">
+import { ArrowLeft, ArrowRight, ArrowUpRight } from '@lucide/vue'
 import type { Flight } from '~/types/archive'
 import { duration, flightKm } from '~/utils/statistics'
 const props = defineProps<{ flight: Flight }>(),

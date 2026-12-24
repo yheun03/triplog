@@ -16,8 +16,8 @@
             <p>{{ block.text }}</p>
         </section>
         <a v-else-if="block.type === 'link' && block.url" :href="block.url" rel="noopener noreferrer"
-            >{{ block.title || block.url }} ↗</a
-        >
+            >{{ block.title || block.url }} <ArrowUpRight aria-hidden="true"
+        /></a>
         <aside v-else-if="['tip', 'cost', 'stay', 'food'].includes(block.type)" class="content-note">
             <h3 v-if="block.title">{{ block.title }}</h3>
             <p>{{ block.text }}</p>
@@ -32,6 +32,7 @@
     </template>
 </template>
 <script setup lang="ts">
+import { ArrowUpRight } from '@lucide/vue'
 import type { ContentBlock, Place, Photo } from '~/types/archive'
 const props = defineProps<{ blocks: ContentBlock[]; places: Place[]; photoRecords?: Photo[] }>(),
     { photos, flights } = useArchive()

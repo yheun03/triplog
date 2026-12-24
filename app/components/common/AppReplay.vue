@@ -4,22 +4,22 @@
         <AppEmpty v-if="!records.length" /><template v-else
             ><div class="replay__controls">
                 <button @click="playing = !playing">
-                    {{ playing ? (english ? 'Pause' : '일시정지') : english ? 'Play' : '재생' }}</button><button
-                    @click="restart"
-                >
+                    <Pause v-if="playing" aria-hidden="true" /><Play v-else aria-hidden="true" />
+                    {{ playing ? (english ? 'Pause' : '일시정지') : english ? 'Play' : '재생' }}</button
+                ><button @click="restart">
                     {{ t('reset') }}</button
                 ><button
                     :disabled="index === 0"
                     :aria-label="english ? 'Previous journey' : '이전 여행'"
                     @click="index--"
                 >
-                    ←</button
+                    <ArrowLeft aria-hidden="true" /></button
                 ><button
                     :disabled="index === records.length - 1"
                     :aria-label="english ? 'Next journey' : '다음 여행'"
                     @click="index++"
                 >
-                    →</button
+                    <ArrowRight aria-hidden="true" /></button
                 ><label
                     >{{ english ? 'Speed' : '속도'
                     }}<select v-model="speed">
@@ -32,18 +32,17 @@
             <progress
                 :value="index + progress"
                 :max="records.length"
-                :aria-label="english ? 'Replay progress' : '재생 진행률'"
-            />
+                :aria-label="english ? 'Replay progress' : '재생 진행률'" />
             <p aria-live="polite">{{ records[index]?.startDate }} / {{ records[index]?.title }}</p>
             <AppPhoto v-if="photo" :image="photo" /><NuxtLink
                 v-if="records[index]"
                 :to="link(`/journeys/${records[index]!.id}/`)"
-                >{{ t('journeys') }} ↗</NuxtLink
-            ></template
-        >
+                >{{ t('journeys') }} <ArrowUpRight aria-hidden="true" /></NuxtLink
+        ></template>
     </section>
 </template>
 <script setup lang="ts">
+import { ArrowLeft, ArrowRight, ArrowUpRight, Pause, Play } from '@lucide/vue'
 import type { Trip } from '~/types/archive'
 import { greatCircle, bearing } from '~/utils/geo'
 const props = defineProps<{ trips: Trip[] }>(),

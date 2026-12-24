@@ -15,12 +15,29 @@ for (const width of [360, 768, 1280]) {
             const fitsViewport = async () => {
                 expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBeTruthy()
             }
+            if (width < 1024) {
+                await expect(navigation).toBeHidden()
+                await expect(toggle.locator('svg.lucide-menu')).toBeVisible()
+                await toggle.click()
+                await expect(toggle).toHaveAttribute('aria-expanded', 'true')
+                await expect(toggle.locator('svg.lucide-x')).toBeVisible()
+                await page.keyboard.press('Escape')
+                await expect(navigation).toBeHidden()
+                await expect(toggle).toBeFocused()
+                await toggle.click()
+                await page.locator('.stats').first().click()
+                await expect(navigation).toBeHidden()
+            }
+            await page.evaluate(() => window.scrollTo(0, 400))
+            await expect(page.locator('.header')).toHaveCSS('position', 'sticky')
+            expect((await page.locator('.header').boundingBox())?.y).toBe(0)
+            await page.evaluate(() => window.scrollTo(0, 0))
             await openMenu()
             await expect(navigation.getByRole('link')).toHaveCount(4)
             await expect(navigation.getByRole('link')).toHaveText(
                 english
-                    ? ['01Atlas', '02Journeys', '03Flights', '04Memories']
-                    : ['01세계지도', '02여행 기록', '03비행 기록', '04추억 모음']
+                    ? ['Atlas', 'Journeys', 'Flights', 'Memories']
+                    : ['세계지도', '여행 기록', '비행 기록', '추억 모음']
             )
             await fitsViewport()
             const journeys = navigation.locator(`a[href="${path('journeys')}"]`)

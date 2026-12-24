@@ -25,9 +25,9 @@
         </p>
         <div class="atlas__controls">
             <button :disabled="failed || !loaded" :aria-label="english ? 'Zoom in' : '확대'" @click="map?.zoomIn()">
-                +</button
+                <Plus aria-hidden="true" /></button
             ><button :disabled="failed || !loaded" :aria-label="english ? 'Zoom out' : '축소'" @click="map?.zoomOut()">
-                −</button
+                <Minus aria-hidden="true" /></button
             ><button :disabled="failed || !loaded" @click="reset">{{ t('reset') }}</button
             ><button :disabled="failed || !loaded" @click="fit()">{{ english ? 'Fit' : '영역 맞춤' }}</button
             ><button :disabled="failed || !loaded" @click="toggleGlobe">{{ globe ? '2D' : 'Globe' }}</button
@@ -85,13 +85,15 @@
                 >
             </template>
             <template v-else>
-                <span>━ {{ english ? 'Flight' : '항공편' }}</span>
-                <span>● {{ english ? 'Public place' : '공개 장소' }}</span>
+                <span><Minus aria-hidden="true" /> {{ english ? 'Flight' : '항공편' }}</span>
+                <span><MapPin aria-hidden="true" /> {{ english ? 'Public place' : '공개 장소' }}</span>
             </template>
         </p>
     </div>
 </template>
 <script setup lang="ts">
+import { MapPin, Minus, Plane, Plus } from '@lucide/vue'
+import { h, render } from 'vue'
 import type { Map as LibreMap, GeoJSONSource, LngLatLike, StyleSpecification } from 'maplibre-gl'
 import type { FeatureCollection } from 'geojson'
 import type { Flight, Place } from '~/types/archive'
@@ -644,12 +646,11 @@ onMounted(async () => {
                 })
             }
             map.addSource('moving', { type: 'geojson', data: { type: 'FeatureCollection', features: [] } })
+            const marker = document.createElement('div')
+            render(h(Plane, { size: 32, color: '#ff784e', strokeWidth: 1.75 }), marker)
             const icon = new Image(32, 32)
-            icon.src =
-                'data:image/svg+xml,' +
-                encodeURIComponent(
-                    '<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32"><path d="M16 2l3 11 11 6v3l-11-3v8l4 3H9l4-3v-8L2 22v-3l11-6z" fill="#ff784e" stroke="#fff" stroke-width="1"/></svg>'
-                )
+            icon.src = 'data:image/svg+xml,' + encodeURIComponent(marker.innerHTML)
+            render(null, marker)
             await icon.decode()
             if (disposed || !map) return
             map.addImage('replay-plane', icon)
@@ -660,7 +661,7 @@ onMounted(async () => {
                 layout: {
                     'icon-image': 'replay-plane',
                     'icon-size': 1,
-                    'icon-rotate': ['get', 'bearing'],
+                    'icon-rotate': ['-', ['get', 'bearing'], 45],
                     'icon-rotation-alignment': 'map',
                     'icon-allow-overlap': true
                 }

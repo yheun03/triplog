@@ -16,7 +16,7 @@
                                 : '여행하며 마주한 풍경과 사람, 그리고 그곳으로 향했던 비행의 기록을 담았습니다.'
                         }}
                     </p>
-                    <NuxtLink :to="link('/atlas/')">{{ t('viewAtlas') }} ↗</NuxtLink>
+                    <NuxtLink :to="link('/atlas/')">{{ t('viewAtlas') }} <ArrowUpRight aria-hidden="true" /></NuxtLink>
                 </div>
                 <AppHomeCover v-if="featuredCovers.length" :photos="featuredCovers" />
                 <div v-else class="hero__map">
@@ -45,7 +45,7 @@
             <section class="section">
                 <div class="section__heading">
                     <span>01 / {{ t('journeys') }}</span
-                    ><NuxtLink :to="link('/journeys/')">{{ t('all') }} ↗</NuxtLink>
+                    ><NuxtLink :to="link('/journeys/')">{{ t('all') }} <ArrowUpRight aria-hidden="true" /></NuxtLink>
                 </div>
                 <h2>{{ english ? 'Collected along the way.' : '여행의 장면을 모아.' }}</h2>
                 <AppEmpty v-if="!trips.length" />
@@ -70,7 +70,7 @@
             <section class="section">
                 <div class="section__heading">
                     <span>02 / {{ t('flights') }}</span
-                    ><NuxtLink :to="link('/flights/')">{{ t('all') }} ↗</NuxtLink>
+                    ><NuxtLink :to="link('/flights/')">{{ t('all') }} <ArrowUpRight aria-hidden="true" /></NuxtLink>
                 </div>
                 <h2>{{ english ? 'Every flight, a new chapter.' : '또 하나의 여행을 향해.' }}</h2>
                 <AppFlightList :flights="[...flights].sort((a, b) => b.date.localeCompare(a.date)).slice(0, 5)" />
@@ -86,8 +86,8 @@
             <section v-if="stories.length" class="section">
                 <h2>{{ t('stories') }}</h2>
                 <NuxtLink v-for="item in stories" :key="item.id" :to="link(`/stories/${item.id}/`)"
-                    >{{ item.title }} ↗</NuxtLink
-                >
+                    >{{ item.title }} <ArrowUpRight aria-hidden="true"
+                /></NuxtLink>
             </section>
         </template>
         <AppJourneyDetail v-else-if="trip" :trip="detail || trip" />
@@ -164,6 +164,7 @@
     </div>
 </template>
 <script setup lang="ts">
+import { ArrowUpRight } from '@lucide/vue'
 import type { Trip, Photo } from '~/types/archive'
 import { statistics } from '~/utils/statistics'
 const { t, english, link } = useLanguage()
