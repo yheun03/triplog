@@ -2,7 +2,7 @@ import { test, expect } from '@playwright/test'
 import AxeBuilder from '@axe-core/playwright'
 
 for (const width of [390, 1440]) {
-    test(`여행 상세의 방문 경로 재생과 전체 지점 ${width}`, async ({ page }) => {
+    test(`여행 상세의 방문 경로 재생과 전체 지점 ${width}`, async ({ page }, testInfo) => {
         await page.setViewportSize({ width, height: 1000 })
         const errors: string[] = []
         page.on('pageerror', (error) => errors.push(error.message))
@@ -25,7 +25,7 @@ for (const width of [390, 1440]) {
         await atlas.getByRole('button', { name: '경로 재생', exact: true }).click()
         await expect(progress).toHaveAttribute('value', '1', { timeout: 10000 })
         await expect(atlas.getByRole('button', { name: '경로 다시 보기' })).toBeVisible()
-        await atlas.screenshot({ path: `/private/tmp/triplog-map/sendai-${width}.png` })
+        await atlas.screenshot({ path: testInfo.outputPath(`sendai-${width}.png`) })
         await atlas.getByRole('button', { name: '경로 다시 보기' }).click()
         await expect.poll(async () => Number(await progress.getAttribute('value'))).toBeLessThan(1)
         expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBeTruthy()
@@ -33,7 +33,7 @@ for (const width of [390, 1440]) {
     })
 }
 
-test('모션 감소와 상세 지도 연결 실패에서도 방문 경로를 표시한다', async ({ page }) => {
+test('모션 감소와 상세 지도 연결 실패에서도 방문 경로를 표시한다', async ({ page }, testInfo) => {
     await page.emulateMedia({ reducedMotion: 'reduce' })
     await page.route('https://tiles.openfreemap.org/**', (route) => route.abort())
     await page.goto('journeys/2026-osaka/')
@@ -44,7 +44,7 @@ test('모션 감소와 상세 지도 연결 실패에서도 방문 경로를 표
     await expect(atlas.locator('canvas')).toBeVisible()
     await expect(atlas.locator('.atlas__static')).toHaveCount(0)
     await expect(page.locator('.journal__places button')).toHaveCount(8)
-    await atlas.screenshot({ path: '/private/tmp/triplog-map/osaka-fallback.png' })
+    await atlas.screenshot({ path: testInfo.outputPath('osaka-fallback.png') })
 })
 
 test('여행 상세 지도와 경로 컨트롤의 라이트 및 다크 접근성', async ({ page }) => {

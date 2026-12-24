@@ -2,7 +2,7 @@ import { test, expect } from '@playwright/test'
 
 for (const width of [360, 768, 1280]) {
     for (const english of [false, true]) {
-        test(`통합 GNB와 하위 메뉴 ${width} ${english ? 'en' : 'ko'}`, async ({ page }) => {
+        test(`통합 GNB와 하위 메뉴 ${width} ${english ? 'en' : 'ko'}`, async ({ page }, testInfo) => {
             await page.setViewportSize({ width, height: 900 })
             const prefix = english ? 'en/' : ''
             const path = (section: string) => `/triplog/${prefix}${section}/`
@@ -49,7 +49,7 @@ for (const width of [360, 768, 1280]) {
             await expect(page.locator('html')).toHaveAttribute('data-theme', 'dark')
             await page.reload()
             await expect(subnav.locator('[aria-current="page"]')).toHaveAttribute('href', path('gallery'))
-            await page.screenshot({ path: `/private/tmp/triplog-gnb/navigation-${width}-${english ? 'en' : 'ko'}.png` })
+            await page.screenshot({ path: testInfo.outputPath(`navigation-${width}-${english ? 'en' : 'ko'}.png`) })
             await page.locator('.header .logo').click()
             await expect(page).toHaveURL(new RegExp(`/triplog/${prefix}$`))
             await expect(subnav).toHaveCount(0)
