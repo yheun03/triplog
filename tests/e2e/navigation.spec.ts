@@ -1,0 +1,58 @@
+import { test, expect } from '@playwright/test'
+
+for (const width of [360, 768, 1280]) {
+    for (const english of [false, true]) {
+        test(`통합 GNB와 하위 메뉴 ${width} ${english ? 'en' : 'ko'}`, async ({ page }) => {
+            await page.setViewportSize({ width, height: 900 })
+            const prefix = english ? 'en/' : ''
+            const path = (section: string) => `/triplog/${prefix}${section}/`
+            await page.goto(path('flights'))
+            const navigation = page.locator('#navigation')
+            const toggle = page.locator('.header__toggle')
+            const openMenu = async () => {
+                if (width < 1024) await toggle.click()
+            }
+            const fitsViewport = async () => {
+                expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBeTruthy()
+            }
+            await openMenu()
+            await expect(navigation.getByRole('link')).toHaveCount(4)
+            await expect(navigation.getByRole('link')).toHaveText(
+                english
+                    ? ['01Atlas', '02Journeys', '03Flights', '04Memories']
+                    : ['01세계지도', '02여행 기록', '03비행 기록', '04추억 모음']
+            )
+            await fitsViewport()
+            const journeys = navigation.locator(`a[href="${path('journeys')}"]`)
+            await journeys.focus()
+            await page.keyboard.press('Enter')
+            await expect(page).toHaveURL(new RegExp(`${path('journeys')}$`))
+            if (width < 1024) await expect(toggle).toHaveAttribute('aria-expanded', 'false')
+            const subnav = page.locator('.section-nav')
+            await expect(subnav.getByRole('link')).toHaveCount(2)
+            await subnav.locator(`a[href="${path('stories')}"]`).click()
+            await expect(page).toHaveURL(new RegExp(`${path('stories')}$`))
+            await expect(journeys).toHaveClass(/is-active/)
+            await expect(subnav.locator('[aria-current="page"]')).toHaveAttribute('href', path('stories'))
+            await openMenu()
+            const memories = navigation.locator(`a[href="${path('gallery')}"]`)
+            await memories.click()
+            await expect(subnav.getByRole('link')).toHaveCount(3)
+            for (const section of ['passport', 'wrapped', 'gallery']) {
+                await subnav.locator(`a[href="${path(section)}"]`).click()
+                await expect(page).toHaveURL(new RegExp(`${path(section)}$`))
+                await expect(memories).toHaveClass(/is-active/)
+                await expect(subnav.locator('[aria-current="page"]')).toHaveAttribute('href', path(section))
+                await fitsViewport()
+            }
+            await page.locator('.header__tools select').selectOption('dark')
+            await expect(page.locator('html')).toHaveAttribute('data-theme', 'dark')
+            await page.reload()
+            await expect(subnav.locator('[aria-current="page"]')).toHaveAttribute('href', path('gallery'))
+            await page.screenshot({ path: `/private/tmp/triplog-gnb/navigation-${width}-${english ? 'en' : 'ko'}.png` })
+            await page.locator('.header .logo').click()
+            await expect(page).toHaveURL(new RegExp(`/triplog/${prefix}$`))
+            await expect(subnav).toHaveCount(0)
+        })
+    }
+}

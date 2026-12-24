@@ -8,11 +8,13 @@
         <nav id="navigation" :class="{ 'is-open': menu }" :aria-label="t('menu')">
             <NuxtLink
                 v-for="(item, i) in items"
-                :key="item"
-                :to="link(item === 'home' ? '/' : `/${item}/`)"
+                :key="item.section"
+                :to="link(`/${item.section}/`)"
+                :class="{ 'is-active': item.sections.includes(section) }"
+                :aria-current="item.sections.includes(section) ? 'location' : undefined"
                 @click="menu = false"
                 ><span>{{ String(i + 1).padStart(2, '0') }}</span
-                >{{ t(item) }}</NuxtLink
+                >{{ t(item.label) }}</NuxtLink
             >
         </nav>
         <div class="header__tools">
@@ -29,7 +31,25 @@
             >
         </div>
     </header>
-    <main id="main" tabindex="-1"><NuxtPage :page-key="(pageRoute) => pageRoute.path" /></main>
+    <nav v-if="activeItem?.children" class="section-nav" :aria-label="t(activeItem.label)">
+        <NuxtLink
+            v-for="child in activeItem.children"
+            :key="child"
+            :to="link(`/${child}/`)"
+            :class="{ 'is-active': section === child }"
+            :aria-current="
+                section === child
+                    ? route.path.replace(/\/$/, '') === link(`/${child}`)
+                        ? 'page'
+                        : 'location'
+                    : undefined
+            "
+            >{{ t(child) }}</NuxtLink
+        >
+    </nav>
+    <main id="main" tabindex="-1">
+        <NuxtPage :page-key="(pageRoute) => pageRoute.path" />
+    </main>
     <footer class="footer">
         <AppLogo />
         <p>Places I've been, moments I've kept.</p>
@@ -47,7 +67,29 @@ const { english, t, link } = useLanguage()
 const route = useRoute()
 const { menu, theme } = storeToRefs(useUiStore())
 const themes = ['light', 'dark', 'system'] as const
-const items = ['home', 'atlas', 'journeys', 'flights', 'gallery', 'passport', 'wrapped', 'stories'] as const
+const items = [
+    { section: 'atlas', label: 'atlas', sections: ['atlas'] },
+    {
+        section: 'journeys',
+        label: 'journeys',
+        sections: ['journeys', 'stories'],
+        children: ['journeys', 'stories']
+    },
+    { section: 'flights', label: 'flights', sections: ['flights'] },
+    {
+        section: 'gallery',
+        label: 'memories',
+        sections: ['gallery', 'passport', 'wrapped'],
+        children: ['gallery', 'passport', 'wrapped']
+    }
+] satisfies {
+    section: string
+    label: Parameters<typeof t>[0]
+    sections: string[]
+    children?: Parameters<typeof t>[0][]
+}[]
+const section = computed(() => route.path.replace(/^\/en(?=\/|$)/, '').split('/')[1] || 'home')
+const activeItem = computed(() => items.find((item) => item.sections.includes(section.value)))
 
 let media: MediaQueryList | undefined
 function applyTheme() {

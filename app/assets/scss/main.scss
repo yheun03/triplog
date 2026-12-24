@@ -130,8 +130,27 @@ h2 {
     font: 10px var(--font-mono);
     color: var(--color-text-muted);
 }
-.header nav .router-link-exact-active {
+.header nav .is-active {
     color: var(--color-accent);
+}
+.section-nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 24px;
+    padding: 8px var(--page-pad-x);
+    border-bottom: 1px solid var(--color-border);
+}
+.section-nav a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    padding: 8px 0;
+    border-bottom: 2px solid transparent;
+    font-size: var(--font-size-xs);
+}
+.section-nav .is-active {
+    color: var(--color-action);
+    border-bottom-color: currentColor;
 }
 .header__tools {
     display: flex;
@@ -1191,7 +1210,7 @@ h2 {
 :root[data-theme='dark'] {
     --color-action: #91b3ff;
 }
-.header nav .router-link-exact-active,
+.header nav .is-active,
 .journal__days [aria-current] {
     color: var(--color-action);
 }
