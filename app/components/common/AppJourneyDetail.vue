@@ -198,7 +198,7 @@ let scrollFrame = 0
 const placeAnchors: { element: HTMLElement; placeId: string; dayId: string }[] = []
 function changeMapMode(mode: 'journal' | 'replay') {
     mapMode.value = mode
-    if (mode === 'journal') follow.value = true
+    follow.value = true
 }
 function selectPlace(id: string) {
     selectedPlace.value = id

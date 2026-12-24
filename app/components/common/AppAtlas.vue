@@ -29,7 +29,7 @@
             ><button :disabled="failed || !loaded" :aria-label="english ? 'Zoom out' : '축소'" @click="map?.zoomOut()">
                 −</button
             ><button :disabled="failed || !loaded" @click="reset">{{ t('reset') }}</button
-            ><button :disabled="failed || !loaded" @click="fit">{{ english ? 'Fit' : '영역 맞춤' }}</button
+            ><button :disabled="failed || !loaded" @click="fit()">{{ english ? 'Fit' : '영역 맞춤' }}</button
             ><button :disabled="failed || !loaded" @click="toggleGlobe">{{ globe ? '2D' : 'Globe' }}</button
             ><button v-if="canFullscreen" @click="fullscreen">{{ english ? 'Full screen' : '전체 화면' }}</button>
         </div>
@@ -136,11 +136,12 @@ const routePoints = computed(() => {
 })
 let animation = 0,
     previousTime = 0,
+    lastCameraFit = 0,
     visible = false,
     visibilityObserver: IntersectionObserver | undefined,
     motion: MediaQueryList | undefined
 const routeDuration = computed(() => Math.min(4800, Math.max(1600, (props.places.length - 1) * 600)))
-function drawRoute() {
+const currentRoute = computed(() => {
     const path = routePoints.value
     const at = routeProgress.value * (path.length - 1)
     const index = Math.floor(at)
@@ -150,6 +151,10 @@ function drawRoute() {
         a && b ? [a[0] + (b[0] - a[0]) * (at - index), a[1] + (b[1] - a[1]) * (at - index)] : a
     const line = path.slice(0, index + 1)
     if (head && b) line.push(head)
+    return { head, line, remaining: head ? [head, ...path.slice(index + 1)] : [] }
+})
+function drawRoute(fitCamera = false) {
+    const { head, line, remaining } = currentRoute.value
     source('place-route', {
         type: 'FeatureCollection',
         features:
@@ -163,6 +168,7 @@ function drawRoute() {
                   ]
                 : []
     })
+    if (fitCamera && head && props.follow) fitRemainingRoute(remaining, 180)
     source('place-head', {
         type: 'FeatureCollection',
         features:
@@ -176,7 +182,11 @@ function animateRoute(time: number) {
     if (previousTime && visible && !document.hidden)
         routeProgress.value = Math.min(1, routeProgress.value + (time - previousTime) / routeDuration.value)
     previousTime = time
-    if (visible && !document.hidden) drawRoute()
+    if (visible && !document.hidden) {
+        const fitCamera = time - lastCameraFit >= 180 || routeProgress.value >= 1
+        drawRoute(fitCamera)
+        if (fitCamera) lastCameraFit = time
+    }
     if (routeProgress.value < 1) animation = requestAnimationFrame(animateRoute)
     else routePlaying.value = false
 }
@@ -193,6 +203,7 @@ function startRoute() {
     cancelAnimationFrame(animation)
     routeMode.value = 'replay'
     emit('mode', 'replay')
+    lastCameraFit = 0
     fit()
     update()
     routeProgress.value = reduced() ? 1 : 0
@@ -308,9 +319,9 @@ function reset() {
         duration: reduced() ? 0 : 700
     })
 }
-function fit() {
-    if (!map) return
-    const coords = [
+function fit(coordinates?: number[][], duration = 700) {
+    if (!map || (props.connectPlaces && !container.value?.clientWidth)) return
+    const coords = coordinates || [
         ...props.places.map((p) => [p.lng, p.lat]),
         ...(props.connectPlaces && props.places.length
             ? []
@@ -326,6 +337,10 @@ function fit() {
     }
     const longs = coords.map((p) => p[0]!),
         lats = coords.map((p) => p[1]!)
+    const canvasRect = container.value?.getBoundingClientRect()
+    const controlsRect = shell.value?.querySelector('.atlas__controls')?.getBoundingClientRect()
+    const controlsHeight = canvasRect && controlsRect ? controlsRect.bottom - canvasRect.top : 60
+    const multiplePoints = new Set(coords.map((point) => `${point[0]},${point[1]}`)).size > 1
     map.fitBounds(
         [
             [Math.min(...longs), Math.min(...lats)],
@@ -334,17 +349,33 @@ function fit() {
         {
             padding: props.connectPlaces
                 ? {
-                      top: 100,
-                      bottom: 60,
-                      left: Math.max(40, (container.value?.clientWidth || 400) * 0.15),
-                      right: Math.max(40, (container.value?.clientWidth || 400) * 0.15)
+                      top: Math.max(40, controlsHeight + 20),
+                      bottom: 32,
+                      left: 32,
+                      right: 32
                   }
                 : 50,
-            maxZoom: 9,
-            duration: reduced() || !loaded.value ? 0 : 700
+            maxZoom: props.connectPlaces ? (multiplePoints ? 20 : Math.max(15, Math.min(map.getZoom(), 19))) : 9,
+            linear: props.connectPlaces,
+            duration: reduced() || !loaded.value ? 0 : duration
         }
     )
 }
+function fitRemainingRoute(coordinates?: number[][], duration = 350) {
+    if (!props.connectPlaces || !props.follow) return
+    const current = Math.max(
+        0,
+        props.places.findIndex((place) => place.id === props.focus?.id)
+    )
+    fit(
+        coordinates ||
+            (routeMode.value === 'replay'
+                ? currentRoute.value.remaining
+                : props.places.slice(current).map((place) => [place.lng, place.lat])),
+        duration
+    )
+}
+
 function toggleGlobe() {
     globe.value = !globe.value
     map?.setProjection({ type: globe.value ? 'globe' : 'mercator' })
@@ -364,13 +395,7 @@ function focusPlace() {
             return
         }
         update()
-        if (props.focus && props.follow && loaded.value && map) {
-            const point = map.project([props.focus.lng, props.focus.lat])
-            const width = container.value?.clientWidth || 0
-            const height = container.value?.clientHeight || 0
-            if (width && height && (point.x < 40 || point.x > width - 40 || point.y < 100 || point.y > height - 60))
-                map.easeTo({ center: [props.focus.lng, props.focus.lat], duration: reduced() ? 0 : 250 })
-        }
+        if (loaded.value) fitRemainingRoute()
         return
     }
     if (props.focus && props.follow)
@@ -615,7 +640,7 @@ onMounted(async () => {
         })
         observer = new ResizeObserver(() => {
             map?.resize()
-            if (loaded.value && props.connectPlaces && props.follow && container.value?.clientWidth) fit()
+            if (loaded.value && props.connectPlaces && props.follow && container.value?.clientWidth) fitRemainingRoute()
         })
         observer.observe(container.value)
         visibilityObserver = new IntersectionObserver((entries) => {
@@ -633,7 +658,14 @@ onMounted(async () => {
 watch(() => [props.flights, props.places, props.visitedCountries, props.showRoutes, props.showPoints], update, {
     deep: true
 })
-watch(() => [props.focus, props.follow], focusPlace, { deep: true })
+watch(() => props.focus, focusPlace, { deep: true })
+watch(
+    () => props.follow,
+    (follow) => {
+        update()
+        if (follow && routeMode.value === 'journal') focusPlace()
+    }
+)
 watch(routePoints, () => {
     if (!loaded.value) return
     if (props.follow) fit()
