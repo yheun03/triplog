@@ -110,3 +110,17 @@ test('본문의 장소별 스크롤과 역방향 이동이 현재 지도 위치�
     await expect(page.locator('.journal__days [aria-current="step"]')).toHaveText('Day 2')
     await atlas.screenshot({ path: testInfo.outputPath('osaka-follow.png') })
 })
+
+test('같은 장소를 다시 방문한 본문도 방문 순서에 맞는 지점으로 구분한다', async ({ page }) => {
+    await page.setViewportSize({ width: 1440, height: 1000 })
+    await page.goto('journeys/2026-sendai/')
+    for (const stop of ['01', '03', '01']) {
+        const anchor = page.locator(`.journal__place-anchor[data-place-id="2026-sendai-stop-${stop}"]`).first()
+        await expect(anchor).toBeAttached()
+        await anchor.evaluate((element) =>
+            window.scrollTo(0, scrollY + element.getBoundingClientRect().top - innerHeight * 0.35 + 2)
+        )
+        await expect(anchor).toHaveClass(/is-current/)
+        await expect(page.locator('.journal__location strong')).toHaveText('센다이 공항')
+    }
+})

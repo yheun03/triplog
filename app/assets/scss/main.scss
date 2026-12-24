@@ -901,8 +901,34 @@ h2 {
 .atlas__legend {
     padding: 10px 16px;
     display: flex;
-    gap: 24px;
+    flex-wrap: wrap;
+    gap: 12px 24px;
     font-size: 12px;
+}
+.atlas__legend span {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+}
+.atlas__legend-dot {
+    display: inline-block;
+    width: 10px;
+    height: 10px;
+    border: 2px solid #ff784e;
+    border-radius: 50%;
+    background: #f3f3ef;
+}
+.atlas__legend-dot--past {
+    border-color: #859096;
+    background: #859096;
+    opacity: 0.5;
+}
+.atlas__legend-dot--current {
+    width: 14px;
+    height: 14px;
+    border-color: #ffffff;
+    background: #e04d22;
+    box-shadow: 0 0 0 3px #e04d2233;
 }
 .atlas-summary {
     display: flex;

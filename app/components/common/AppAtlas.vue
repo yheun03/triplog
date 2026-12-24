@@ -67,8 +67,27 @@
             />
         </div>
         <p class="atlas__legend">
-            <span>━ {{ connectPlaces ? (english ? 'Visit order' : '방문 순서') : english ? 'Flight' : '항공편' }}</span
-            ><span>● {{ english ? 'Public place' : '공개 장소' }}</span>
+            <template v-if="connectPlaces">
+                <span
+                    ><i class="atlas__legend-dot atlas__legend-dot--past" aria-hidden="true" />{{
+                        english ? 'Passed stops' : '지나간 지점'
+                    }}</span
+                >
+                <span
+                    ><i class="atlas__legend-dot atlas__legend-dot--current" aria-hidden="true" />{{
+                        english ? 'Current location' : '현재 위치'
+                    }}</span
+                >
+                <span
+                    ><i class="atlas__legend-dot" aria-hidden="true" />{{
+                        english ? 'Remaining stops' : '남은 지점'
+                    }}</span
+                >
+            </template>
+            <template v-else>
+                <span>━ {{ english ? 'Flight' : '항공편' }}</span>
+                <span>● {{ english ? 'Public place' : '공개 장소' }}</span>
+            </template>
         </p>
     </div>
 </template>
@@ -122,6 +141,16 @@ const shell = ref<HTMLElement>(),
     routeProgress = ref(0),
     routePlaying = ref(false),
     routeMode = ref<'journal' | 'replay'>('journal')
+const routeSteps = 40
+const focusIndex = computed(() => props.places.findIndex((place) => place.id === props.focus?.id))
+const placeOffsets = computed(() => {
+    let offset = 0
+    return props.places.map((place, index) => {
+        const previous = props.places[index - 1]
+        if (previous && (previous.lng !== place.lng || previous.lat !== place.lat)) offset += routeSteps
+        return offset
+    })
+})
 const routePoints = computed(() => {
     if (!props.connectPlaces) return []
     const path: [number, number][] = []
@@ -129,7 +158,7 @@ const routePoints = computed(() => {
         const a = props.places[i - 1]!,
             b = props.places[i]!
         if (a.lng === b.lng && a.lat === b.lat) continue
-        const segment = greatCircle([a.lng, a.lat], [b.lng, b.lat], 40)
+        const segment = greatCircle([a.lng, a.lat], [b.lng, b.lat], routeSteps)
         path.push(...(path.length ? segment.slice(1) : segment))
     }
     return path
@@ -155,18 +184,21 @@ const currentRoute = computed(() => {
 })
 function drawRoute(fitCamera = false) {
     const { head, line, remaining } = currentRoute.value
+    const at = placeOffsets.value[Math.max(0, focusIndex.value)] || 0
+    const past = routeMode.value === 'replay' ? line : routePoints.value.slice(0, at + 1)
+    const upcoming = routeMode.value === 'replay' ? remaining : routePoints.value.slice(at)
     source('place-route', {
         type: 'FeatureCollection',
-        features:
-            line.length > 1
-                ? [
-                      {
-                          type: 'Feature',
-                          properties: {},
-                          geometry: { type: 'MultiLineString', coordinates: splitDateline(line) }
-                      }
-                  ]
-                : []
+        features: [
+            { state: 'past', path: past },
+            { state: 'remaining', path: upcoming }
+        ]
+            .filter(({ path }) => path.length > 1)
+            .map(({ state, path }) => ({
+                type: 'Feature',
+                properties: { state },
+                geometry: { type: 'MultiLineString', coordinates: splitDateline(path) }
+            }))
     })
     if (fitCamera && head && props.follow) fitRemainingRoute(remaining, 180)
     source('place-head', {
@@ -205,9 +237,9 @@ function startRoute() {
     emit('mode', 'replay')
     lastCameraFit = 0
     fit()
-    update()
     routeProgress.value = reduced() ? 1 : 0
     routePlaying.value = !reduced() && routePoints.value.length > 1
+    update()
     previousTime = 0
     drawRoute()
     if (routePlaying.value) animation = requestAnimationFrame(animateRoute)
@@ -257,6 +289,18 @@ function routes() {
         })
     }
 }
+function pointState(index: number) {
+    if (!props.connectPlaces) return 'remaining'
+    if (routeMode.value === 'journal') {
+        if (index === focusIndex.value) return 'current'
+        return index < focusIndex.value ? 'past' : 'remaining'
+    }
+    const at = routeProgress.value * (routePoints.value.length - 1)
+    const offset = placeOffsets.value[index] || 0
+    if (Math.abs(offset - at) < 0.000001) return 'current'
+    return offset < at ? 'past' : 'remaining'
+}
+
 function points() {
     return {
         type: 'FeatureCollection' as const,
@@ -272,7 +316,7 @@ function points() {
                   ))
         ].map((p, index) => ({
             type: 'Feature' as const,
-            properties: { id: p.id, name: p.name, order: index + 1 },
+            properties: { id: p.id, name: p.name, order: index + 1, state: pointState(index) },
             geometry: { type: 'Point' as const, coordinates: [p.lng, p.lat] }
         }))
     }
@@ -288,7 +332,7 @@ function update() {
     source('place-focus', {
         type: 'FeatureCollection',
         features:
-            props.focus && (!props.connectPlaces || (routeMode.value === 'journal' && props.follow))
+            props.focus && (!props.connectPlaces || routeMode.value === 'journal')
                 ? [
                       {
                           type: 'Feature',
@@ -349,7 +393,7 @@ function fit(coordinates?: number[][], duration = 700) {
         {
             padding: props.connectPlaces
                 ? {
-                      top: Math.max(40, controlsHeight + 20),
+                      top: Math.max(40, controlsHeight + 44),
                       bottom: 32,
                       left: 32,
                       right: 32
@@ -363,10 +407,7 @@ function fit(coordinates?: number[][], duration = 700) {
 }
 function fitRemainingRoute(coordinates?: number[][], duration = 350) {
     if (!props.connectPlaces || !props.follow) return
-    const current = Math.max(
-        0,
-        props.places.findIndex((place) => place.id === props.focus?.id)
-    )
+    const current = Math.max(0, focusIndex.value)
     fit(
         coordinates ||
             (routeMode.value === 'replay'
@@ -395,6 +436,7 @@ function focusPlace() {
             return
         }
         update()
+        drawRoute()
         if (loaded.value) fitRemainingRoute()
         return
     }
@@ -498,7 +540,11 @@ onMounted(async () => {
                 id: 'place-route',
                 type: 'line',
                 source: 'place-route',
-                paint: { 'line-color': '#e04d22', 'line-width': 3, 'line-opacity': 0.95 }
+                paint: {
+                    'line-color': ['case', ['==', ['get', 'state'], 'past'], '#859096', '#e04d22'],
+                    'line-width': ['case', ['==', ['get', 'state'], 'past'], 2, 3],
+                    'line-opacity': ['case', ['==', ['get', 'state'], 'past'], 0.28, 0.9]
+                }
             })
             map.addSource('places', {
                 type: 'geojson',
@@ -525,10 +571,18 @@ onMounted(async () => {
                 source: 'places',
                 filter: ['!', ['has', 'point_count']],
                 paint: {
-                    'circle-radius': 6,
-                    'circle-color': '#f3f3ef',
+                    'circle-radius': props.connectPlaces ? ['case', ['==', ['get', 'state'], 'past'], 4, 6] : 6,
+                    'circle-color': props.connectPlaces
+                        ? ['case', ['==', ['get', 'state'], 'past'], '#859096', '#f3f3ef']
+                        : '#f3f3ef',
+                    'circle-opacity': props.connectPlaces ? ['case', ['==', ['get', 'state'], 'past'], 0.4, 1] : 1,
                     'circle-stroke-width': 2,
-                    'circle-stroke-color': '#ff784e'
+                    'circle-stroke-color': props.connectPlaces
+                        ? ['case', ['==', ['get', 'state'], 'past'], '#859096', '#ff784e']
+                        : '#ff784e',
+                    'circle-stroke-opacity': props.connectPlaces
+                        ? ['case', ['==', ['get', 'state'], 'past'], 0.45, 1]
+                        : 1
                 }
             })
             if (props.connectPlaces && detailedLoaded.value)
@@ -539,24 +593,53 @@ onMounted(async () => {
                     layout: {
                         'text-field': ['to-string', ['get', 'order']],
                         'text-font': ['Noto Sans Regular'],
-                        'text-size': 12,
-                        'text-offset': [0, -1.5],
+                        'text-size': ['case', ['==', ['get', 'state'], 'current'], 15, 12],
+                        'text-offset': [
+                            'case',
+                            ['==', ['get', 'state'], 'current'],
+                            ['literal', [0, -2]],
+                            ['literal', [0, -1.5]]
+                        ],
+                        'symbol-sort-key': [
+                            'case',
+                            ['==', ['get', 'state'], 'current'],
+                            0,
+                            ['==', ['get', 'state'], 'remaining'],
+                            1,
+                            2
+                        ],
                         'text-allow-overlap': false
                     },
-                    paint: { 'text-color': '#191919', 'text-halo-color': '#ffffff', 'text-halo-width': 2 }
+                    paint: {
+                        'text-color': ['case', ['==', ['get', 'state'], 'current'], '#9d2d10', '#191919'],
+                        'text-opacity': ['case', ['==', ['get', 'state'], 'past'], 0.45, 1],
+                        'text-halo-color': '#ffffff',
+                        'text-halo-width': 2
+                    }
                 })
             for (const id of ['place-focus', 'place-head']) {
                 map.addSource(id, { type: 'geojson', data: { type: 'FeatureCollection', features: [] } })
+                map.addLayer({
+                    id: `${id}-halo`,
+                    type: 'circle',
+                    source: id,
+                    paint: {
+                        'circle-radius': 23,
+                        'circle-color': '#e04d22',
+                        'circle-opacity': 0.18,
+                        'circle-blur': 0.15
+                    }
+                })
                 map.addLayer({
                     id,
                     type: 'circle',
                     source: id,
                     paint: {
-                        'circle-radius': id === 'place-head' ? 7 : 11,
+                        'circle-radius': 13,
                         'circle-color': '#e04d22',
                         'circle-opacity': 1,
                         'circle-stroke-color': '#ffffff',
-                        'circle-stroke-width': 2
+                        'circle-stroke-width': 3
                     }
                 })
             }
@@ -671,6 +754,10 @@ watch(routePoints, () => {
     if (props.follow) fit()
     followJournal()
 })
+watch(
+    () => (props.connectPlaces ? props.places.map((_, index) => pointState(index)).join('|') : ''),
+    () => source('places', points())
+)
 watch(() => props.movingPoint, moving, { deep: true })
 onBeforeUnmount(() => {
     disposed = true

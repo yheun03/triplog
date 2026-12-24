@@ -240,6 +240,7 @@ function markPlaceAnchors() {
         const nodes: Text[] = []
         while (walker.nextNode()) nodes.push(walker.currentNode as Text)
         let preparation = false
+        const occurrences = new Map<string, number>()
         for (const node of nodes) {
             const heading = node.parentElement?.closest('h2, h3, h4')
             if (heading?.textContent?.includes('여행을 준비하며')) preparation = true
@@ -250,8 +251,12 @@ function markPlaceAnchors() {
             const fragment = document.createDocumentFragment()
             let offset = 0
             for (const match of matches) {
-                const place = labels.find((label) => label.name === match[0].replace(/\s/g, ''))
+                const name = match[0].replace(/\s/g, '')
+                const visits = labels.filter((label) => label.name === name)
+                const occurrence = occurrences.get(name) || 0
+                const place = visits[Math.min(occurrence, visits.length - 1)]
                 if (!place) continue
+                occurrences.set(name, occurrence + 1)
                 fragment.append(document.createTextNode(node.data.slice(offset, match.index)))
                 const anchor = document.createElement('span')
                 anchor.className = 'journal__place-anchor'
