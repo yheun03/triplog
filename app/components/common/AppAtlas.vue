@@ -34,19 +34,30 @@
             ><button v-if="canFullscreen" @click="fullscreen">{{ english ? 'Full screen' : '전체 화면' }}</button>
         </div>
         <div v-if="connectPlaces && routePoints.length > 1" class="atlas__replay">
-            <button :disabled="failed || !loaded" @click="replayRoute">
+            <button
+                :disabled="failed || !loaded"
+                :aria-pressed="routeMode === 'journal' && follow"
+                @click="followJournal"
+            >
+                {{ english ? 'Follow journal' : '본문 따라가기' }}
+            </button>
+            <button :disabled="failed || !loaded" :aria-pressed="routeMode === 'replay'" @click="replayRoute">
                 {{
-                    routePlaying
+                    routeMode === 'journal'
                         ? english
-                            ? 'Pause route'
-                            : '경로 일시정지'
-                        : routeProgress >= 1
+                            ? 'Play route animation'
+                            : '경로 애니메이션 실행'
+                        : routePlaying
                           ? english
-                              ? 'Replay route'
-                              : '경로 다시 보기'
-                          : english
-                            ? 'Play route'
-                            : '경로 재생'
+                              ? 'Pause route'
+                              : '경로 일시정지'
+                          : routeProgress >= 1
+                            ? english
+                                ? 'Replay route animation'
+                                : '경로 애니메이션 다시 실행'
+                            : english
+                              ? 'Resume route'
+                              : '경로 계속 재생'
                 }}
             </button>
             <progress
@@ -97,6 +108,7 @@ const emit = defineEmits<{
     place: [id: string]
     country: [code: string]
     manual: []
+    mode: [value: 'journal' | 'replay']
 }>()
 const { airports } = useArchive(),
     { t, english } = useLanguage()
@@ -108,7 +120,8 @@ const shell = ref<HTMLElement>(),
     loaded = ref(false),
     detailedLoaded = ref(false),
     routeProgress = ref(0),
-    routePlaying = ref(false)
+    routePlaying = ref(false),
+    routeMode = ref<'journal' | 'replay'>('journal')
 const routePoints = computed(() => {
     if (!props.connectPlaces) return []
     const path: [number, number][] = []
@@ -152,7 +165,10 @@ function drawRoute() {
     })
     source('place-head', {
         type: 'FeatureCollection',
-        features: head ? [{ type: 'Feature', properties: {}, geometry: { type: 'Point', coordinates: head } }] : []
+        features:
+            head && routeMode.value === 'replay'
+                ? [{ type: 'Feature', properties: {}, geometry: { type: 'Point', coordinates: head } }]
+                : []
     })
 }
 function animateRoute(time: number) {
@@ -164,8 +180,21 @@ function animateRoute(time: number) {
     if (routeProgress.value < 1) animation = requestAnimationFrame(animateRoute)
     else routePlaying.value = false
 }
+function followJournal() {
+    cancelAnimationFrame(animation)
+    routeMode.value = 'journal'
+    routePlaying.value = false
+    routeProgress.value = 1
+    emit('mode', 'journal')
+    drawRoute()
+    focusPlace()
+}
 function startRoute() {
     cancelAnimationFrame(animation)
+    routeMode.value = 'replay'
+    emit('mode', 'replay')
+    fit()
+    update()
     routeProgress.value = reduced() ? 1 : 0
     routePlaying.value = !reduced() && routePoints.value.length > 1
     previousTime = 0
@@ -176,7 +205,7 @@ function replayRoute() {
     if (routePlaying.value) {
         routePlaying.value = false
         cancelAnimationFrame(animation)
-    } else if (routeProgress.value >= 1 || reduced()) startRoute()
+    } else if (routeMode.value === 'journal' || routeProgress.value >= 1 || reduced()) startRoute()
     else {
         routePlaying.value = true
         previousTime = 0
@@ -247,15 +276,16 @@ function update() {
     source('places', points())
     source('place-focus', {
         type: 'FeatureCollection',
-        features: props.focus
-            ? [
-                  {
-                      type: 'Feature',
-                      properties: {},
-                      geometry: { type: 'Point', coordinates: [props.focus.lng, props.focus.lat] }
-                  }
-              ]
-            : []
+        features:
+            props.focus && (!props.connectPlaces || (routeMode.value === 'journal' && props.follow))
+                ? [
+                      {
+                          type: 'Feature',
+                          properties: {},
+                          geometry: { type: 'Point', coordinates: [props.focus.lng, props.focus.lat] }
+                      }
+                  ]
+                : []
     })
     map.setLayoutProperty('routes', 'visibility', props.showRoutes ? 'visible' : 'none')
     for (const id of ['places', 'clusters'])
@@ -329,7 +359,18 @@ async function fullscreen() {
 }
 function focusPlace() {
     if (props.connectPlaces) {
+        if (props.follow && routeMode.value === 'replay') {
+            followJournal()
+            return
+        }
         update()
+        if (props.focus && props.follow && loaded.value && map) {
+            const point = map.project([props.focus.lng, props.focus.lat])
+            const width = container.value?.clientWidth || 0
+            const height = container.value?.clientHeight || 0
+            if (width && height && (point.x < 40 || point.x > width - 40 || point.y < 100 || point.y > height - 60))
+                map.easeTo({ center: [props.focus.lng, props.focus.lat], duration: reduced() ? 0 : 250 })
+        }
         return
     }
     if (props.focus && props.follow)
@@ -487,9 +528,9 @@ onMounted(async () => {
                     source: id,
                     paint: {
                         'circle-radius': id === 'place-head' ? 7 : 11,
-                        'circle-color': id === 'place-head' ? '#e04d22' : '#ffffff',
-                        'circle-opacity': id === 'place-head' ? 1 : 0.3,
-                        'circle-stroke-color': '#e04d22',
+                        'circle-color': '#e04d22',
+                        'circle-opacity': 1,
+                        'circle-stroke-color': '#ffffff',
                         'circle-stroke-width': 2
                     }
                 })
@@ -549,7 +590,8 @@ onMounted(async () => {
             if (props.connectPlaces || props.flights.length === 1) fit()
             loaded.value = true
             update()
-            startRoute()
+            routeProgress.value = 1
+            drawRoute()
             focusPlace()
             moving()
         })
@@ -592,16 +634,10 @@ watch(() => [props.flights, props.places, props.visitedCountries, props.showRout
     deep: true
 })
 watch(() => [props.focus, props.follow], focusPlace, { deep: true })
-watch(
-    () => props.follow,
-    (follow) => {
-        if (follow && props.connectPlaces && loaded.value) fit()
-    }
-)
 watch(routePoints, () => {
     if (!loaded.value) return
     if (props.follow) fit()
-    startRoute()
+    followJournal()
 })
 watch(() => props.movingPoint, moving, { deep: true })
 onBeforeUnmount(() => {

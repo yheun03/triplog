@@ -14,20 +14,31 @@ for (const width of [390, 1440]) {
         await expect(atlas.getByRole('button', { name: '영역 맞춤', exact: true })).toBeEnabled({ timeout: 15000 })
         // 후반 일차의 장소도 초기 지도 데이터와 본문에 포함되어 있어야 합니다.
         await expect(page.locator('.journal__places button')).toHaveCount(12)
-        const replay = atlas.getByRole('button', { name: /경로 (일시정지|재생|다시 보기)/ })
-        if ((await replay.textContent())?.includes('다시 보기')) await replay.click()
-        if ((await replay.textContent())?.includes('재생')) await replay.click()
+        await expect(atlas.getByRole('button', { name: '본문 따라가기', exact: true })).toHaveAttribute(
+            'aria-pressed',
+            'true'
+        )
+        await expect(progress).toHaveAttribute('value', '1')
+        await expect(atlas.getByRole('button', { name: '경로 일시정지' })).toHaveCount(0)
+        await atlas.getByRole('button', { name: '경로 애니메이션 실행', exact: true }).click()
         await expect.poll(async () => Number(await progress.getAttribute('value'))).toBeGreaterThan(0)
         await atlas.getByRole('button', { name: '경로 일시정지' }).click()
         const paused = await progress.getAttribute('value')
         await page.waitForTimeout(200)
         await expect(progress).toHaveAttribute('value', paused!)
-        await atlas.getByRole('button', { name: '경로 재생', exact: true }).click()
+        await atlas.getByRole('button', { name: '경로 계속 재생', exact: true }).click()
         await expect(progress).toHaveAttribute('value', '1', { timeout: 10000 })
-        await expect(atlas.getByRole('button', { name: '경로 다시 보기' })).toBeVisible()
+        await expect(atlas.getByRole('button', { name: '경로 애니메이션 다시 실행' })).toBeVisible()
         await atlas.screenshot({ path: testInfo.outputPath(`sendai-${width}.png`) })
-        await atlas.getByRole('button', { name: '경로 다시 보기' }).click()
+        await atlas.getByRole('button', { name: '경로 애니메이션 다시 실행' }).click()
         await expect.poll(async () => Number(await progress.getAttribute('value'))).toBeLessThan(1)
+        await atlas.getByRole('button', { name: '본문 따라가기', exact: true }).click()
+        await expect(atlas.getByRole('button', { name: '본문 따라가기', exact: true })).toHaveAttribute(
+            'aria-pressed',
+            'true'
+        )
+        await expect(progress).toHaveAttribute('value', '1')
+        await expect(atlas.getByRole('button', { name: '경로 애니메이션 실행', exact: true })).toBeVisible()
         expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBeTruthy()
         expect(errors).toEqual([])
     })
@@ -64,4 +75,38 @@ test('여행 상세 지도와 경로 컨트롤의 라이트 및 다크 접근성
             theme
         ).toEqual([])
     }
+})
+
+test('본문의 장소별 스크롤과 역방향 이동이 현재 지도 위치에 반영된다', async ({ page }, testInfo) => {
+    await page.setViewportSize({ width: 1440, height: 1000 })
+    await page.goto('journeys/2026-osaka/')
+    const atlas = page.locator('.journal__layout .atlas')
+    const location = page.locator('.journal__location strong')
+    const moveTo = async (id: string) => {
+        const anchor = page.locator(`.journal__place-anchor[data-place-id="${id}"]`).first()
+        await expect(anchor).toBeAttached()
+        await anchor.evaluate((element) =>
+            window.scrollTo(0, scrollY + element.getBoundingClientRect().top - innerHeight * 0.3)
+        )
+        await expect(anchor).toHaveClass(/is-current/)
+    }
+    await moveTo('2026-osaka-stop-02')
+    await expect(location).toHaveText('오사카성')
+    await expect(atlas.getByRole('button', { name: '영역 맞춤', exact: true })).toBeEnabled({ timeout: 15000 })
+    await moveTo('2026-osaka-stop-03')
+    await expect(location).toHaveText('우메다 스카이빌딩')
+    await moveTo('2026-osaka-stop-02')
+    await expect(location).toHaveText('오사카성')
+    // 재생 중에 다음 장소를 읽기 시작하면 본문 따라가기로 돌아옵니다.
+    await atlas.getByRole('button', { name: '경로 애니메이션 실행', exact: true }).click()
+    await expect(atlas.getByRole('button', { name: '경로 일시정지' })).toBeVisible()
+    await moveTo('2026-osaka-stop-03')
+    await expect(location).toHaveText('우메다 스카이빌딩')
+    await expect(atlas.getByRole('button', { name: '본문 따라가기', exact: true })).toHaveAttribute(
+        'aria-pressed',
+        'true'
+    )
+    await expect(atlas.getByRole('button', { name: '경로 애니메이션 실행', exact: true })).toBeVisible()
+    await expect(page.locator('.journal__days [aria-current="step"]')).toHaveText('Day 2')
+    await atlas.screenshot({ path: testInfo.outputPath('osaka-follow.png') })
 })

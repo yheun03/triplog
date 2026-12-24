@@ -46,12 +46,23 @@
                         :follow="follow"
                         connect-places
                         @manual="follow = false"
+                        @mode="changeMapMode"
                         @place="jumpToPlace"
                     />
-                    <p aria-live="polite">{{ currentPlace?.name || currentDay }}</p>
-                    <button v-if="!follow" @click="follow = true">
-                        {{ english ? 'Follow journal again' : '여행기 따라가기' }}
-                    </button>
+                    <p class="journal__location" aria-live="polite">
+                        <span>{{
+                            mapMode === 'replay'
+                                ? english
+                                    ? 'Full journey route'
+                                    : '전체 여행 경로'
+                                : english
+                                  ? 'Reading now'
+                                  : '현재 읽는 장소'
+                        }}</span>
+                        <strong v-if="mapMode === 'journal'">{{
+                            currentPlace?.name.replace(/\s+(도착|출발)$/, '') || currentDay
+                        }}</strong>
+                    </p>
                     <p class="caption">
                         {{
                             english
@@ -60,7 +71,7 @@
                         }}
                     </p>
                 </aside>
-                <div>
+                <div ref="journalContent" class="journal__content">
                     <section
                         v-for="day in trip.days"
                         :id="day.id"
@@ -151,7 +162,9 @@ const elements = new Map<string, Element>(),
     currentDay = ref(props.trip.days[0]?.id || ''),
     selectedPlace = ref(''),
     follow = ref(true),
-    mobileMap = ref(false)
+    mobileMap = ref(false),
+    mapMode = ref<'journal' | 'replay'>('journal'),
+    journalContent = ref<HTMLElement>()
 const currentPlace = computed(
     () =>
         props.trip.places?.find((p) => p.id === selectedPlace.value) ||
@@ -180,31 +193,114 @@ const related = trips
             (t.countries.some((c) => props.trip.countries.includes(c)) || (t.season && t.season === props.trip.season))
     )
     .slice(0, 3)
-let observer: IntersectionObserver | undefined
+let resizeObserver: ResizeObserver | undefined
+let scrollFrame = 0
+const placeAnchors: { element: HTMLElement; placeId: string; dayId: string }[] = []
+function changeMapMode(mode: 'journal' | 'replay') {
+    mapMode.value = mode
+    if (mode === 'journal') follow.value = true
+}
 function selectPlace(id: string) {
     selectedPlace.value = id
     follow.value = true
     mobileMap.value = true
 }
 function jumpToPlace(id: string) {
-    const p = props.trip.places?.find((p) => p.id === id)
-    if (p)
-        elements
-            .get(p.day)
-            ?.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion:reduce)').matches ? 'auto' : 'smooth' })
+    const place = props.trip.places?.find((p) => p.id === id)
+    const target = placeAnchors.find((anchor) => anchor.placeId === id)?.element || elements.get(place?.day || '')
+    selectPlace(id)
+    target?.scrollIntoView({
+        block: 'center',
+        behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth'
+    })
+}
+function markPlaceAnchors() {
+    // v-html 본문의 장소명을 표시해 원문과 사진 배치를 유지하며 스크롤 위치를 연결합니다.
+    for (const [dayId, section] of elements) {
+        const prose = section.querySelector('.prose')
+        const places = orderedPlaces.value.filter((place) => place.day === dayId)
+        if (!prose || !places.length) continue
+        const labels = places
+            .map((place) => ({
+                id: place.id,
+                name: place.name
+                    .replace(/\s*\(.*$/, '')
+                    .replace(/\s+(도착|출발)$/, '')
+                    .replace(/\s/g, '')
+            }))
+            .sort((a, b) => b.name.length - a.name.length)
+        const pattern = labels
+            .map(({ name }) =>
+                Array.from(name)
+                    .map((character) => character.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'))
+                    .join('\\s*')
+            )
+            .join('|')
+        const walker = document.createTreeWalker(prose, NodeFilter.SHOW_TEXT)
+        const nodes: Text[] = []
+        while (walker.nextNode()) nodes.push(walker.currentNode as Text)
+        let preparation = false
+        for (const node of nodes) {
+            const heading = node.parentElement?.closest('h2, h3, h4')
+            if (heading?.textContent?.includes('여행을 준비하며')) preparation = true
+            if (heading?.textContent?.includes('블로그의 하루 기록')) preparation = false
+            if (preparation || node.parentElement?.closest('a, button, code, script, style')) continue
+            const matches = [...node.data.matchAll(new RegExp(pattern, 'g'))]
+            if (!matches.length) continue
+            const fragment = document.createDocumentFragment()
+            let offset = 0
+            for (const match of matches) {
+                const place = labels.find((label) => label.name === match[0].replace(/\s/g, ''))
+                if (!place) continue
+                fragment.append(document.createTextNode(node.data.slice(offset, match.index)))
+                const anchor = document.createElement('span')
+                anchor.className = 'journal__place-anchor'
+                anchor.dataset.placeId = place.id
+                anchor.textContent = match[0]
+                fragment.append(anchor)
+                placeAnchors.push({ element: anchor, placeId: place.id, dayId })
+                offset = match.index + match[0].length
+            }
+            fragment.append(document.createTextNode(node.data.slice(offset)))
+            node.replaceWith(fragment)
+        }
+    }
+}
+function syncReadingPosition() {
+    scrollFrame = 0
+    const readingLine = innerHeight * 0.35
+    let dayId = props.trip.days[0]?.id || ''
+    for (const [id, element] of elements) {
+        if (element.getBoundingClientRect().top > readingLine) break
+        dayId = id
+    }
+    let active: (typeof placeAnchors)[number] | undefined
+    for (const anchor of placeAnchors) {
+        if (anchor.dayId !== dayId) continue
+        if (anchor.element.getBoundingClientRect().top > readingLine) break
+        active = anchor
+    }
+    const placeId = active?.placeId || ''
+    if (currentDay.value !== dayId || selectedPlace.value !== placeId) follow.value = true
+    currentDay.value = dayId
+    selectedPlace.value = placeId
+    for (const anchor of placeAnchors) anchor.element.classList.toggle('is-current', anchor === active)
+}
+function queueReadingPosition() {
+    if (!scrollFrame) scrollFrame = requestAnimationFrame(syncReadingPosition)
 }
 onMounted(() => {
-    observer = new IntersectionObserver(
-        (entries) => {
-            for (const entry of entries)
-                if (entry.isIntersecting) {
-                    currentDay.value = entry.target.id
-                    selectedPlace.value = ''
-                }
-        },
-        { rootMargin: '-15% 0px -55% 0px' }
-    )
-    elements.forEach((el) => observer?.observe(el))
+    markPlaceAnchors()
+    syncReadingPosition()
+    window.addEventListener('scroll', queueReadingPosition, { passive: true })
+    window.addEventListener('resize', queueReadingPosition)
+    resizeObserver = new ResizeObserver(queueReadingPosition)
+    if (journalContent.value) resizeObserver.observe(journalContent.value)
 })
-onBeforeUnmount(() => observer?.disconnect())
+onBeforeUnmount(() => {
+    cancelAnimationFrame(scrollFrame)
+    window.removeEventListener('scroll', queueReadingPosition)
+    window.removeEventListener('resize', queueReadingPosition)
+    resizeObserver?.disconnect()
+})
 </script>

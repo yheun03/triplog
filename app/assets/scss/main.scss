@@ -609,6 +609,21 @@ h2 {
     top: 24px;
     align-self: start;
 }
+.journal__location {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px 12px;
+    padding: 12px 0;
+    font-size: var(--font-size-xs);
+}
+.journal__location span {
+    color: var(--color-text-muted);
+}
+.journal__place-anchor.is-current {
+    color: var(--color-action);
+    background: var(--color-primary-soft);
+    box-shadow: 0 2px 0 var(--color-action);
+}
 .journal__days {
     display: flex;
     gap: 24px;
@@ -869,6 +884,11 @@ h2 {
 .atlas__controls button:hover {
     color: #f3f3ef;
     border-color: #ff784e;
+}
+.atlas__replay button[aria-pressed='true'] {
+    color: #f3f3ef;
+    border-color: #ff784e;
+    box-shadow: inset 0 -2px 0 #ff784e;
 }
 .atlas__replay progress {
     flex: 1;
