@@ -17,7 +17,7 @@
         "oz-711-2025-02-15",
         "oz-714-2025-02-19"
     ],
-    "cover": "2025-taiwan-5d5cf6b509374081c7e0",
+    "cover": "2025-taiwan-0a2646bf360ef5c5717d",
     "days": [
         {
             "id": "day-01",
@@ -10839,11 +10839,11 @@
             "src": "images/trips/2025-taiwan/0a2646bf360ef5c5717d-768.webp",
             "width": 768,
             "height": 1024,
-            "alt": "예스폭진지 버스투어 / 사진 79 / 지옥펀이라 불리는 지우펀,,,",
+            "alt": "지우펀 골목의 붉은 등불과 비 오는 거리",
             "approved": true,
             "country": "TW",
             "category": "Travel",
-            "featured": false,
+            "featured": true,
             "capturedAt": null,
             "captureDate": null,
             "classification": "day-04",

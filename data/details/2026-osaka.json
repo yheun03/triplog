@@ -13,7 +13,7 @@
     ],
     "description": "천일 기념으로 떠난 오사카. 도톤보리의 야경과 철판 꼬치, 오사카성과 우메다 전망대, 나카노시마와 카페, 구로몬시장과 덴노지를 거쳐 11월 11일 새벽 귀국까지 이어진 기록.",
     "flights": [],
-    "cover": "2026-osaka-d7a90e647a9a8af6c00a",
+    "cover": "2026-osaka-f17996585f460cc05634",
     "days": [
         {
             "id": "day-01",
@@ -2335,11 +2335,11 @@
             "src": "images/trips/2026-osaka/f17996585f460cc05634-768.avif",
             "width": 768,
             "height": 1024,
-            "alt": "도톤보리의 밤 / 사진 80 / 돈키호테 도톤보리점이랑 노란 관람차도 보였다.",
+            "alt": "도톤보리의 글리코 간판과 네온사인",
             "approved": true,
             "country": "JP",
             "category": "Travel",
-            "featured": false,
+            "featured": true,
             "capturedAt": null,
             "captureDate": null,
             "classification": "day-01",

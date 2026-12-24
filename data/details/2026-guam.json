@@ -19,7 +19,7 @@
         "ke-415-2026-03-05",
         "ke-418-2026-03-09"
     ],
-    "cover": "2026-guam-a8d1b208c011f7e9a899",
+    "cover": "2026-guam-62f19c99dffba16c0a3e",
     "days": [
         {
             "id": "day-01",
@@ -2075,11 +2075,11 @@
             "src": "images/trips/2026-guam/62f19c99dffba16c0a3e-1536.avif",
             "width": 1536,
             "height": 2048,
-            "alt": "괌 도착, 후지타 해변의 석양 / 사진 68 / 투몬 가지 말고 여기 오세요!!!!",
+            "alt": "괌 후지타 해변에서 바라본 바다와 일몰",
             "approved": true,
             "country": "GU",
             "category": "Travel",
-            "featured": false,
+            "featured": true,
             "capturedAt": null,
             "captureDate": null,
             "classification": "day-01",

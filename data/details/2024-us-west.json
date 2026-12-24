@@ -21,7 +21,7 @@
         "as-3329-2024-09-13",
         "oz-211-2024-09-17"
     ],
-    "cover": "2024-us-west-591ed84229d8febb54d8",
+    "cover": "2024-us-west-a1bae83b6daac06d1f9d",
     "days": [
         {
             "id": "day-01",
@@ -19929,11 +19929,11 @@
             "src": "images/trips/2024-us-west/a1bae83b6daac06d1f9d-768.webp",
             "width": 768,
             "height": 1024,
-            "alt": "요세미티 국립공원과 SFO / 사진 36 / 엘 캐피탄이 비친 계곡을 볼 수 있다.",
+            "alt": "요세미티 국립공원의 암벽과 강변 풍경",
             "approved": true,
             "country": "US",
             "category": "Travel",
-            "featured": false,
+            "featured": true,
             "capturedAt": null,
             "captureDate": null,
             "classification": "day-08",

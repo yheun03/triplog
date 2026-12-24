@@ -65,7 +65,7 @@ npm run trip:preview -- --trip 2026-example
 }
 ```
 
-대표 여행은 featured, 주관적인 올해의 여행은 memorable, 대표 사진은 cover에 사진 ID를 지정합니다. 영어 도시명은 englishName, 원어 표기는 nativeName, 마무리 글은 epilogue, 원문 링크는 blog를 사용합니다. 등록된 값이 없는 필터는 화면에서 생략합니다.
+대표 여행은 featured, 주관적인 올해의 여행은 memorable, 대표 사진은 여행지 풍경이나 랜드마크가 보이는 공개 사진을 직접 골라 cover에 사진 ID를 지정하고, 해당 사진의 featured를 true로 맞춥니다. 공항, 라운지나 첫 번째 사진을 자동으로 대표 사진으로 사용하지 않습니다. 영어 도시명은 englishName, 원어 표기는 nativeName, 마무리 글은 epilogue, 원문 링크는 blog를 사용합니다. 등록된 값이 없는 필터는 화면에서 생략합니다.
 
 ## 장소와 블록
 

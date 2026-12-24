@@ -17,7 +17,7 @@
         "ke-703-2023-08-02",
         "ke-720-2023-08-06"
     ],
-    "cover": "2023-tokyo-3e6fd856629252bef634",
+    "cover": "2023-tokyo-1f54fac9170619d0e930",
     "days": [
         {
             "id": "day-01",
@@ -6685,11 +6685,11 @@
             "src": "images/trips/2023-tokyo/1f54fac9170619d0e930-768.avif",
             "width": 768,
             "height": 1024,
-            "alt": "긴자의 거리와 시부야의 밤 / 사진 8 / 츠키지 역 앞에 있는 츠키지 혼간지를 잠시 구경하고",
+            "alt": "도쿄 츠키지 혼간지의 정면과 푸른 하늘",
             "approved": true,
             "country": "JP",
             "category": "Travel",
-            "featured": false,
+            "featured": true,
             "capturedAt": null,
             "captureDate": null,
             "classification": "day-03",

@@ -18,7 +18,7 @@
         "7c-1701-2026-07-31",
         "7c-1702-2026-08-02"
     ],
-    "cover": "2026-matsuyama-f31597d79c592443e6c9",
+    "cover": "2026-matsuyama-db6f95111fd3a9a402fa",
     "days": [
         {
             "id": "day-01",
@@ -8679,11 +8679,11 @@
             "src": "images/trips/2026-matsuyama/db6f95111fd3a9a402fa-1536.avif",
             "width": 1536,
             "height": 2048,
-            "alt": "우치코와 오즈, 미쓰항 불꽃놀이 / 사진 107 / 강을 건널 때 보인 오즈성!",
+            "alt": "강 건너 숲 위로 보이는 오즈성과 산 풍경",
             "approved": true,
             "country": "JP",
             "category": "Travel",
-            "featured": false,
+            "featured": true,
             "capturedAt": null,
             "captureDate": null,
             "classification": "day-03",

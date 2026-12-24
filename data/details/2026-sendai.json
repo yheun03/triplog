@@ -14,7 +14,7 @@
     ],
     "description": "아시아나와의 마지막 여행을 위해 고른 센다이. 우연히 만난 빛의 점등식, 시오가마의 초밥과 사케, 마지막 탑승까지 담은 3박 4일의 기록.",
     "flights": [],
-    "cover": "3a9028a5de6966e10f3a",
+    "cover": "b8df3a75d0f0dbe34865",
     "days": [
         {
             "id": "day-01",
@@ -597,7 +597,7 @@
             "country": "JP",
             "city": "시오가마",
             "category": "Architecture",
-            "featured": false,
+            "featured": true,
             "capturedAt": "2026-12-05T02:09:31.000Z",
             "captureDate": "2026-12-05",
             "classification": "day-03",
@@ -825,7 +825,7 @@
             "country": "JP",
             "city": "센다이",
             "category": "Aviation",
-            "featured": true,
+            "featured": false,
             "capturedAt": "2026-12-06T03:27:55.000Z",
             "captureDate": "2026-12-06",
             "classification": "day-04",

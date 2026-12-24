@@ -27,7 +27,7 @@
         "ke-6410-2025-12-29",
         "ke-5926-2025-12-29"
     ],
-    "cover": "2025-nordic-5bb603f33b735b2c422a",
+    "cover": "2025-nordic-9d8468e838defa775ffc",
     "days": [
         {
             "id": "day-01",
@@ -4886,10 +4886,10 @@
             "src": "images/trips/2025-nordic/9d8468e838defa775ffc-1536.avif",
             "width": 1536,
             "height": 2048,
-            "alt": "산타마을, 크리스마스의 오로라 / 사진 8 / 교황청이 인정한 유일한 산타 할아버지",
+            "alt": "로바니에미 산타마을의 조명이 켜진 산타클로스 오피스",
             "approved": true,
             "category": "Travel",
-            "featured": false,
+            "featured": true,
             "capturedAt": null,
             "captureDate": null,
             "classification": "day-03",

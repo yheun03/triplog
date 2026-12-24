@@ -415,7 +415,7 @@
         "category": "Architecture",
         "country": "JP",
         "city": "시오가마",
-        "featured": false
+        "featured": true
     },
     {
         "id": "f613b7449c9e9324ff8d",
@@ -643,7 +643,7 @@
         "category": "Aviation",
         "country": "JP",
         "city": "센다이",
-        "featured": true
+        "featured": false
     },
     {
         "id": "700fb250acc846381edb",

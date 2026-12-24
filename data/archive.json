@@ -217,7 +217,7 @@
                 "oz-361-2023-12-24",
                 "oz-3625-2023-12-27"
             ],
-            "cover": "2023-shanghai-fd18e3f7984a9d19bcb0",
+            "cover": "2023-shanghai-aedfb54324df7181a8f3",
             "days": [],
             "blog": "https://blog.naver.com/illusion__is/223394019144",
             "places": [
@@ -311,7 +311,7 @@
                 "ke-703-2023-08-02",
                 "ke-720-2023-08-06"
             ],
-            "cover": "2023-tokyo-3e6fd856629252bef634",
+            "cover": "2023-tokyo-1f54fac9170619d0e930",
             "days": [],
             "blog": "https://blog.naver.com/illusion__is/223249893840",
             "places": [
@@ -457,7 +457,7 @@
                 "as-3329-2024-09-13",
                 "oz-211-2024-09-17"
             ],
-            "cover": "2024-us-west-591ed84229d8febb54d8",
+            "cover": "2024-us-west-a1bae83b6daac06d1f9d",
             "days": [],
             "blog": "https://blog.naver.com/illusion__is/223643740718",
             "places": [
@@ -681,7 +681,7 @@
                 "ke-6410-2025-12-29",
                 "ke-5926-2025-12-29"
             ],
-            "cover": "2025-nordic-5bb603f33b735b2c422a",
+            "cover": "2025-nordic-9d8468e838defa775ffc",
             "days": [],
             "blog": "https://blog.naver.com/illusion__is/224152297566",
             "places": [
@@ -938,7 +938,7 @@
                 "oz-711-2025-02-15",
                 "oz-714-2025-02-19"
             ],
-            "cover": "2025-taiwan-5d5cf6b509374081c7e0",
+            "cover": "2025-taiwan-0a2646bf360ef5c5717d",
             "days": [],
             "blog": "https://blog.naver.com/illusion__is/223799139110",
             "places": [
@@ -1130,7 +1130,7 @@
                 "ke-415-2026-03-05",
                 "ke-418-2026-03-09"
             ],
-            "cover": "2026-guam-a8d1b208c011f7e9a899",
+            "cover": "2026-guam-62f19c99dffba16c0a3e",
             "days": [],
             "blog": "https://blog.naver.com/illusion__is/224217253989",
             "places": [
@@ -1273,7 +1273,7 @@
                 "7c-1701-2026-07-31",
                 "7c-1702-2026-08-02"
             ],
-            "cover": "2026-matsuyama-f31597d79c592443e6c9",
+            "cover": "2026-matsuyama-db6f95111fd3a9a402fa",
             "days": [],
             "blog": "https://blog.naver.com/illusion__is/224375583712",
             "places": [
@@ -1363,7 +1363,7 @@
             ],
             "description": "천일 기념으로 떠난 오사카. 도톤보리의 야경과 철판 꼬치, 오사카성과 우메다 전망대, 나카노시마와 카페, 구로몬시장과 덴노지를 거쳐 11월 11일 새벽 귀국까지 이어진 기록.",
             "flights": [],
-            "cover": "2026-osaka-d7a90e647a9a8af6c00a",
+            "cover": "2026-osaka-f17996585f460cc05634",
             "days": [],
             "blog": "https://blog.naver.com/illusion__is/224492040595",
             "places": [
@@ -1498,7 +1498,7 @@
             ],
             "description": "아시아나와의 마지막 여행을 위해 고른 센다이. 우연히 만난 빛의 점등식, 시오가마의 초밥과 사케, 마지막 탑승까지 담은 3박 4일의 기록.",
             "flights": [],
-            "cover": "3a9028a5de6966e10f3a",
+            "cover": "b8df3a75d0f0dbe34865",
             "days": [],
             "places": [
                 {
@@ -1753,10 +1753,10 @@
             "src": "images/trips/2023-europe/509f0d878cddd29dc8e4-2560.avif",
             "width": 2560,
             "height": 1920,
-            "alt": "SFUVET 방문, 루체른과 취리히 산책 / 사진 75 / 이쁜 야경에 녕니 투하",
+            "alt": "스위스 강변에 불이 켜진 구시가지의 저녁 풍경",
             "approved": true,
             "category": "Travel",
-            "featured": false,
+            "featured": true,
             "capturedAt": null,
             "captureDate": null,
             "classification": "day-03",
@@ -1774,109 +1774,109 @@
             ]
         },
         {
-            "id": "2023-shanghai-fd18e3f7984a9d19bcb0",
+            "id": "2023-shanghai-aedfb54324df7181a8f3",
             "tripId": "2023-shanghai",
-            "src": "images/trips/2023-shanghai/fd18e3f7984a9d19bcb0-1024.avif",
+            "src": "images/trips/2023-shanghai/aedfb54324df7181a8f3-1024.avif",
             "width": 1024,
             "height": 768,
-            "alt": "예원과 와이탄, 황푸강의 밤 / 사진 45 / 우리가 관광객 한 분 사진 찍어드렸는데,",
+            "alt": "황푸강 건너 동방명주와 고층 빌딩이 빛나는 상하이 야경",
             "approved": true,
             "country": "CN",
             "category": "Travel",
-            "featured": false,
+            "featured": true,
             "capturedAt": null,
             "captureDate": null,
             "classification": "day-02",
             "variants": [
                 {
-                    "src": "images/trips/2023-shanghai/fd18e3f7984a9d19bcb0-320.webp",
+                    "src": "images/trips/2023-shanghai/aedfb54324df7181a8f3-320.webp",
                     "width": 320,
                     "height": 240
                 },
                 {
-                    "src": "images/trips/2023-shanghai/fd18e3f7984a9d19bcb0-1024.avif",
+                    "src": "images/trips/2023-shanghai/aedfb54324df7181a8f3-1024.avif",
                     "width": 1024,
                     "height": 768
                 }
             ]
         },
         {
-            "id": "2023-tokyo-3e6fd856629252bef634",
+            "id": "2023-tokyo-1f54fac9170619d0e930",
             "tripId": "2023-tokyo",
-            "src": "images/trips/2023-tokyo/3e6fd856629252bef634-600.avif",
-            "width": 600,
-            "height": 450,
-            "alt": "스카이트리와 아사쿠사, 도쿄타워 / 사진 24 / 저 옆에 있는 황금색 똥이 유명하다며~",
+            "src": "images/trips/2023-tokyo/1f54fac9170619d0e930-768.avif",
+            "width": 768,
+            "height": 1024,
+            "alt": "도쿄 츠키지 혼간지의 정면과 푸른 하늘",
             "approved": true,
             "country": "JP",
             "category": "Travel",
-            "featured": false,
-            "capturedAt": null,
-            "captureDate": null,
-            "classification": "day-02",
-            "variants": [
-                {
-                    "src": "images/trips/2023-tokyo/3e6fd856629252bef634-320.webp",
-                    "width": 320,
-                    "height": 240
-                },
-                {
-                    "src": "images/trips/2023-tokyo/3e6fd856629252bef634-600.avif",
-                    "width": 600,
-                    "height": 450
-                }
-            ]
-        },
-        {
-            "id": "2024-us-west-591ed84229d8febb54d8",
-            "tripId": "2024-us-west",
-            "src": "images/trips/2024-us-west/591ed84229d8febb54d8-1024.avif",
-            "width": 1024,
-            "height": 768,
-            "alt": "LA 도착, 다저 스타디움 / 사진 124 / 키야 우리나라는 왜 이런 야구장 없냐",
-            "approved": true,
-            "country": "US",
-            "category": "Travel",
-            "featured": false,
-            "capturedAt": null,
-            "captureDate": null,
-            "classification": "day-01",
-            "variants": [
-                {
-                    "src": "images/trips/2024-us-west/591ed84229d8febb54d8-320.webp",
-                    "width": 320,
-                    "height": 240
-                },
-                {
-                    "src": "images/trips/2024-us-west/591ed84229d8febb54d8-1024.avif",
-                    "width": 1024,
-                    "height": 768
-                }
-            ]
-        },
-        {
-            "id": "2025-nordic-5bb603f33b735b2c422a",
-            "tripId": "2025-nordic",
-            "src": "images/trips/2025-nordic/5bb603f33b735b2c422a-1920.avif",
-            "width": 1920,
-            "height": 1280,
-            "alt": "산타마을, 크리스마스의 오로라 / 사진 103 / 3형제 사진도 찍고,",
-            "approved": true,
-            "category": "Travel",
-            "featured": false,
+            "featured": true,
             "capturedAt": null,
             "captureDate": null,
             "classification": "day-03",
             "variants": [
                 {
-                    "src": "images/trips/2025-nordic/5bb603f33b735b2c422a-320.webp",
+                    "src": "images/trips/2023-tokyo/1f54fac9170619d0e930-320.webp",
                     "width": 320,
-                    "height": 213
+                    "height": 427
                 },
                 {
-                    "src": "images/trips/2025-nordic/5bb603f33b735b2c422a-1920.avif",
-                    "width": 1920,
-                    "height": 1280
+                    "src": "images/trips/2023-tokyo/1f54fac9170619d0e930-768.avif",
+                    "width": 768,
+                    "height": 1024
+                }
+            ]
+        },
+        {
+            "id": "2024-us-west-a1bae83b6daac06d1f9d",
+            "tripId": "2024-us-west",
+            "src": "images/trips/2024-us-west/a1bae83b6daac06d1f9d-768.webp",
+            "width": 768,
+            "height": 1024,
+            "alt": "요세미티 국립공원의 암벽과 강변 풍경",
+            "approved": true,
+            "country": "US",
+            "category": "Travel",
+            "featured": true,
+            "capturedAt": null,
+            "captureDate": null,
+            "classification": "day-08",
+            "variants": [
+                {
+                    "src": "images/trips/2024-us-west/a1bae83b6daac06d1f9d-320.webp",
+                    "width": 320,
+                    "height": 427
+                },
+                {
+                    "src": "images/trips/2024-us-west/a1bae83b6daac06d1f9d-768.webp",
+                    "width": 768,
+                    "height": 1024
+                }
+            ]
+        },
+        {
+            "id": "2025-nordic-9d8468e838defa775ffc",
+            "tripId": "2025-nordic",
+            "src": "images/trips/2025-nordic/9d8468e838defa775ffc-1536.avif",
+            "width": 1536,
+            "height": 2048,
+            "alt": "로바니에미 산타마을의 조명이 켜진 산타클로스 오피스",
+            "approved": true,
+            "category": "Travel",
+            "featured": true,
+            "capturedAt": null,
+            "captureDate": null,
+            "classification": "day-03",
+            "variants": [
+                {
+                    "src": "images/trips/2025-nordic/9d8468e838defa775ffc-320.webp",
+                    "width": 320,
+                    "height": 427
+                },
+                {
+                    "src": "images/trips/2025-nordic/9d8468e838defa775ffc-1536.avif",
+                    "width": 1536,
+                    "height": 2048
                 }
             ]
         },
@@ -1886,11 +1886,11 @@
             "src": "images/trips/2025-singapore/496f46f33538ecba3016-1024.avif",
             "width": 1024,
             "height": 768,
-            "alt": "내셔널 갤러리와 마리나베이 야경 / 사진 120 / 생각보다 잘 나와서 만족이야~~",
+            "alt": "멀라이언과 마리나베이 샌즈가 함께 보이는 싱가포르 야경",
             "approved": true,
             "country": "SG",
             "category": "Travel",
-            "featured": false,
+            "featured": true,
             "capturedAt": null,
             "captureDate": null,
             "classification": "day-04",
@@ -1908,146 +1908,146 @@
             ]
         },
         {
-            "id": "2025-taiwan-5d5cf6b509374081c7e0",
+            "id": "2025-taiwan-0a2646bf360ef5c5717d",
             "tripId": "2025-taiwan",
-            "src": "images/trips/2025-taiwan/5d5cf6b509374081c7e0-1024.avif",
-            "width": 1024,
-            "height": 768,
-            "alt": "단수이와 미라마, 스린야시장 / 사진 60 / 난 가로로 셀카! ㅎㅈ이는 세로로 셀카를 잘 찍더라",
+            "src": "images/trips/2025-taiwan/0a2646bf360ef5c5717d-768.webp",
+            "width": 768,
+            "height": 1024,
+            "alt": "지우펀 골목의 붉은 등불과 비 오는 거리",
             "approved": true,
             "country": "TW",
             "category": "Travel",
-            "featured": false,
+            "featured": true,
             "capturedAt": null,
             "captureDate": null,
-            "classification": "day-03",
+            "classification": "day-04",
             "variants": [
                 {
-                    "src": "images/trips/2025-taiwan/5d5cf6b509374081c7e0-320.webp",
+                    "src": "images/trips/2025-taiwan/0a2646bf360ef5c5717d-320.webp",
                     "width": 320,
-                    "height": 240
+                    "height": 427
                 },
                 {
-                    "src": "images/trips/2025-taiwan/5d5cf6b509374081c7e0-1024.avif",
-                    "width": 1024,
-                    "height": 768
+                    "src": "images/trips/2025-taiwan/0a2646bf360ef5c5717d-768.webp",
+                    "width": 768,
+                    "height": 1024
                 }
             ]
         },
         {
-            "id": "2026-guam-a8d1b208c011f7e9a899",
+            "id": "2026-guam-62f19c99dffba16c0a3e",
             "tripId": "2026-guam",
-            "src": "images/trips/2026-guam/a8d1b208c011f7e9a899-1024.avif",
-            "width": 1024,
-            "height": 768,
-            "alt": "빨간 머스탱과 섬 드라이브 / 사진 32 / 와 진짜 차 너무 이쁘다,,",
+            "src": "images/trips/2026-guam/62f19c99dffba16c0a3e-1536.avif",
+            "width": 1536,
+            "height": 2048,
+            "alt": "괌 후지타 해변에서 바라본 바다와 일몰",
             "approved": true,
             "country": "GU",
             "category": "Travel",
-            "featured": false,
-            "capturedAt": null,
-            "captureDate": null,
-            "classification": "day-03",
-            "variants": [
-                {
-                    "src": "images/trips/2026-guam/a8d1b208c011f7e9a899-320.webp",
-                    "width": 320,
-                    "height": 240
-                },
-                {
-                    "src": "images/trips/2026-guam/a8d1b208c011f7e9a899-1024.avif",
-                    "width": 1024,
-                    "height": 768
-                }
-            ]
-        },
-        {
-            "id": "2026-matsuyama-f31597d79c592443e6c9",
-            "tripId": "2026-matsuyama",
-            "src": "images/trips/2026-matsuyama/f31597d79c592443e6c9-1920.avif",
-            "width": 1920,
-            "height": 1440,
-            "alt": "마쓰야마성과 도고온천 / 사진 169 / 상당히 깔끔한 곳!",
-            "approved": true,
-            "country": "JP",
-            "category": "Travel",
-            "featured": false,
-            "capturedAt": null,
-            "captureDate": null,
-            "classification": "day-02",
-            "variants": [
-                {
-                    "src": "images/trips/2026-matsuyama/f31597d79c592443e6c9-320.webp",
-                    "width": 320,
-                    "height": 240
-                },
-                {
-                    "src": "images/trips/2026-matsuyama/f31597d79c592443e6c9-1920.avif",
-                    "width": 1920,
-                    "height": 1440
-                }
-            ]
-        },
-        {
-            "id": "2026-osaka-d7a90e647a9a8af6c00a",
-            "tripId": "2026-osaka",
-            "src": "images/trips/2026-osaka/d7a90e647a9a8af6c00a-1024.avif",
-            "width": 1024,
-            "height": 768,
-            "alt": "도톤보리의 밤 / 사진 19 / 확실히 마티나보단 먹을 음식 종류가 적긴했는데",
-            "approved": true,
-            "country": "JP",
-            "category": "Travel",
-            "featured": false,
+            "featured": true,
             "capturedAt": null,
             "captureDate": null,
             "classification": "day-01",
             "variants": [
                 {
-                    "src": "images/trips/2026-osaka/d7a90e647a9a8af6c00a-320.webp",
-                    "width": 320,
-                    "height": 240
-                },
-                {
-                    "src": "images/trips/2026-osaka/d7a90e647a9a8af6c00a-1024.avif",
-                    "width": 1024,
-                    "height": 768
-                }
-            ]
-        },
-        {
-            "id": "3a9028a5de6966e10f3a",
-            "tripId": "2026-sendai",
-            "src": "images/trips/2026-sendai/3a9028a5de6966e10f3a-2560.avif",
-            "width": 2560,
-            "height": 3413,
-            "alt": "센다이공항에서 마지막 탑승을 기다리는 아시아나항공 비행기",
-            "approved": true,
-            "country": "JP",
-            "city": "센다이",
-            "category": "Aviation",
-            "featured": true,
-            "capturedAt": "2026-12-06T03:27:55.000Z",
-            "captureDate": "2026-12-06",
-            "classification": "day-04",
-            "variants": [
-                {
-                    "src": "images/trips/2026-sendai/3a9028a5de6966e10f3a-320.webp",
+                    "src": "images/trips/2026-guam/62f19c99dffba16c0a3e-320.webp",
                     "width": 320,
                     "height": 427
                 },
                 {
-                    "src": "images/trips/2026-sendai/3a9028a5de6966e10f3a-768.webp",
+                    "src": "images/trips/2026-guam/62f19c99dffba16c0a3e-1536.avif",
+                    "width": 1536,
+                    "height": 2048
+                }
+            ]
+        },
+        {
+            "id": "2026-matsuyama-db6f95111fd3a9a402fa",
+            "tripId": "2026-matsuyama",
+            "src": "images/trips/2026-matsuyama/db6f95111fd3a9a402fa-1536.avif",
+            "width": 1536,
+            "height": 2048,
+            "alt": "강 건너 숲 위로 보이는 오즈성과 산 풍경",
+            "approved": true,
+            "country": "JP",
+            "category": "Travel",
+            "featured": true,
+            "capturedAt": null,
+            "captureDate": null,
+            "classification": "day-03",
+            "variants": [
+                {
+                    "src": "images/trips/2026-matsuyama/db6f95111fd3a9a402fa-320.webp",
+                    "width": 320,
+                    "height": 427
+                },
+                {
+                    "src": "images/trips/2026-matsuyama/db6f95111fd3a9a402fa-1536.avif",
+                    "width": 1536,
+                    "height": 2048
+                }
+            ]
+        },
+        {
+            "id": "2026-osaka-f17996585f460cc05634",
+            "tripId": "2026-osaka",
+            "src": "images/trips/2026-osaka/f17996585f460cc05634-768.avif",
+            "width": 768,
+            "height": 1024,
+            "alt": "도톤보리의 글리코 간판과 네온사인",
+            "approved": true,
+            "country": "JP",
+            "category": "Travel",
+            "featured": true,
+            "capturedAt": null,
+            "captureDate": null,
+            "classification": "day-01",
+            "variants": [
+                {
+                    "src": "images/trips/2026-osaka/f17996585f460cc05634-320.webp",
+                    "width": 320,
+                    "height": 427
+                },
+                {
+                    "src": "images/trips/2026-osaka/f17996585f460cc05634-768.avif",
+                    "width": 768,
+                    "height": 1024
+                }
+            ]
+        },
+        {
+            "id": "b8df3a75d0f0dbe34865",
+            "tripId": "2026-sendai",
+            "src": "images/trips/2026-sendai/b8df3a75d0f0dbe34865-2560.avif",
+            "width": 2560,
+            "height": 3413,
+            "alt": "단풍 사이로 보이는 시오가마 신사 건물",
+            "approved": true,
+            "country": "JP",
+            "city": "시오가마",
+            "category": "Architecture",
+            "featured": true,
+            "capturedAt": "2026-12-05T02:09:31.000Z",
+            "captureDate": "2026-12-05",
+            "classification": "day-03",
+            "variants": [
+                {
+                    "src": "images/trips/2026-sendai/b8df3a75d0f0dbe34865-320.webp",
+                    "width": 320,
+                    "height": 427
+                },
+                {
+                    "src": "images/trips/2026-sendai/b8df3a75d0f0dbe34865-768.webp",
                     "width": 768,
                     "height": 1024
                 },
                 {
-                    "src": "images/trips/2026-sendai/3a9028a5de6966e10f3a-1440.webp",
+                    "src": "images/trips/2026-sendai/b8df3a75d0f0dbe34865-1440.webp",
                     "width": 1440,
                     "height": 1920
                 },
                 {
-                    "src": "images/trips/2026-sendai/3a9028a5de6966e10f3a-2560.avif",
+                    "src": "images/trips/2026-sendai/b8df3a75d0f0dbe34865-2560.avif",
                     "width": 2560,
                     "height": 3413
                 }
@@ -2059,11 +2059,11 @@
             "src": "images/trips/2026-yanbian/c8b8c6fcf59805249475-1920.avif",
             "width": 1920,
             "height": 1440,
-            "alt": "백두산 취소, 도문과 두만강 / 사진 67 / 강 건너에는 논밭과 주택,",
+            "alt": "두만강 건너 산과 마을이 보이는 도문 풍경",
             "approved": true,
             "country": "CN",
             "category": "Travel",
-            "featured": false,
+            "featured": true,
             "capturedAt": null,
             "captureDate": null,
             "classification": "day-02",

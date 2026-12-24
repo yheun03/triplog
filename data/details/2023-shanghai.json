@@ -16,7 +16,7 @@
         "oz-361-2023-12-24",
         "oz-3625-2023-12-27"
     ],
-    "cover": "2023-shanghai-fd18e3f7984a9d19bcb0",
+    "cover": "2023-shanghai-aedfb54324df7181a8f3",
     "days": [
         {
             "id": "day-01",
@@ -4200,11 +4200,11 @@
             "src": "images/trips/2023-shanghai/aedfb54324df7181a8f3-1024.avif",
             "width": 1024,
             "height": 768,
-            "alt": "예원과 와이탄, 황푸강의 밤 / 사진 52 / 구경하던 와중에 사진 찍어주시는 곳이 있더라고",
+            "alt": "황푸강 건너 동방명주와 고층 빌딩이 빛나는 상하이 야경",
             "approved": true,
             "country": "CN",
             "category": "Travel",
-            "featured": false,
+            "featured": true,
             "capturedAt": null,
             "captureDate": null,
             "classification": "day-02",
