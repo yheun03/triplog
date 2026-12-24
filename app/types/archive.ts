@@ -73,6 +73,7 @@ export interface Photo {
     camera?: string
 }
 export interface Place {
+    coordinateSource?: string
     id: string
     name: string
     city: string

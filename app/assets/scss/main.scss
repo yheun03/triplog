@@ -853,6 +853,31 @@ h2 {
 .atlas__static p {
     padding: 24px;
 }
+.atlas__replay {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 16px;
+}
+.atlas__replay button {
+    background: #151a1d;
+    color: #f3f3ef;
+    border-color: #687170;
+}
+.atlas__replay button:hover,
+.atlas__controls button:hover {
+    color: #f3f3ef;
+    border-color: #ff784e;
+}
+.atlas__replay progress {
+    flex: 1;
+    min-width: 80px;
+    accent-color: #ff784e;
+}
+.atlas__credit a {
+    text-decoration: underline;
+}
 .atlas__legend {
     padding: 10px 16px;
     display: flex;

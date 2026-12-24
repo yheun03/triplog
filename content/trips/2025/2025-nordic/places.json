@@ -1,1 +1,86 @@
-[]
+[
+    {
+        "id": "2025-nordic-stop-01",
+        "name": "헬싱키 (도시 기준점)",
+        "city": "헬싱키",
+        "country": "FI",
+        "lat": 60.170833,
+        "lng": 24.9375,
+        "day": "day-02",
+        "order": 1,
+        "public": true,
+        "coordinateSource": "https://en.wikipedia.org/wiki/Helsinki"
+    },
+    {
+        "id": "2025-nordic-stop-02",
+        "name": "산타클로스 마을",
+        "city": "로바니에미",
+        "country": "FI",
+        "lat": 66.543333,
+        "lng": 25.8475,
+        "day": "day-03",
+        "order": 2,
+        "public": true,
+        "coordinateSource": "https://en.wikipedia.org/wiki/Santa_Claus_Village"
+    },
+    {
+        "id": "2025-nordic-stop-03",
+        "name": "헬싱키 (도시 기준점)",
+        "city": "헬싱키",
+        "country": "FI",
+        "lat": 60.170833,
+        "lng": 24.9375,
+        "day": "day-04",
+        "order": 3,
+        "public": true,
+        "coordinateSource": "https://en.wikipedia.org/wiki/Helsinki"
+    },
+    {
+        "id": "2025-nordic-stop-04",
+        "name": "오슬로 (도시 기준점)",
+        "city": "오슬로",
+        "country": "NO",
+        "lat": 59.913333,
+        "lng": 10.738889,
+        "day": "day-05",
+        "order": 4,
+        "public": true,
+        "coordinateSource": "https://en.wikipedia.org/wiki/Oslo"
+    },
+    {
+        "id": "2025-nordic-stop-05",
+        "name": "말뫼 (도시 기준점)",
+        "city": "말뫼",
+        "country": "SE",
+        "lat": 55.604823,
+        "lng": 13.005069,
+        "day": "day-06",
+        "order": 5,
+        "public": true,
+        "coordinateSource": "https://en.wikipedia.org/wiki/Malm%C3%B6"
+    },
+    {
+        "id": "2025-nordic-stop-06",
+        "name": "코펜하겐 (도시 기준점)",
+        "city": "코펜하겐",
+        "country": "DK",
+        "lat": 55.676111,
+        "lng": 12.568333,
+        "day": "day-06",
+        "order": 6,
+        "public": true,
+        "coordinateSource": "https://en.wikipedia.org/wiki/Copenhagen"
+    },
+    {
+        "id": "2025-nordic-stop-07",
+        "name": "루이지애나 미술관",
+        "city": "훔레베크",
+        "country": "DK",
+        "lat": 55.969444,
+        "lng": 12.543056,
+        "day": "day-07",
+        "order": 7,
+        "public": true,
+        "coordinateSource": "https://en.wikipedia.org/wiki/Louisiana_Museum_of_Modern_Art"
+    }
+]

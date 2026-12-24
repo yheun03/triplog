@@ -1,1 +1,110 @@
-[]
+[
+    {
+        "id": "2025-singapore-stop-01",
+        "name": "싱가포르 보타닉 가든",
+        "city": "싱가포르",
+        "country": "SG",
+        "lat": 1.3151,
+        "lng": 103.8162,
+        "day": "day-02",
+        "order": 1,
+        "public": true,
+        "coordinateSource": "https://en.wikipedia.org/wiki/Singapore_Botanic_Gardens"
+    },
+    {
+        "id": "2025-singapore-stop-02",
+        "name": "센토사",
+        "city": "싱가포르",
+        "country": "SG",
+        "lat": 1.248,
+        "lng": 103.83,
+        "day": "day-02",
+        "order": 2,
+        "public": true,
+        "coordinateSource": "https://en.wikipedia.org/wiki/Sentosa"
+    },
+    {
+        "id": "2025-singapore-stop-03",
+        "name": "래플스 호텔 롱바",
+        "city": "싱가포르",
+        "country": "SG",
+        "lat": 1.29489,
+        "lng": 103.85448,
+        "day": "day-02",
+        "order": 3,
+        "public": true,
+        "coordinateSource": "https://en.wikipedia.org/wiki/Raffles_Hotel"
+    },
+    {
+        "id": "2025-singapore-stop-04",
+        "name": "포트 캐닝",
+        "city": "싱가포르",
+        "country": "SG",
+        "lat": 1.294444,
+        "lng": 103.846944,
+        "day": "day-03",
+        "order": 4,
+        "public": true,
+        "coordinateSource": "https://en.wikipedia.org/wiki/Fort_Canning_Hill"
+    },
+    {
+        "id": "2025-singapore-stop-05",
+        "name": "가든스 바이 더 베이",
+        "city": "싱가포르",
+        "country": "SG",
+        "lat": 1.284722,
+        "lng": 103.865,
+        "day": "day-03",
+        "order": 5,
+        "public": true,
+        "coordinateSource": "https://en.wikipedia.org/wiki/Gardens_by_the_Bay"
+    },
+    {
+        "id": "2025-singapore-stop-06",
+        "name": "내셔널 갤러리",
+        "city": "싱가포르",
+        "country": "SG",
+        "lat": 1.29049,
+        "lng": 103.85186,
+        "day": "day-04",
+        "order": 6,
+        "public": true,
+        "coordinateSource": "https://en.wikipedia.org/wiki/National_Gallery_Singapore"
+    },
+    {
+        "id": "2025-singapore-stop-07",
+        "name": "마리나베이",
+        "city": "싱가포르",
+        "country": "SG",
+        "lat": 1.284444,
+        "lng": 103.855833,
+        "day": "day-04",
+        "order": 7,
+        "public": true,
+        "coordinateSource": "https://en.wikipedia.org/wiki/Marina_Bay%2C_Singapore"
+    },
+    {
+        "id": "2025-singapore-stop-08",
+        "name": "하지 레인",
+        "city": "싱가포르",
+        "country": "SG",
+        "lat": 1.30078,
+        "lng": 103.85908,
+        "day": "day-05",
+        "order": 8,
+        "public": true,
+        "coordinateSource": "https://www.wikidata.org/wiki/Q5639900"
+    },
+    {
+        "id": "2025-singapore-stop-09",
+        "name": "쥬얼 창이",
+        "city": "싱가포르",
+        "country": "SG",
+        "lat": 1.3644,
+        "lng": 103.9915,
+        "day": "day-05",
+        "order": 9,
+        "public": true,
+        "coordinateSource": "https://en.wikipedia.org/wiki/Jewel_Changi_Airport"
+    }
+]

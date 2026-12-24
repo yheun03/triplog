@@ -1,1 +1,110 @@
-[]
+[
+    {
+        "id": "2026-guam-stop-01",
+        "name": "투몬 (도시 기준점)",
+        "city": "투몬",
+        "country": "GU",
+        "lat": 13.5173,
+        "lng": 144.8074,
+        "day": "day-01",
+        "order": 1,
+        "public": true,
+        "coordinateSource": "https://en.wikipedia.org/wiki/Tumon%2C_Guam"
+    },
+    {
+        "id": "2026-guam-stop-02",
+        "name": "아가트 (도시 기준점)",
+        "city": "아가트",
+        "country": "GU",
+        "lat": 13.381389,
+        "lng": 144.654722,
+        "day": "day-02",
+        "order": 2,
+        "public": true,
+        "coordinateSource": "https://en.wikipedia.org/wiki/H%C3%A5gat%2C_Guam"
+    },
+    {
+        "id": "2026-guam-stop-03",
+        "name": "피티 (도시 기준점)",
+        "city": "피티",
+        "country": "GU",
+        "lat": 13.460833,
+        "lng": 144.690833,
+        "day": "day-03",
+        "order": 3,
+        "public": true,
+        "coordinateSource": "https://en.wikipedia.org/wiki/Piti%2C_Guam"
+    },
+    {
+        "id": "2026-guam-stop-04",
+        "name": "탈리팍 다리",
+        "city": "아가트",
+        "country": "GU",
+        "lat": 13.363333,
+        "lng": 144.649444,
+        "day": "day-03",
+        "order": 4,
+        "public": true,
+        "coordinateSource": "https://en.wikipedia.org/wiki/Taleyfac_Spanish_Bridge"
+    },
+    {
+        "id": "2026-guam-stop-05",
+        "name": "솔레다드 요새",
+        "city": "우마탁",
+        "country": "GU",
+        "lat": 13.293333,
+        "lng": 144.6575,
+        "day": "day-03",
+        "order": 5,
+        "public": true,
+        "coordinateSource": "https://en.wikipedia.org/wiki/Fort_Nuestra_Se%C3%B1ora_de_la_Soledad"
+    },
+    {
+        "id": "2026-guam-stop-06",
+        "name": "타무닝 (도시 기준점)",
+        "city": "타무닝",
+        "country": "GU",
+        "lat": 13.483889,
+        "lng": 144.776667,
+        "day": "day-04",
+        "order": 6,
+        "public": true,
+        "coordinateSource": "https://en.wikipedia.org/wiki/Tamuning%2C_Guam"
+    },
+    {
+        "id": "2026-guam-stop-07",
+        "name": "탈리팍 다리",
+        "city": "아가트",
+        "country": "GU",
+        "lat": 13.363333,
+        "lng": 144.649444,
+        "day": "day-04",
+        "order": 7,
+        "public": true,
+        "coordinateSource": "https://en.wikipedia.org/wiki/Taleyfac_Spanish_Bridge"
+    },
+    {
+        "id": "2026-guam-stop-08",
+        "name": "솔레다드 요새",
+        "city": "우마탁",
+        "country": "GU",
+        "lat": 13.293333,
+        "lng": 144.6575,
+        "day": "day-04",
+        "order": 8,
+        "public": true,
+        "coordinateSource": "https://en.wikipedia.org/wiki/Fort_Nuestra_Se%C3%B1ora_de_la_Soledad"
+    },
+    {
+        "id": "2026-guam-stop-09",
+        "name": "투몬 (도시 기준점)",
+        "city": "투몬",
+        "country": "GU",
+        "lat": 13.5173,
+        "lng": 144.8074,
+        "day": "day-04",
+        "order": 9,
+        "public": true,
+        "coordinateSource": "https://en.wikipedia.org/wiki/Tumon%2C_Guam"
+    }
+]

@@ -26,6 +26,8 @@ Pretendard는 공식 orioncactus/pretendard의 커밋 7aeb0698819be2b4097dae8ec8
 
 사용자 소유의 일자별 메모를 편집한 2026-12-03부터 2026-12-06까지의 여행기와 사용자 선별 사진 19장은 명시적인 공개 승인을 받았습니다. 원본은 공개하지 않고 EXIF를 제거한 WebP만 제공합니다. 개인 글과 사진의 권리를 다른 데이터의 라이선스로 확대하지 않습니다.
 
-지도는 개별 식당이나 숙소의 정확한 위치 대신 공개 도시 기준점을 사용합니다. 센다이는 [UNGEGN 도시 기준점](https://ungegn.un.org/dashboard/cities/details?id=1442), 시오가마는 [시오가마 시 소개](https://shiomo.jp/about_shiogama)의 좌표를 소수 둘째 자리로 반올림했습니다. 방문 순서를 연결한 선이며 실제 도로 경로나 시청 방문을 뜻하지 않습니다.
+여행 상세 지도는 본문에 명시된 공개 명소와 도시 기준점을 일차와 본문 순서로 연결합니다. 좌표는 Wikipedia GeoData와 연결된 Wikidata의 지리 좌표에서 확인했으며, 각 places.json의 coordinateSource에 해당 문서나 항목을 기록합니다. 도시 기준점은 이름에서 구분하며 정확한 입장 위치나 실제 도로 이동 경로를 뜻하지 않습니다. 좌표를 확인하지 못한 장소, 숙소와 사적 장소는 추가하지 않았습니다. 기존의 센다이와 오사카 도시 좌표는 본문에서 위치와 순서를 확인한 공개 명소로 교체했습니다.
+
+상세 배경 지도는 [OpenFreeMap](https://openfreemap.org/quick_start/)의 Liberty 스타일과 OpenMapTiles, OpenStreetMap 데이터를 사용합니다. 지도 안에 제공자와 [OpenStreetMap 저작권](https://www.openstreetmap.org/copyright) 링크를 표시합니다. 상세 지도 연결이 실패하면 기존의 자체 호스팅 Natural Earth 배경에서 방문 지점과 연결선을 유지합니다. 세계지도와 항공 상세의 배경은 기존 방식을 유지합니다.
 
 녕니일기 여행 카테고리의 본문 68개와 사진 전체는 작성자인 사용자가 Triplog 반영과 공개를 승인했습니다. 각 일차에 원문 링크를 연결하며 반영 수량은 docs/blog-content-inventory.json에 기록합니다. 네이버 메뉴와 광고 및 댓글, 외부 미리보기 문구는 가져오지 않았고 동영상은 원문에서 볼 수 있습니다.

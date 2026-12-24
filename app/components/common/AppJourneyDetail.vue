@@ -39,7 +39,9 @@
                 <aside :class="{ 'journal__map--open': mobileMap }">
                     <AppAtlas
                         :flights="relatedFlights"
-                        :places="visiblePlaces"
+                        :places="orderedPlaces"
+                        :show-routes="false"
+                        detailed
                         :focus="focus"
                         :follow="follow"
                         connect-places
@@ -53,8 +55,8 @@
                     <p class="caption">
                         {{
                             english
-                                ? 'Connections show visit order, not road routes.'
-                                : '연결선은 방문 순서이며 실제 도로 경로가 아닙니다.'
+                                ? 'Verified public places and city reference points, connected in journal order. These are not road routes.'
+                                : '좌표를 확인한 공개 장소와 도시 기준점을 여행기 순서로 연결합니다. 실제 도로 경로는 아닙니다.'
                         }}
                     </p>
                 </aside>
@@ -160,12 +162,13 @@ const focus = computed(() =>
         ? { lat: currentPlace.value.lat, lng: currentPlace.value.lng, id: currentPlace.value.id }
         : undefined
 )
-const visiblePlaces = computed(() => {
-    const day = props.trip.days.findIndex((d) => d.id === currentDay.value)
-    return (props.trip.places || [])
-        .filter((p) => props.trip.days.findIndex((d) => d.id === p.day) <= day)
-        .sort((a, b) => a.order - b.order)
-})
+const orderedPlaces = computed(() =>
+    [...(props.trip.places || [])].sort(
+        (a, b) =>
+            props.trip.days.findIndex((d) => d.id === a.day) - props.trip.days.findIndex((d) => d.id === b.day) ||
+            a.order - b.order
+    )
+)
 const sorted = [...trips].sort((a, b) => a.startDate.localeCompare(b.startDate)),
     position = sorted.findIndex((t) => t.id === props.trip.id),
     previous = sorted[position - 1],

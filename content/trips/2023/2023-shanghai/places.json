@@ -1,1 +1,62 @@
-[]
+[
+    {
+        "id": "2023-shanghai-stop-01",
+        "name": "난징동루",
+        "city": "상하이",
+        "country": "CN",
+        "lat": 31.234722,
+        "lng": 121.474444,
+        "day": "day-01",
+        "order": 1,
+        "public": true,
+        "coordinateSource": "https://en.wikipedia.org/wiki/Nanjing_Road"
+    },
+    {
+        "id": "2023-shanghai-stop-02",
+        "name": "동방명주",
+        "city": "상하이",
+        "country": "CN",
+        "lat": 31.241669,
+        "lng": 121.494717,
+        "day": "day-01",
+        "order": 2,
+        "public": true,
+        "coordinateSource": "https://en.wikipedia.org/wiki/Oriental_Pearl_Tower"
+    },
+    {
+        "id": "2023-shanghai-stop-03",
+        "name": "예원",
+        "city": "상하이",
+        "country": "CN",
+        "lat": 31.229167,
+        "lng": 121.4875,
+        "day": "day-02",
+        "order": 3,
+        "public": true,
+        "coordinateSource": "https://en.wikipedia.org/wiki/Yu_Garden"
+    },
+    {
+        "id": "2023-shanghai-stop-04",
+        "name": "와이탄",
+        "city": "상하이",
+        "country": "CN",
+        "lat": 31.238028,
+        "lng": 121.486139,
+        "day": "day-02",
+        "order": 4,
+        "public": true,
+        "coordinateSource": "https://en.wikipedia.org/wiki/The_Bund"
+    },
+    {
+        "id": "2023-shanghai-stop-05",
+        "name": "상하이 디즈니랜드",
+        "city": "상하이",
+        "country": "CN",
+        "lat": 31.144,
+        "lng": 121.657,
+        "day": "day-03",
+        "order": 5,
+        "public": true,
+        "coordinateSource": "https://en.wikipedia.org/wiki/Shanghai_Disneyland"
+    }
+]

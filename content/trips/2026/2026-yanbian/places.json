@@ -1,1 +1,50 @@
-[]
+[
+    {
+        "id": "2026-yanbian-stop-01",
+        "name": "연길 (도시 기준점)",
+        "city": "연길",
+        "country": "CN",
+        "lat": 42.9,
+        "lng": 129.5,
+        "day": "day-01",
+        "order": 1,
+        "public": true,
+        "coordinateSource": "https://en.wikipedia.org/wiki/Yanji"
+    },
+    {
+        "id": "2026-yanbian-stop-02",
+        "name": "도문 (도시 기준점)",
+        "city": "도문",
+        "country": "CN",
+        "lat": 42.966667,
+        "lng": 129.85,
+        "day": "day-02",
+        "order": 2,
+        "public": true,
+        "coordinateSource": "https://en.wikipedia.org/wiki/Tumen%2C_Jilin"
+    },
+    {
+        "id": "2026-yanbian-stop-03",
+        "name": "연변대학",
+        "city": "연길",
+        "country": "CN",
+        "lat": 42.908056,
+        "lng": 129.485278,
+        "day": "day-03",
+        "order": 3,
+        "public": true,
+        "coordinateSource": "https://en.wikipedia.org/wiki/Yanbian_University"
+    },
+    {
+        "id": "2026-yanbian-stop-04",
+        "name": "연길 (도시 기준점)",
+        "city": "연길",
+        "country": "CN",
+        "lat": 42.9,
+        "lng": 129.5,
+        "day": "day-04",
+        "order": 4,
+        "public": true,
+        "coordinateSource": "https://en.wikipedia.org/wiki/Yanji"
+    }
+]

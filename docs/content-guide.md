@@ -69,7 +69,7 @@ npm run trip:preview -- --trip 2026-example
 
 ## 장소와 블록
 
-places.json의 장소는 id, name, city, country, lat, lng, day, order, public을 사용합니다. 공개가 허용된 관광지나 도시 중심 좌표만 입력하고 public을 true로 명시해야 지도에 포함됩니다. 숙소나 개인 장소의 정확한 위치는 등록하지 마세요.
+places.json의 장소는 id, name, city, country, lat, lng, day, order, public을 사용합니다. 좌표를 확인한 공개 문서 링크는 coordinateSource에 기록합니다. 공개가 허용된 관광지나 도시 중심 좌표만 입력하고 public을 true로 명시해야 지도에 포함됩니다. 숙소나 개인 장소의 정확한 위치는 등록하지 마세요.
 
 days의 blocks는 text, quote, photo, panorama, pair, asymmetric, slideshow, place, flight, tip, cost, stay, food, link, divider를 지원합니다. 사진은 photos 배열에 사진 ID, 장소는 placeId, 항공편은 flightId를 연결합니다. text와 title은 일반 문자열이며 링크는 HTTPS만 사용합니다. 비용은 amount와 currency로 표시합니다.
 

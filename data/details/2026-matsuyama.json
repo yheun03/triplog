@@ -53,7 +53,68 @@
         }
     ],
     "blog": "https://blog.naver.com/illusion__is/224375583712",
-    "places": [],
+    "places": [
+        {
+            "id": "2026-matsuyama-stop-01",
+            "name": "마쓰야마성",
+            "city": "마쓰야마",
+            "country": "JP",
+            "lat": 33.845539,
+            "lng": 132.765722,
+            "day": "day-02",
+            "order": 1,
+            "public": true,
+            "coordinateSource": "https://en.wikipedia.org/wiki/Matsuyama_Castle_(Iyo)"
+        },
+        {
+            "id": "2026-matsuyama-stop-02",
+            "name": "도고온천",
+            "city": "마쓰야마",
+            "country": "JP",
+            "lat": 33.851944,
+            "lng": 132.786389,
+            "day": "day-02",
+            "order": 2,
+            "public": true,
+            "coordinateSource": "https://en.wikipedia.org/wiki/D%C5%8Dgo_Onsen"
+        },
+        {
+            "id": "2026-matsuyama-stop-03",
+            "name": "우치코 (도시 기준점)",
+            "city": "우치코",
+            "country": "JP",
+            "lat": 33.533333,
+            "lng": 132.65,
+            "day": "day-03",
+            "order": 3,
+            "public": true,
+            "coordinateSource": "https://en.wikipedia.org/wiki/Uchiko"
+        },
+        {
+            "id": "2026-matsuyama-stop-04",
+            "name": "오즈 (도시 기준점)",
+            "city": "오즈",
+            "country": "JP",
+            "lat": 33.5,
+            "lng": 132.55,
+            "day": "day-03",
+            "order": 4,
+            "public": true,
+            "coordinateSource": "https://en.wikipedia.org/wiki/%C5%8Czu%2C_Ehime"
+        },
+        {
+            "id": "2026-matsuyama-stop-05",
+            "name": "미쓰하마 (도시 기준점)",
+            "city": "마쓰야마",
+            "country": "JP",
+            "lat": 33.861639,
+            "lng": 132.714583,
+            "day": "day-03",
+            "order": 5,
+            "public": true,
+            "coordinateSource": "https://www.wikidata.org/wiki/Q11356302"
+        }
+    ],
     "type": "international",
     "season": "summer",
     "continent": "AS",

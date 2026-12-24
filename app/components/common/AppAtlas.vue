@@ -11,6 +11,13 @@
             <p>{{ t('mapFallback') }}</p>
         </div>
         <p class="atlas__credit">
+            <template v-if="detailedLoaded">
+                <a href="https://openmaptiles.org/" target="_blank" rel="noopener noreferrer">OpenMapTiles</a>,
+                <a href="https://openfreemap.org/" target="_blank" rel="noopener noreferrer">OpenFreeMap</a>,
+                <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer"
+                    >© OpenStreetMap contributors</a
+                >.
+            </template>
             Natural Earth public domain.
             {{
                 english ? 'Great-circle connections, not actual tracks.' : '대권 연결선이며 실제 비행 궤적이 아닙니다.'
@@ -26,14 +33,36 @@
             ><button :disabled="failed || !loaded" @click="toggleGlobe">{{ globe ? '2D' : 'Globe' }}</button
             ><button v-if="canFullscreen" @click="fullscreen">{{ english ? 'Full screen' : '전체 화면' }}</button>
         </div>
+        <div v-if="connectPlaces && routePoints.length > 1" class="atlas__replay">
+            <button :disabled="failed || !loaded" @click="replayRoute">
+                {{
+                    routePlaying
+                        ? english
+                            ? 'Pause route'
+                            : '경로 일시정지'
+                        : routeProgress >= 1
+                          ? english
+                              ? 'Replay route'
+                              : '경로 다시 보기'
+                          : english
+                            ? 'Play route'
+                            : '경로 재생'
+                }}
+            </button>
+            <progress
+                :value="routeProgress"
+                :max="1"
+                :aria-label="english ? 'Visit route progress' : '방문 경로 진행률'"
+            />
+        </div>
         <p class="atlas__legend">
-            <span>━ {{ english ? 'Flight' : '항공편' }}</span
+            <span>━ {{ connectPlaces ? (english ? 'Visit order' : '방문 순서') : english ? 'Flight' : '항공편' }}</span
             ><span>● {{ english ? 'Public place' : '공개 장소' }}</span>
         </p>
     </div>
 </template>
 <script setup lang="ts">
-import type { Map as LibreMap, GeoJSONSource, LngLatLike } from 'maplibre-gl'
+import type { Map as LibreMap, GeoJSONSource, LngLatLike, StyleSpecification } from 'maplibre-gl'
 import type { FeatureCollection } from 'geojson'
 import type { Flight, Place } from '~/types/archive'
 import { greatCircle, splitDateline } from '~/utils/geo'
@@ -48,6 +77,7 @@ const props = withDefaults(
         showRoutes?: boolean
         showPoints?: boolean
         connectPlaces?: boolean
+        detailed?: boolean
         follow?: boolean
     }>(),
     {
@@ -75,7 +105,94 @@ const shell = ref<HTMLElement>(),
     failed = ref(false),
     canFullscreen = ref(false),
     globe = ref(false),
-    loaded = ref(false)
+    loaded = ref(false),
+    detailedLoaded = ref(false),
+    routeProgress = ref(0),
+    routePlaying = ref(false)
+const routePoints = computed(() => {
+    if (!props.connectPlaces) return []
+    const path: [number, number][] = []
+    for (let i = 1; i < props.places.length; i++) {
+        const a = props.places[i - 1]!,
+            b = props.places[i]!
+        if (a.lng === b.lng && a.lat === b.lat) continue
+        const segment = greatCircle([a.lng, a.lat], [b.lng, b.lat], 40)
+        path.push(...(path.length ? segment.slice(1) : segment))
+    }
+    return path
+})
+let animation = 0,
+    previousTime = 0,
+    visible = false,
+    visibilityObserver: IntersectionObserver | undefined,
+    motion: MediaQueryList | undefined
+const routeDuration = computed(() => Math.min(4800, Math.max(1600, (props.places.length - 1) * 600)))
+function drawRoute() {
+    const path = routePoints.value
+    const at = routeProgress.value * (path.length - 1)
+    const index = Math.floor(at)
+    const a = path[index],
+        b = path[index + 1]
+    const head: [number, number] | undefined =
+        a && b ? [a[0] + (b[0] - a[0]) * (at - index), a[1] + (b[1] - a[1]) * (at - index)] : a
+    const line = path.slice(0, index + 1)
+    if (head && b) line.push(head)
+    source('place-route', {
+        type: 'FeatureCollection',
+        features:
+            line.length > 1
+                ? [
+                      {
+                          type: 'Feature',
+                          properties: {},
+                          geometry: { type: 'MultiLineString', coordinates: splitDateline(line) }
+                      }
+                  ]
+                : []
+    })
+    source('place-head', {
+        type: 'FeatureCollection',
+        features: head ? [{ type: 'Feature', properties: {}, geometry: { type: 'Point', coordinates: head } }] : []
+    })
+}
+function animateRoute(time: number) {
+    if (!routePlaying.value || disposed) return
+    if (previousTime && visible && !document.hidden)
+        routeProgress.value = Math.min(1, routeProgress.value + (time - previousTime) / routeDuration.value)
+    previousTime = time
+    if (visible && !document.hidden) drawRoute()
+    if (routeProgress.value < 1) animation = requestAnimationFrame(animateRoute)
+    else routePlaying.value = false
+}
+function startRoute() {
+    cancelAnimationFrame(animation)
+    routeProgress.value = reduced() ? 1 : 0
+    routePlaying.value = !reduced() && routePoints.value.length > 1
+    previousTime = 0
+    drawRoute()
+    if (routePlaying.value) animation = requestAnimationFrame(animateRoute)
+}
+function replayRoute() {
+    if (routePlaying.value) {
+        routePlaying.value = false
+        cancelAnimationFrame(animation)
+    } else if (routeProgress.value >= 1 || reduced()) startRoute()
+    else {
+        routePlaying.value = true
+        previousTime = 0
+        animation = requestAnimationFrame(animateRoute)
+    }
+}
+function resetAnimationClock() {
+    previousTime = 0
+}
+function motionChanged() {
+    if (!motion?.matches) return
+    cancelAnimationFrame(animation)
+    routePlaying.value = false
+    routeProgress.value = 1
+    drawRoute()
+}
 let map: LibreMap | undefined,
     disposed = false,
     observer: ResizeObserver | undefined
@@ -105,13 +222,17 @@ function points() {
         type: 'FeatureCollection' as const,
         features: [
             ...props.places,
-            ...[...new Set(props.flights.flatMap((f) => [f.departure.airport, f.arrival.airport]))].flatMap((code) => {
-                const a = airports[code]
-                return a ? [{ id: `airport-${code}`, name: code, lat: a.lat, lng: a.lng }] : []
-            })
-        ].map((p) => ({
+            ...(props.connectPlaces
+                ? []
+                : [...new Set(props.flights.flatMap((f) => [f.departure.airport, f.arrival.airport]))].flatMap(
+                      (code) => {
+                          const a = airports[code]
+                          return a ? [{ id: `airport-${code}`, name: code, lat: a.lat, lng: a.lng }] : []
+                      }
+                  ))
+        ].map((p, index) => ({
             type: 'Feature' as const,
-            properties: { id: p.id, name: p.name },
+            properties: { id: p.id, name: p.name, order: index + 1 },
             geometry: { type: 'Point' as const, coordinates: [p.lng, p.lat] }
         }))
     }
@@ -124,18 +245,17 @@ function update() {
     if (!map?.getSource('routes')) return
     source('routes', routes())
     source('places', points())
-    source('place-route', {
+    source('place-focus', {
         type: 'FeatureCollection',
-        features:
-            props.connectPlaces && props.places.length > 1
-                ? [
-                      {
-                          type: 'Feature',
-                          properties: {},
-                          geometry: { type: 'LineString', coordinates: props.places.map((p) => [p.lng, p.lat]) }
-                      }
-                  ]
-                : []
+        features: props.focus
+            ? [
+                  {
+                      type: 'Feature',
+                      properties: {},
+                      geometry: { type: 'Point', coordinates: [props.focus.lng, props.focus.lat] }
+                  }
+              ]
+            : []
     })
     map.setLayoutProperty('routes', 'visibility', props.showRoutes ? 'visible' : 'none')
     for (const id of ['places', 'clusters'])
@@ -148,6 +268,10 @@ function update() {
     ])
 }
 function reset() {
+    if (props.connectPlaces && props.places.length) {
+        fit()
+        return
+    }
     map?.flyTo({
         center: [20, 20],
         zoom: Math.max(-1, Math.log2((container.value?.clientWidth || 800) / 512)),
@@ -158,9 +282,13 @@ function fit() {
     if (!map) return
     const coords = [
         ...props.places.map((p) => [p.lng, p.lat]),
-        ...props.flights.flatMap((f) =>
-            [airports[f.departure.airport], airports[f.arrival.airport]].filter(Boolean).map((a) => [a!.lng, a!.lat])
-        )
+        ...(props.connectPlaces && props.places.length
+            ? []
+            : props.flights.flatMap((f) =>
+                  [airports[f.departure.airport], airports[f.arrival.airport]]
+                      .filter(Boolean)
+                      .map((a) => [a!.lng, a!.lat])
+              ))
     ]
     if (!coords.length) {
         reset()
@@ -173,7 +301,18 @@ function fit() {
             [Math.min(...longs), Math.min(...lats)],
             [Math.max(...longs), Math.max(...lats)]
         ],
-        { padding: 50, maxZoom: 9, duration: reduced() ? 0 : 700 }
+        {
+            padding: props.connectPlaces
+                ? {
+                      top: 100,
+                      bottom: 60,
+                      left: Math.max(40, (container.value?.clientWidth || 400) * 0.15),
+                      right: Math.max(40, (container.value?.clientWidth || 400) * 0.15)
+                  }
+                : 50,
+            maxZoom: 9,
+            duration: reduced() || !loaded.value ? 0 : 700
+        }
     )
 }
 function toggleGlobe() {
@@ -189,6 +328,10 @@ async function fullscreen() {
     }
 }
 function focusPlace() {
+    if (props.connectPlaces) {
+        update()
+        return
+    }
     if (props.focus && props.follow)
         map?.easeTo({
             center: [props.focus.lng, props.focus.lat],
@@ -218,6 +361,53 @@ onMounted(async () => {
         const { Map } = await import('maplibre-gl')
         await import('maplibre-gl/dist/maplibre-gl.css')
         if (disposed || !container.value) return
+        let style: StyleSpecification = {
+            version: 8,
+            sources: { land: { type: 'geojson', data: '/triplog/maps/countries.geojson' } },
+            layers: [
+                { id: 'water', type: 'background', paint: { 'background-color': '#151a1d' } },
+                {
+                    id: 'land',
+                    type: 'fill',
+                    source: 'land',
+                    paint: { 'fill-color': '#343d40', 'fill-outline-color': '#687170' }
+                },
+                {
+                    id: 'hover-country',
+                    type: 'fill',
+                    source: 'land',
+                    filter: ['==', 'ISO_A2', ''],
+                    paint: { 'fill-color': '#ad8157', 'fill-opacity': 0.6 }
+                }
+            ]
+        }
+        if (props.detailed) {
+            try {
+                const response = await fetch('https://tiles.openfreemap.org/styles/liberty', {
+                    signal: AbortSignal.timeout(4000)
+                })
+                if (!response.ok) throw new Error('Detailed map unavailable')
+                const detailed = (await response.json()) as StyleSpecification
+                style = {
+                    ...detailed,
+                    sources: { ...detailed.sources, ...style.sources },
+                    layers: [
+                        ...detailed.layers,
+                        ...style.layers
+                            .filter((layer) => layer.id !== 'water')
+                            .map((layer) =>
+                                layer.id === 'land' && layer.type === 'fill'
+                                    ? { ...layer, paint: { 'fill-color': '#5e5540', 'fill-opacity': 0.12 } }
+                                    : layer
+                            )
+                    ]
+                }
+                detailedLoaded.value = true
+            } catch {
+                // 상세 지도에 연결할 수 없으면 자체 호스팅 지도를 사용합니다.
+            }
+        }
+        if (disposed || !container.value) return
         map = new Map({
             container: container.value,
             center: [20, 20],
@@ -226,26 +416,7 @@ onMounted(async () => {
             attributionControl: false,
             scrollZoom: false,
             cooperativeGestures: true,
-            style: {
-                version: 8,
-                sources: { land: { type: 'geojson', data: '/triplog/maps/countries.geojson' } },
-                layers: [
-                    { id: 'water', type: 'background', paint: { 'background-color': '#151a1d' } },
-                    {
-                        id: 'land',
-                        type: 'fill',
-                        source: 'land',
-                        paint: { 'fill-color': '#343d40', 'fill-outline-color': '#687170' }
-                    },
-                    {
-                        id: 'hover-country',
-                        type: 'fill',
-                        source: 'land',
-                        filter: ['==', 'ISO_A2', ''],
-                        paint: { 'fill-color': '#ad8157', 'fill-opacity': 0.6 }
-                    }
-                ]
-            }
+            style
         })
         map.on('load', async () => {
             if (!map) return
@@ -261,12 +432,12 @@ onMounted(async () => {
                 id: 'place-route',
                 type: 'line',
                 source: 'place-route',
-                paint: { 'line-color': '#d0b480', 'line-width': 2, 'line-dasharray': [2, 2] }
+                paint: { 'line-color': '#e04d22', 'line-width': 3, 'line-opacity': 0.95 }
             })
             map.addSource('places', {
                 type: 'geojson',
                 data: points(),
-                cluster: true,
+                cluster: !props.connectPlaces,
                 clusterMaxZoom: 9,
                 clusterRadius: 42
             })
@@ -294,6 +465,35 @@ onMounted(async () => {
                     'circle-stroke-color': '#ff784e'
                 }
             })
+            if (props.connectPlaces && detailedLoaded.value)
+                map.addLayer({
+                    id: 'place-order',
+                    type: 'symbol',
+                    source: 'places',
+                    layout: {
+                        'text-field': ['to-string', ['get', 'order']],
+                        'text-font': ['Noto Sans Regular'],
+                        'text-size': 12,
+                        'text-offset': [0, -1.5],
+                        'text-allow-overlap': false
+                    },
+                    paint: { 'text-color': '#191919', 'text-halo-color': '#ffffff', 'text-halo-width': 2 }
+                })
+            for (const id of ['place-focus', 'place-head']) {
+                map.addSource(id, { type: 'geojson', data: { type: 'FeatureCollection', features: [] } })
+                map.addLayer({
+                    id,
+                    type: 'circle',
+                    source: id,
+                    paint: {
+                        'circle-radius': id === 'place-head' ? 7 : 11,
+                        'circle-color': id === 'place-head' ? '#e04d22' : '#ffffff',
+                        'circle-opacity': id === 'place-head' ? 1 : 0.3,
+                        'circle-stroke-color': '#e04d22',
+                        'circle-stroke-width': 2
+                    }
+                })
+            }
             map.addSource('moving', { type: 'geojson', data: { type: 'FeatureCollection', features: [] } })
             const icon = new Image(32, 32)
             icon.src =
@@ -337,16 +537,19 @@ onMounted(async () => {
                 })
             })
             map.on('mousemove', 'land', (e) => {
+                if (props.connectPlaces) return
                 map?.setFilter('hover-country', ['==', 'ISO_A2', e.features?.[0]?.properties?.ISO_A2 || ''])
             })
             map.on('click', 'land', (e) => {
+                if (props.connectPlaces) return
                 const code = e.features?.[0]?.properties?.ISO_A2
                 if (code && code !== '-99') emit('country', String(code))
                 map?.easeTo({ center: e.lngLat as LngLatLike, zoom: 3, duration: reduced() ? 0 : 700 })
             })
+            if (props.connectPlaces || props.flights.length === 1) fit()
             loaded.value = true
             update()
-            if (props.flights.length === 1) fit()
+            startRoute()
             focusPlace()
             moving()
         })
@@ -354,11 +557,33 @@ onMounted(async () => {
         map.on('zoomstart', (e) => {
             if (e.originalEvent) emit('manual')
         })
-        map.on('error', () => {
-            failed.value = true
+        map.on('error', (event) => {
+            if (
+                'sourceId' in event &&
+                typeof event.sourceId === 'string' &&
+                event.sourceId !== 'land' &&
+                detailedLoaded.value
+            ) {
+                for (const layer of style.layers)
+                    if (!['water', 'land', 'hover-country'].includes(layer.id))
+                        map?.setLayoutProperty(layer.id, 'visibility', 'none')
+                map?.setPaintProperty('land', 'fill-opacity', 1)
+                detailedLoaded.value = false
+            }
         })
-        observer = new ResizeObserver(() => map?.resize())
+        observer = new ResizeObserver(() => {
+            map?.resize()
+            if (loaded.value && props.connectPlaces && props.follow && container.value?.clientWidth) fit()
+        })
         observer.observe(container.value)
+        visibilityObserver = new IntersectionObserver((entries) => {
+            visible = !!entries[0]?.isIntersecting
+            previousTime = 0
+        })
+        visibilityObserver.observe(container.value)
+        motion = matchMedia('(prefers-reduced-motion: reduce)')
+        motion.addEventListener('change', motionChanged)
+        document.addEventListener('visibilitychange', resetAnimationClock)
     } catch {
         failed.value = true
     }
@@ -367,9 +592,24 @@ watch(() => [props.flights, props.places, props.visitedCountries, props.showRout
     deep: true
 })
 watch(() => [props.focus, props.follow], focusPlace, { deep: true })
+watch(
+    () => props.follow,
+    (follow) => {
+        if (follow && props.connectPlaces && loaded.value) fit()
+    }
+)
+watch(routePoints, () => {
+    if (!loaded.value) return
+    if (props.follow) fit()
+    startRoute()
+})
 watch(() => props.movingPoint, moving, { deep: true })
 onBeforeUnmount(() => {
     disposed = true
+    cancelAnimationFrame(animation)
+    visibilityObserver?.disconnect()
+    motion?.removeEventListener('change', motionChanged)
+    document.removeEventListener('visibilitychange', resetAnimationClock)
     observer?.disconnect()
     map?.remove()
 })
