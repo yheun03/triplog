@@ -1,10 +1,13 @@
 {
-    "sourcePosts": 68,
-    "sourcePhotoOccurrences": 5928,
-    "importedUniquePhotos": 5870,
+    "sourcePosts": 73,
+    "sourcePhotoOccurrences": 6220,
+    "importedUniquePhotos": 6162,
     "sendai": {
-        "blogWritten": false,
-        "photos": 19
+        "blogWritten": true,
+        "photos": 311,
+        "existingPhotos": 19,
+        "blogPhotos": 292,
+        "sourcePosts": 5
     },
     "trips": [
         {
@@ -232,6 +235,24 @@
                 "day-03": 140,
                 "day-04": 161,
                 "day-05": 133
+            }
+        },
+        {
+            "trip": "2026-sendai",
+            "photos": 311,
+            "photoOccurrences": 292,
+            "existingPhotos": 19,
+            "originalDayCharacters": {
+                "day-01": 2794,
+                "day-02": 6307,
+                "day-03": 5275,
+                "day-04": 3608
+            },
+            "summaryCharacters": {
+                "day-01": 169,
+                "day-02": 229,
+                "day-03": 219,
+                "day-04": 238
             }
         }
     ],
@@ -910,6 +931,51 @@
             "endEvent": 233,
             "textCharacters": 2092,
             "photoOccurrences": 67
+        },
+        {
+            "post": "224528188868",
+            "trip": "2026-sendai",
+            "day": "day-01",
+            "startEvent": 0,
+            "endEvent": 95,
+            "textCharacters": 1583,
+            "photoOccurrences": 2
+        },
+        {
+            "post": "224528399449",
+            "trip": "2026-sendai",
+            "day": "day-01",
+            "startEvent": 0,
+            "endEvent": 85,
+            "textCharacters": 1211,
+            "photoOccurrences": 9
+        },
+        {
+            "post": "224529003834",
+            "trip": "2026-sendai",
+            "day": "day-02",
+            "startEvent": 0,
+            "endEvent": 533,
+            "textCharacters": 6307,
+            "photoOccurrences": 121
+        },
+        {
+            "post": "224531390962",
+            "trip": "2026-sendai",
+            "day": "day-03",
+            "startEvent": 0,
+            "endEvent": 445,
+            "textCharacters": 5275,
+            "photoOccurrences": 100
+        },
+        {
+            "post": "224531445548",
+            "trip": "2026-sendai",
+            "day": "day-04",
+            "startEvent": 0,
+            "endEvent": 289,
+            "textCharacters": 3608,
+            "photoOccurrences": 60
         }
     ],
     "originalImportCoverageComplete": true,

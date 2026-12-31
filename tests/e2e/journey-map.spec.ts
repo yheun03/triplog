@@ -1,4 +1,5 @@
 import { test, expect } from '@playwright/test'
+import sendai from '../../data/details/2026-sendai.json' with { type: 'json' }
 import osaka from '../../data/details/2026-osaka.json' with { type: 'json' }
 import AxeBuilder from '@axe-core/playwright'
 
@@ -14,7 +15,7 @@ for (const width of [390, 1440]) {
         const progress = atlas.getByRole('progressbar', { name: '방문 경로 진행률' })
         await expect(atlas.getByRole('button', { name: '영역 맞춤', exact: true })).toBeEnabled({ timeout: 15000 })
         // 후반 일차의 장소도 초기 지도 데이터와 본문에 포함되어 있어야 합니다.
-        await expect(page.locator('.journal__places button')).toHaveCount(12)
+        await expect(page.locator('.journal__places button')).toHaveCount(sendai.places.length)
         await expect(atlas.getByRole('button', { name: '본문 따라가기', exact: true })).toHaveAttribute(
             'aria-pressed',
             'true'

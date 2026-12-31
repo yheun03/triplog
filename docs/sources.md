@@ -28,4 +28,4 @@ Pretendard는 공식 [orioncactus/pretendard](https://github.com/orioncactus/pre
 
 상세 배경 지도는 [OpenFreeMap](https://openfreemap.org/quick_start/)의 Liberty 스타일과 OpenMapTiles, OpenStreetMap 데이터를 사용합니다. 지도 안에 제공자와 [OpenStreetMap 저작권](https://www.openstreetmap.org/copyright) 링크를 표시합니다. 상세 지도 연결이 실패하면 기존의 자체 호스팅 Natural Earth 배경에서 방문 지점과 연결선을 유지합니다. 세계지도와 항공 상세의 배경은 기존 방식을 유지합니다.
 
-녕니일기 여행 카테고리의 본문 68개와 사진 전체는 작성자인 사용자가 Triplog 반영과 공개를 승인했습니다. 각 일차에 원문 링크를 연결하며 반영 수량은 docs/blog-content-inventory.json에 기록합니다. 네이버 메뉴와 광고 및 댓글, 외부 미리보기 문구는 가져오지 않았고 동영상은 원문에서 볼 수 있습니다.
+녕니일기 여행 카테고리의 본문 73개와 사진 전체는 작성자인 사용자가 Triplog 반영과 공개를 승인했습니다. 각 일차에 원문 링크를 연결하며 반영 수량은 docs/blog-content-inventory.json에 기록합니다. 네이버 메뉴와 광고 및 댓글, 외부 미리보기 문구는 가져오지 않았고 동영상은 원문에서 볼 수 있습니다.

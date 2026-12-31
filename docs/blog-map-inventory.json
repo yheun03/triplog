@@ -1,5 +1,5 @@
 {
-    "sourcePosts": 68,
+    "sourcePosts": 73,
     "source": "블로그에 첨부된 지도 카드의 장소명과 좌표",
     "trips": [
         {
@@ -56,6 +56,11 @@
             "trip": "2026-yanbian",
             "sourceMapCards": 9,
             "places": 13
+        },
+        {
+            "trip": "2026-sendai",
+            "sourceMapCards": 34,
+            "places": 37
         }
     ],
     "sections": [
@@ -5558,6 +5563,346 @@
             "name": "延吉百货大楼",
             "lat": 42.905763,
             "lng": 129.512529
+        },
+        {
+            "trip": "2026-sendai",
+            "post": "224528399449",
+            "mapIndex": 0,
+            "day": "day-01",
+            "placeId": "2026-sendai-blog-224528399449-01",
+            "name": "The식당 파이팅",
+            "lat": 37.364331,
+            "lng": 127.1077642
+        },
+        {
+            "trip": "2026-sendai",
+            "post": "224528399449",
+            "mapIndex": 1,
+            "day": "day-01",
+            "placeId": "2026-sendai-blog-224528399449-02",
+            "name": "오션솔레뷰 호텔",
+            "lat": 37.4945145,
+            "lng": 126.5793655
+        },
+        {
+            "trip": "2026-sendai",
+            "post": "224529003834",
+            "mapIndex": 0,
+            "day": "day-02",
+            "placeId": "2026-sendai-blog-224529003834-01",
+            "name": "인천국제공항 제2여객터미널",
+            "lat": 37.4689736,
+            "lng": 126.4333888
+        },
+        {
+            "trip": "2026-sendai",
+            "post": "224529003834",
+            "mapIndex": 1,
+            "day": "day-02",
+            "placeId": "2026-sendai-stop-01",
+            "name": "센다이 공항",
+            "lat": 38.1399076,
+            "lng": 140.91711379999998
+        },
+        {
+            "trip": "2026-sendai",
+            "post": "224529003834",
+            "mapIndex": 2,
+            "day": "day-02",
+            "placeId": "2026-sendai-stop-03",
+            "name": "센다이 공항",
+            "lat": 38.137184,
+            "lng": 140.9286618
+        },
+        {
+            "trip": "2026-sendai",
+            "post": "224529003834",
+            "mapIndex": 3,
+            "day": "day-02",
+            "placeId": "2026-sendai-blog-224529003834-04",
+            "name": "호텔 그린 웰",
+            "lat": 38.2584692,
+            "lng": 140.879131
+        },
+        {
+            "trip": "2026-sendai",
+            "post": "224529003834",
+            "mapIndex": 4,
+            "day": "day-02",
+            "placeId": "2026-sendai-blog-224529003834-05",
+            "name": "탄야 젠지로 에키마에 본점",
+            "lat": 38.2619295,
+            "lng": 140.88051869999998
+        },
+        {
+            "trip": "2026-sendai",
+            "post": "224529003834",
+            "mapIndex": 5,
+            "day": "day-02",
+            "placeId": "2026-sendai-blog-224529003834-06",
+            "name": "센다이 성 대수문협로 터",
+            "lat": 38.2571424,
+            "lng": 140.8556987
+        },
+        {
+            "trip": "2026-sendai",
+            "post": "224529003834",
+            "mapIndex": 6,
+            "day": "day-02",
+            "placeId": "2026-sendai-blog-224529003834-07",
+            "name": "「支倉常長像」佐藤忠良",
+            "lat": 38.257426699999996,
+            "lng": 140.8553947
+        },
+        {
+            "trip": "2026-sendai",
+            "post": "224529003834",
+            "mapIndex": 7,
+            "day": "day-02",
+            "placeId": "2026-sendai-blog-224529003834-08",
+            "name": "아오바 성 자료전시관",
+            "lat": 38.252135599999995,
+            "lng": 140.855934
+        },
+        {
+            "trip": "2026-sendai",
+            "post": "224529003834",
+            "mapIndex": 8,
+            "day": "day-02",
+            "placeId": "2026-sendai-blog-224529003834-09",
+            "name": "미야기현 호국신사",
+            "lat": 38.252449999999996,
+            "lng": 140.855346
+        },
+        {
+            "trip": "2026-sendai",
+            "post": "224529003834",
+            "mapIndex": 9,
+            "day": "day-02",
+            "placeId": "2026-sendai-blog-224529003834-10",
+            "name": "다테 마사무네 기마상",
+            "lat": 38.253276799999995,
+            "lng": 140.8568
+        },
+        {
+            "trip": "2026-sendai",
+            "post": "224529003834",
+            "mapIndex": 10,
+            "day": "day-02",
+            "placeId": "2026-sendai-stop-05",
+            "name": "센다이 미디어테크",
+            "lat": 38.265369799999995,
+            "lng": 140.8656816
+        },
+        {
+            "trip": "2026-sendai",
+            "post": "224529003834",
+            "mapIndex": 11,
+            "day": "day-02",
+            "placeId": "2026-sendai-stop-06",
+            "name": "센다이 대관음",
+            "lat": 38.3006506,
+            "lng": 140.8236853
+        },
+        {
+            "trip": "2026-sendai",
+            "post": "224529003834",
+            "mapIndex": 12,
+            "day": "day-02",
+            "placeId": "2026-sendai-blog-224529003834-13",
+            "name": "Sakura Sports(サクラスポーツ)",
+            "lat": 38.2975628,
+            "lng": 140.82506229999998
+        },
+        {
+            "trip": "2026-sendai",
+            "post": "224529003834",
+            "mapIndex": 13,
+            "day": "day-02",
+            "placeId": "2026-sendai-blog-224529003834-14",
+            "name": "Katsumaru Sendai Nakayama",
+            "lat": 38.298229899999995,
+            "lng": 140.82400189999998
+        },
+        {
+            "trip": "2026-sendai",
+            "post": "224529003834",
+            "mapIndex": 14,
+            "day": "day-02",
+            "placeId": "2026-sendai-blog-224529003834-15",
+            "name": "Hapina Nakakecho",
+            "lat": 38.2620431,
+            "lng": 140.8799494
+        },
+        {
+            "trip": "2026-sendai",
+            "post": "224529003834",
+            "mapIndex": 15,
+            "day": "day-02",
+            "placeId": "2026-sendai-blog-224529003834-16",
+            "name": "이치란 센다이역앞점",
+            "lat": 38.2616376,
+            "lng": 140.87851999999998
+        },
+        {
+            "trip": "2026-sendai",
+            "post": "224529003834",
+            "mapIndex": 16,
+            "day": "day-02",
+            "placeId": "2026-sendai-blog-224529003834-17",
+            "name": "Don Quixote Sendaiekinishiguchi Honten",
+            "lat": 38.2616362,
+            "lng": 140.8792339
+        },
+        {
+            "trip": "2026-sendai",
+            "post": "224531390962",
+            "mapIndex": 0,
+            "day": "day-03",
+            "placeId": "2026-sendai-blog-224531390962-01",
+            "name": "Osankocha",
+            "lat": 38.3168204,
+            "lng": 141.0151785
+        },
+        {
+            "trip": "2026-sendai",
+            "post": "224531390962",
+            "mapIndex": 1,
+            "day": "day-03",
+            "placeId": "2026-sendai-blog-224531390962-02",
+            "name": "Urakasumi Sake Brewery",
+            "lat": 38.3164376,
+            "lng": 141.0191276
+        },
+        {
+            "trip": "2026-sendai",
+            "post": "224531390962",
+            "mapIndex": 2,
+            "day": "day-03",
+            "placeId": "2026-sendai-stop-07",
+            "name": "시오가마 신사",
+            "lat": 38.3191457,
+            "lng": 141.0127515
+        },
+        {
+            "trip": "2026-sendai",
+            "post": "224531390962",
+            "mapIndex": 3,
+            "day": "day-03",
+            "placeId": "2026-sendai-blog-224531390962-04",
+            "name": "Former Kamei Residence",
+            "lat": 38.3175908,
+            "lng": 141.01695239999998
+        },
+        {
+            "trip": "2026-sendai",
+            "post": "224531390962",
+            "mapIndex": 4,
+            "day": "day-03",
+            "placeId": "2026-sendai-blog-224531390962-05",
+            "name": "York Benimaru",
+            "lat": 38.3221357,
+            "lng": 141.0239626
+        },
+        {
+            "trip": "2026-sendai",
+            "post": "224531390962",
+            "mapIndex": 5,
+            "day": "day-03",
+            "placeId": "2026-sendai-blog-224531390962-06",
+            "name": "Shiogama-ko Sushi",
+            "lat": 38.307013,
+            "lng": 141.0092982
+        },
+        {
+            "trip": "2026-sendai",
+            "post": "224531390962",
+            "mapIndex": 6,
+            "day": "day-03",
+            "placeId": "2026-sendai-stop-08",
+            "name": "시오가마 역",
+            "lat": 38.309553199999996,
+            "lng": 141.0099162
+        },
+        {
+            "trip": "2026-sendai",
+            "post": "224531390962",
+            "mapIndex": 7,
+            "day": "day-03",
+            "placeId": "2026-sendai-stop-09",
+            "name": "센다이 동조궁",
+            "lat": 38.279997699999996,
+            "lng": 140.8850971
+        },
+        {
+            "trip": "2026-sendai",
+            "post": "224531390962",
+            "mapIndex": 8,
+            "day": "day-03",
+            "placeId": "2026-sendai-blog-224531390962-09",
+            "name": "디즈니 스토어 센다이도에이플라자점",
+            "lat": 38.2627314,
+            "lng": 140.8716055
+        },
+        {
+            "trip": "2026-sendai",
+            "post": "224531390962",
+            "mapIndex": 9,
+            "day": "day-03",
+            "placeId": "2026-sendai-blog-224531390962-10",
+            "name": "아지 타스케 본점",
+            "lat": 38.2641683,
+            "lng": 140.8702126
+        },
+        {
+            "trip": "2026-sendai",
+            "post": "224531390962",
+            "mapIndex": 10,
+            "day": "day-03",
+            "placeId": "2026-sendai-blog-224531390962-11",
+            "name": "Nagahama Ramen Issenkaku",
+            "lat": 38.2635669,
+            "lng": 140.8699421
+        },
+        {
+            "trip": "2026-sendai",
+            "post": "224531390962",
+            "mapIndex": 11,
+            "day": "day-03",
+            "placeId": "2026-sendai-blog-224531390962-12",
+            "name": "Don Quixote Sendaiekinishiguchi Honten",
+            "lat": 38.2616362,
+            "lng": 140.8792339
+        },
+        {
+            "trip": "2026-sendai",
+            "post": "224531445548",
+            "mapIndex": 0,
+            "day": "day-04",
+            "placeId": "2026-sendai-blog-224531445548-01",
+            "name": "코메다 커피 센다이 마블로드점",
+            "lat": 38.2605612,
+            "lng": 140.8731178
+        },
+        {
+            "trip": "2026-sendai",
+            "post": "224531445548",
+            "mapIndex": 1,
+            "day": "day-04",
+            "placeId": "2026-sendai-stop-11",
+            "name": "Sendai Station",
+            "lat": 38.2601316,
+            "lng": 140.88243749999998
+        },
+        {
+            "trip": "2026-sendai",
+            "post": "224531445548",
+            "mapIndex": 2,
+            "day": "day-04",
+            "placeId": "2026-sendai-stop-12",
+            "name": "센다이 공항",
+            "lat": 38.1399076,
+            "lng": 140.91711379999998
         }
     ]
 }

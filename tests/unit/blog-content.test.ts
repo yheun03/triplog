@@ -19,8 +19,8 @@ describe('여행 요약과 블로그 원문 연결', () => {
         expect(archive.flights.filter((flight) => !linked.has(flight.id))).toEqual([])
     })
 
-    it('원문 68개의 링크와 전체 사진을 유지한다', () => {
-        expect(new Set(inventory.sections.map((section) => section.post)).size).toBe(68)
+    it('원문 73개의 링크와 전체 사진을 유지한다', () => {
+        expect(new Set(inventory.sections.map((section) => section.post)).size).toBe(73)
         for (const trip of inventory.trips) {
             const folder = join('content/trips', trip.trip.slice(0, 4), trip.trip)
             const photos = JSON.parse(readFileSync(join(folder, 'photos.json'), 'utf8'))
@@ -53,8 +53,8 @@ describe('여행 요약과 블로그 원문 연결', () => {
     })
 
     it('블로그 지도 카드의 모든 좌표를 실제 일차의 지도 지점으로 연결한다', () => {
-        expect(mapInventory.sourcePosts).toBe(68)
-        expect(mapInventory.sections.length).toBe(550)
+        expect(mapInventory.sourcePosts).toBe(73)
+        expect(mapInventory.sections.length).toBe(584)
         for (const record of mapInventory.trips) {
             const trip = JSON.parse(readFileSync(join('data/details', `${record.trip}.json`), 'utf8'))
             const cards = mapInventory.sections.filter((section) => section.trip === record.trip)
